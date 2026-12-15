@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="starlette.datastructures">
+  <data key="d0">starlette/datastructures.py</data>
+  <data key="d1">188</data>
+</node>
+<node id="starlette.decorators">
+  <data key="d0">starlette/decorators.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="starlette.request">
+  <data key="d0">starlette/request.py</data>
+  <data key="d1">67</data>
+</node>
+<node id="starlette.response">
+  <data key="d0">starlette/response.py</data>
+  <data key="d1">103</data>
+</node>
+<node id="starlette.testclient">
+  <data key="d0">starlette/testclient.py</data>
+  <data key="d1">126</data>
+</node>
+<node id="starlette">
+  <data key="d0">starlette/__init__.py</data>
+  <data key="d1">16</data>
+</node>
+<edge source="starlette.decorators" target="starlette.request"/>
+<edge source="starlette.decorators" target="starlette.response"/>
+<edge source="starlette.request" target="starlette.datastructures"/>
+<edge source="starlette.response" target="starlette.datastructures"/>
+<edge source="starlette" target="starlette.request"/>
+<edge source="starlette" target="starlette.response"/>
+<edge source="starlette" target="starlette.testclient"/>
+<edge source="starlette" target="starlette.decorators"/>
+</graph></graphml>

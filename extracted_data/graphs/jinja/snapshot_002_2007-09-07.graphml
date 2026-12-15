@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="ez_setup">
+  <data key="d0">ez_setup.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="jdebug">
+  <data key="d0">jdebug.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">98</data>
+</node>
+<node id="docs.generate">
+  <data key="d0">docs/generate.py</data>
+  <data key="d1">325</data>
+</node>
+<node id="jinja.constants">
+  <data key="d0">jinja/constants.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="jinja.datastructure">
+  <data key="d0">jinja/datastructure.py</data>
+  <data key="d1">676</data>
+</node>
+<node id="jinja.debugger">
+  <data key="d0">jinja/debugger.py</data>
+  <data key="d1">213</data>
+</node>
+<node id="jinja.defaults">
+  <data key="d0">jinja/defaults.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="jinja.environment">
+  <data key="d0">jinja/environment.py</data>
+  <data key="d1">395</data>
+</node>
+<node id="jinja.exceptions">
+  <data key="d0">jinja/exceptions.py</data>
+  <data key="d1">84</data>
+</node>
+<node id="jinja.filters">
+  <data key="d0">jinja/filters.py</data>
+  <data key="d1">982</data>
+</node>
+<node id="jinja.lexer">
+  <data key="d0">jinja/lexer.py</data>
+  <data key="d1">516</data>
+</node>
+<node id="jinja.loaders">
+  <data key="d0">jinja/loaders.py</data>
+  <data key="d1">762</data>
+</node>
+<node id="jinja.nodes">
+  <data key="d0">jinja/nodes.py</data>
+  <data key="d1">792</data>
+</node>
+<node id="jinja.parser">
+  <data key="d0">jinja/parser.py</data>
+  <data key="d1">1170</data>
+</node>
+<node id="jinja.plugin">
+  <data key="d0">jinja/plugin.py</data>
+  <data key="d1">166</data>
+</node>
+<node id="jinja.tests">
+  <data key="d0">jinja/tests.py</data>
+  <data key="d1">143</data>
+</node>
+<node id="jinja.utils">
+  <data key="d0">jinja/utils.py</data>
+  <data key="d1">623</data>
+</node>
+<node id="jinja._native">
+  <data key="d0">jinja/_native.py</data>
+  <data key="d1">85</data>
+</node>
+<node id="jinja">
+  <data key="d0">jinja/__init__.py</data>
+  <data key="d1">70</data>
+</node>
+<node id="jinja.contrib.djangosupport">
+  <data key="d0">jinja/contrib/djangosupport.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="jinja.contrib._djangosupport">
+  <data key="d0">jinja/contrib/_djangosupport.py</data>
+  <data key="d1">208</data>
+</node>
+<node id="jinja.contrib">
+  <data key="d0">jinja/contrib/__init__.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="jinja.translators.python">
+  <data key="d0">jinja/translators/python.py</data>
+  <data key="d1">1167</data>
+</node>
+<node id="jinja.translators">
+  <data key="d0">jinja/translators/__init__.py</data>
+  <data key="d1">29</data>
+</node>
+<edge source="jinja.datastructure" target="jinja.exceptions"/>
+<edge source="jinja.datastructure" target="jinja._native"/>
+<edge source="jinja.datastructure" target="jinja"/>
+<edge source="jinja.datastructure" target="jinja.lexer"/>
+<edge source="jinja.defaults" target="jinja.filters"/>
+<edge source="jinja.defaults" target="jinja.tests"/>
+<edge source="jinja.defaults" target="jinja.utils"/>
+<edge source="jinja.filters" target="jinja.datastructure"/>
+<edge source="jinja.filters" target="jinja.utils"/>
+<edge source="jinja.filters" target="jinja.exceptions"/>
+<edge source="jinja.lexer" target="jinja.datastructure"/>
+<edge source="jinja.lexer" target="jinja.exceptions"/>
+<edge source="jinja.lexer" target="jinja.utils"/>
+<edge source="jinja.parser" target="jinja"/>
+<edge source="jinja.parser" target="jinja.exceptions"/>
+<edge source="jinja.parser" target="jinja.utils"/>
+<edge source="jinja.parser" target="jinja.datastructure"/>
+<edge source="jinja.parser" target="jinja.nodes"/>
+<edge source="jinja.plugin" target="jinja.exceptions"/>
+<edge source="jinja.plugin" target="jinja.loaders"/>
+<edge source="jinja.plugin" target="jinja.environment"/>
+<edge source="jinja._native" target="jinja.utils"/>
+<edge source="jinja._native" target="jinja.datastructure"/>
+<edge source="jinja" target="jinja.plugin"/>
+<edge source="jinja" target="jinja.loaders"/>
+<edge source="jinja" target="jinja.utils"/>
+<edge source="jinja" target="jinja.datastructure"/>
+<edge source="jinja" target="jinja.environment"/>
+<edge source="jinja.contrib.djangosupport" target="jinja.contrib._djangosupport"/>
+<edge source="jinja.contrib._djangosupport" target="jinja"/>
+<edge source="jinja.contrib._djangosupport" target="jinja.loaders"/>
+<edge source="jinja.contrib._djangosupport" target="jinja.contrib.djangosupport"/>
+<edge source="jinja.contrib._djangosupport" target="jinja.contrib"/>
+</graph></graphml>

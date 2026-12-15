@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="pluggy">
+  <data key="d0">pluggy.py</data>
+  <data key="d1">773</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">48</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">71</data>
+</node>
+<node id="docs.examples.firstexample">
+  <data key="d0">docs/examples/firstexample.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="testing.conftest">
+  <data key="d0">testing/conftest.py</data>
+  <data key="d1">30</data>
+</node>
+<edge source="docs.examples.firstexample" target="pluggy"/>
+<edge source="testing.conftest" target="pluggy"/>
+</graph></graphml>

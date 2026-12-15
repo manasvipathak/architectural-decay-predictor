@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">132</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">386</data>
+</node>
+<node id="docs._themes.flask_theme_support">
+  <data key="d0">docs/_themes/flask_theme_support.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="src.requests.adapters">
+  <data key="d0">src/requests/adapters.py</data>
+  <data key="d1">606</data>
+</node>
+<node id="src.requests.api">
+  <data key="d0">src/requests/api.py</data>
+  <data key="d1">157</data>
+</node>
+<node id="src.requests.auth">
+  <data key="d0">src/requests/auth.py</data>
+  <data key="d1">314</data>
+</node>
+<node id="src.requests.certs">
+  <data key="d0">src/requests/certs.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="src.requests.compat">
+  <data key="d0">src/requests/compat.py</data>
+  <data key="d1">79</data>
+</node>
+<node id="src.requests.cookies">
+  <data key="d0">src/requests/cookies.py</data>
+  <data key="d1">561</data>
+</node>
+<node id="src.requests.exceptions">
+  <data key="d0">src/requests/exceptions.py</data>
+  <data key="d1">151</data>
+</node>
+<node id="src.requests.help">
+  <data key="d0">src/requests/help.py</data>
+  <data key="d1">134</data>
+</node>
+<node id="src.requests.hooks">
+  <data key="d0">src/requests/hooks.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="src.requests.models">
+  <data key="d0">src/requests/models.py</data>
+  <data key="d1">1032</data>
+</node>
+<node id="src.requests.packages">
+  <data key="d0">src/requests/packages.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="src.requests.sessions">
+  <data key="d0">src/requests/sessions.py</data>
+  <data key="d1">831</data>
+</node>
+<node id="src.requests.status_codes">
+  <data key="d0">src/requests/status_codes.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="src.requests.structures">
+  <data key="d0">src/requests/structures.py</data>
+  <data key="d1">99</data>
+</node>
+<node id="src.requests.utils">
+  <data key="d0">src/requests/utils.py</data>
+  <data key="d1">1096</data>
+</node>
+<node id="src.requests._internal_utils">
+  <data key="d0">src/requests/_internal_utils.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="src.requests">
+  <data key="d0">src/requests/__init__.py</data>
+  <data key="d1">180</data>
+</node>
+<node id="src.requests.__version__">
+  <data key="d0">src/requests/__version__.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="tests.compat">
+  <data key="d0">tests/compat.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="tests.conftest">
+  <data key="d0">tests/conftest.py</data>
+  <data key="d1">58</data>
+</node>
+<node id="tests.test_adapters">
+  <data key="d0">tests/test_adapters.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="tests.test_help">
+  <data key="d0">tests/test_help.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="tests.test_hooks">
+  <data key="d0">tests/test_hooks.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="tests.test_lowlevel">
+  <data key="d0">tests/test_lowlevel.py</data>
+  <data key="d1">428</data>
+</node>
+<node id="tests.test_packages">
+  <data key="d0">tests/test_packages.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="tests.test_requests">
+  <data key="d0">tests/test_requests.py</data>
+  <data key="d1">2976</data>
+</node>
+<node id="tests.test_structures">
+  <data key="d0">tests/test_structures.py</data>
+  <data key="d1">78</data>
+</node>
+<node id="tests.test_testserver">
+  <data key="d0">tests/test_testserver.py</data>
+  <data key="d1">165</data>
+</node>
+<node id="tests.test_utils">
+  <data key="d0">tests/test_utils.py</data>
+  <data key="d1">958</data>
+</node>
+<node id="tests.utils">
+  <data key="d0">tests/utils.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="tests">
+  <data key="d0">tests/__init__.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="tests.testserver.server">
+  <data key="d0">tests/testserver/server.py</data>
+  <data key="d1">176</data>
+</node>
+<node id="tests.testserver">
+  <data key="d0">tests/testserver/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="src.requests.adapters" target="src.requests.utils"/>
+<edge source="src.requests.adapters" target="src.requests.cookies"/>
+<edge source="src.requests.adapters" target="src.requests.exceptions"/>
+<edge source="src.requests.adapters" target="src.requests.auth"/>
+<edge source="src.requests.adapters" target="src.requests.structures"/>
+<edge source="src.requests.adapters" target="src.requests.compat"/>
+<edge source="src.requests.adapters" target="src.requests.models"/>
+<edge source="src.requests.api" target="src.requests"/>
+<edge source="src.requests.api" target="src.requests.sessions"/>
+<edge source="src.requests.auth" target="src.requests.compat"/>
+<edge source="src.requests.auth" target="src.requests.cookies"/>
+<edge source="src.requests.auth" target="src.requests.utils"/>
+<edge source="src.requests.auth" target="src.requests._internal_utils"/>
+<edge source="src.requests.cookies" target="src.requests.compat"/>
+<edge source="src.requests.cookies" target="src.requests._internal_utils"/>
+<edge source="src.requests.exceptions" target="src.requests.compat"/>
+<edge source="src.requests.help" target="src.requests"/>
+<edge source="src.requests.help" target="src.requests.__version__"/>
+<edge source="src.requests.models" target="src.requests.exceptions"/>
+<edge source="src.requests.models" target="src.requests.utils"/>
+<edge source="src.requests.models" target="src.requests.cookies"/>
+<edge source="src.requests.models" target="src.requests.compat"/>
+<edge source="src.requests.models" target="src.requests._internal_utils"/>
+<edge source="src.requests.models" target="src.requests.status_codes"/>
+<edge source="src.requests.models" target="src.requests.structures"/>
+<edge source="src.requests.models" target="src.requests.hooks"/>
+<edge source="src.requests.models" target="src.requests.auth"/>
+<edge source="src.requests.sessions" target="src.requests.utils"/>
+<edge source="src.requests.sessions" target="src.requests.adapters"/>
+<edge source="src.requests.sessions" target="src.requests.cookies"/>
+<edge source="src.requests.sessions" target="src.requests.exceptions"/>
+<edge source="src.requests.sessions" target="src.requests.compat"/>
+<edge source="src.requests.sessions" target="src.requests.models"/>
+<edge source="src.requests.sessions" target="src.requests.auth"/>
+<edge source="src.requests.sessions" target="src.requests.status_codes"/>
+<edge source="src.requests.sessions" target="src.requests.structures"/>
+<edge source="src.requests.sessions" target="src.requests._internal_utils"/>
+<edge source="src.requests.sessions" target="src.requests.hooks"/>
+<edge source="src.requests.status_codes" target="src.requests.structures"/>
+<edge source="src.requests.structures" target="src.requests.compat"/>
+<edge source="src.requests.utils" target="src.requests.compat"/>
+<edge source="src.requests.utils" target="src.requests.cookies"/>
+<edge source="src.requests.utils" target="src.requests._internal_utils"/>
+<edge source="src.requests.utils" target="src.requests.__version__"/>
+<edge source="src.requests.utils" target="src.requests"/>
+<edge source="src.requests.utils" target="src.requests.certs"/>
+<edge source="src.requests.utils" target="src.requests.structures"/>
+<edge source="src.requests.utils" target="src.requests.exceptions"/>
+<edge source="src.requests._internal_utils" target="src.requests.compat"/>
+<edge source="tests.test_lowlevel" target="tests.utils"/>
+<edge source="tests.test_lowlevel" target="tests.testserver.server"/>
+<edge source="tests.test_requests" target="tests"/>
+<edge source="tests.test_requests" target="tests.testserver.server"/>
+<edge source="tests.test_requests" target="tests.utils"/>
+<edge source="tests.test_requests" target="tests.compat"/>
+<edge source="tests.test_testserver" target="tests.testserver.server"/>
+<edge source="tests.test_utils" target="tests.compat"/>
+</graph></graphml>

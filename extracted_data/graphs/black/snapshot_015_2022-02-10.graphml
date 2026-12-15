@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="fuzz">
+  <data key="d0">fuzz.py</data>
+  <data key="d1">87</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">138</data>
+</node>
+<node id="action.main">
+  <data key="d0">action/main.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">212</data>
+</node>
+<node id="gallery.gallery">
+  <data key="d0">gallery/gallery.py</data>
+  <data key="d1">307</data>
+</node>
+<node id="profiling.dict_big">
+  <data key="d0">profiling/dict_big.py</data>
+  <data key="d1">8001</data>
+</node>
+<node id="profiling.dict_huge">
+  <data key="d0">profiling/dict_huge.py</data>
+  <data key="d1">41440</data>
+</node>
+<node id="profiling.list_big">
+  <data key="d0">profiling/list_big.py</data>
+  <data key="d1">4000</data>
+</node>
+<node id="profiling.list_huge">
+  <data key="d0">profiling/list_huge.py</data>
+  <data key="d1">22431</data>
+</node>
+<node id="profiling.mix_big">
+  <data key="d0">profiling/mix_big.py</data>
+  <data key="d1">1002</data>
+</node>
+<node id="profiling.mix_huge">
+  <data key="d0">profiling/mix_huge.py</data>
+  <data key="d1">7692</data>
+</node>
+<node id="profiling.mix_small">
+  <data key="d0">profiling/mix_small.py</data>
+  <data key="d1">102</data>
+</node>
+<node id="scripts.check_pre_commit_rev_in_example">
+  <data key="d0">scripts/check_pre_commit_rev_in_example.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="scripts.check_version_in_basics_example">
+  <data key="d0">scripts/check_version_in_basics_example.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="scripts.diff_shades_gha_helper">
+  <data key="d0">scripts/diff_shades_gha_helper.py</data>
+  <data key="d1">268</data>
+</node>
+<node id="scripts">
+  <data key="d0">scripts/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="src.black.brackets">
+  <data key="d0">src/black/brackets.py</data>
+  <data key="d1">334</data>
+</node>
+<node id="src.black.cache">
+  <data key="d0">src/black/cache.py</data>
+  <data key="d1">99</data>
+</node>
+<node id="src.black.comments">
+  <data key="d0">src/black/comments.py</data>
+  <data key="d1">277</data>
+</node>
+<node id="src.black.concurrency">
+  <data key="d0">src/black/concurrency.py</data>
+  <data key="d1">57</data>
+</node>
+<node id="src.black.const">
+  <data key="d0">src/black/const.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="src.black.debug">
+  <data key="d0">src/black/debug.py</data>
+  <data key="d1">48</data>
+</node>
+<node id="src.black.files">
+  <data key="d0">src/black/files.py</data>
+  <data key="d1">275</data>
+</node>
+<node id="src.black.handle_ipynb_magics">
+  <data key="d0">src/black/handle_ipynb_magics.py</data>
+  <data key="d1">465</data>
+</node>
+<node id="src.black.linegen">
+  <data key="d0">src/black/linegen.py</data>
+  <data key="d1">1054</data>
+</node>
+<node id="src.black.lines">
+  <data key="d0">src/black/lines.py</data>
+  <data key="d1">758</data>
+</node>
+<node id="src.black.mode">
+  <data key="d0">src/black/mode.py</data>
+  <data key="d1">187</data>
+</node>
+<node id="src.black.nodes">
+  <data key="d0">src/black/nodes.py</data>
+  <data key="d1">837</data>
+</node>
+<node id="src.black.numerics">
+  <data key="d0">src/black/numerics.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="src.black.output">
+  <data key="d0">src/black/output.py</data>
+  <data key="d1">105</data>
+</node>
+<node id="src.black.parsing">
+  <data key="d0">src/black/parsing.py</data>
+  <data key="d1">272</data>
+</node>
+<node id="src.black.report">
+  <data key="d0">src/black/report.py</data>
+  <data key="d1">106</data>
+</node>
+<node id="src.black.rusty">
+  <data key="d0">src/black/rusty.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="src.black.strings">
+  <data key="d0">src/black/strings.py</data>
+  <data key="d1">238</data>
+</node>
+<node id="src.black.trans">
+  <data key="d0">src/black/trans.py</data>
+  <data key="d1">2146</data>
+</node>
+<node id="src.black">
+  <data key="d0">src/black/__init__.py</data>
+  <data key="d1">1433</data>
+</node>
+<node id="src.black.__main__">
+  <data key="d0">src/black/__main__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="src.blackd.middlewares">
+  <data key="d0">src/blackd/middlewares.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="src.blackd">
+  <data key="d0">src/blackd/__init__.py</data>
+  <data key="d1">199</data>
+</node>
+<node id="src.blackd.__main__">
+  <data key="d0">src/blackd/__main__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="src.black_primer.cli">
+  <data key="d0">src/black_primer/cli.py</data>
+  <data key="d1">195</data>
+</node>
+<node id="src.black_primer.lib">
+  <data key="d0">src/black_primer/lib.py</data>
+  <data key="d1">423</data>
+</node>
+<node id="src.black_primer">
+  <data key="d0">src/black_primer/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="src.blib2to3.pygram">
+  <data key="d0">src/blib2to3/pygram.py</data>
+  <data key="d1">217</data>
+</node>
+<node id="src.blib2to3.pytree">
+  <data key="d0">src/blib2to3/pytree.py</data>
+  <data key="d1">984</data>
+</node>
+<node id="src.blib2to3">
+  <data key="d0">src/blib2to3/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="src.blib2to3.pgen2.conv">
+  <data key="d0">src/blib2to3/pgen2/conv.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="src.blib2to3.pgen2.driver">
+  <data key="d0">src/blib2to3/pgen2/driver.py</data>
+  <data key="d1">327</data>
+</node>
+<node id="src.blib2to3.pgen2.grammar">
+  <data key="d0">src/blib2to3/pgen2/grammar.py</data>
+  <data key="d1">227</data>
+</node>
+<node id="src.blib2to3.pgen2.literals">
+  <data key="d0">src/blib2to3/pgen2/literals.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="src.blib2to3.pgen2.parse">
+  <data key="d0">src/blib2to3/pgen2/parse.py</data>
+  <data key="d1">393</data>
+</node>
+<node id="src.blib2to3.pgen2.pgen">
+  <data key="d0">src/blib2to3/pgen2/pgen.py</data>
+  <data key="d1">433</data>
+</node>
+<node id="src.blib2to3.pgen2.token">
+  <data key="d0">src/blib2to3/pgen2/token.py</data>
+  <data key="d1">94</data>
+</node>
+<node id="src.blib2to3.pgen2.tokenize">
+  <data key="d0">src/blib2to3/pgen2/tokenize.py</data>
+  <data key="d1">688</data>
+</node>
+<node id="src.blib2to3.pgen2">
+  <data key="d0">src/blib2to3/pgen2/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<edge source="src.blib2to3.pygram" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pygram" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pygram" target="src.blib2to3.pgen2.grammar"/>
+<edge source="src.blib2to3.pygram" target="src.blib2to3.pgen2.driver"/>
+<edge source="src.blib2to3.pytree" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pytree" target="src.blib2to3.pygram"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2.tokenize"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2.grammar"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2.parse"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pgen2.driver" target="src.blib2to3.pgen2.pgen"/>
+<edge source="src.blib2to3.pgen2.grammar" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pgen2.grammar" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pgen2.parse" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pgen2.parse" target="src.blib2to3.pgen2.tokenize"/>
+<edge source="src.blib2to3.pgen2.parse" target="src.blib2to3.pgen2.grammar"/>
+<edge source="src.blib2to3.pgen2.parse" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pgen2.pgen" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pgen2.pgen" target="src.blib2to3.pgen2.tokenize"/>
+<edge source="src.blib2to3.pgen2.pgen" target="src.blib2to3.pgen2.grammar"/>
+<edge source="src.blib2to3.pgen2.pgen" target="src.blib2to3.pgen2.token"/>
+<edge source="src.blib2to3.pgen2.tokenize" target="src.blib2to3.pgen2"/>
+<edge source="src.blib2to3.pgen2.tokenize" target="src.blib2to3.pgen2.token"/>
+</graph></graphml>

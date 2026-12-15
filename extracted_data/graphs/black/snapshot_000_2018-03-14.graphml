@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="black">
+  <data key="d0">black.py</data>
+  <data key="d1">1478</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">67</data>
+</node>
+<node id="blib2to3.pygram">
+  <data key="d0">blib2to3/pygram.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="blib2to3.pytree">
+  <data key="d0">blib2to3/pytree.py</data>
+  <data key="d1">854</data>
+</node>
+<node id="blib2to3">
+  <data key="d0">blib2to3/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="blib2to3.pgen2.conv">
+  <data key="d0">blib2to3/pgen2/conv.py</data>
+  <data key="d1">257</data>
+</node>
+<node id="blib2to3.pgen2.driver">
+  <data key="d0">blib2to3/pgen2/driver.py</data>
+  <data key="d1">178</data>
+</node>
+<node id="blib2to3.pgen2.grammar">
+  <data key="d0">blib2to3/pgen2/grammar.py</data>
+  <data key="d1">211</data>
+</node>
+<node id="blib2to3.pgen2.literals">
+  <data key="d0">blib2to3/pgen2/literals.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="blib2to3.pgen2.parse">
+  <data key="d0">blib2to3/pgen2/parse.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="blib2to3.pgen2.pgen">
+  <data key="d0">blib2to3/pgen2/pgen.py</data>
+  <data key="d1">386</data>
+</node>
+<node id="blib2to3.pgen2.token">
+  <data key="d0">blib2to3/pgen2/token.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="blib2to3.pgen2.tokenize">
+  <data key="d0">blib2to3/pgen2/tokenize.py</data>
+  <data key="d1">518</data>
+</node>
+<node id="blib2to3.pgen2">
+  <data key="d0">blib2to3/pgen2/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<edge source="black" target="blib2to3.pytree"/>
+<edge source="black" target="blib2to3.pgen2"/>
+<edge source="black" target="blib2to3.pgen2.parse"/>
+<edge source="black" target="blib2to3.pygram"/>
+<edge source="black" target="blib2to3.pgen2.driver"/>
+<edge source="black" target="blib2to3.pgen2.token"/>
+<edge source="black" target="blib2to3"/>
+<edge source="blib2to3.pygram" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pygram" target="blib2to3.pgen2.driver"/>
+<edge source="blib2to3.pygram" target="blib2to3.pytree"/>
+<edge source="blib2to3.pygram" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pygram" target="blib2to3"/>
+<edge source="blib2to3.pytree" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pytree" target="blib2to3.pygram"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2.tokenize"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2.parse"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2.pgen"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2.grammar"/>
+<edge source="blib2to3.pgen2.driver" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pgen2.grammar" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pgen2.grammar" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pgen2.parse" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pgen2.parse" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pgen2.pgen" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pgen2.pgen" target="blib2to3.pgen2.tokenize"/>
+<edge source="blib2to3.pgen2.pgen" target="blib2to3.pgen2.grammar"/>
+<edge source="blib2to3.pgen2.pgen" target="blib2to3.pgen2.token"/>
+<edge source="blib2to3.pgen2.tokenize" target="blib2to3.pgen2"/>
+<edge source="blib2to3.pgen2.tokenize" target="blib2to3.pgen2.token"/>
+</graph></graphml>

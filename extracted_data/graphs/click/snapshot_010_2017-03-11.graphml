@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="click.core">
+  <data key="d0">click/core.py</data>
+  <data key="d1">1754</data>
+</node>
+<node id="click.decorators">
+  <data key="d0">click/decorators.py</data>
+  <data key="d1">308</data>
+</node>
+<node id="click.exceptions">
+  <data key="d0">click/exceptions.py</data>
+  <data key="d1">217</data>
+</node>
+<node id="click.formatting">
+  <data key="d0">click/formatting.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="click.globals">
+  <data key="d0">click/globals.py</data>
+  <data key="d1">48</data>
+</node>
+<node id="click.parser">
+  <data key="d0">click/parser.py</data>
+  <data key="d1">426</data>
+</node>
+<node id="click.termui">
+  <data key="d0">click/termui.py</data>
+  <data key="d1">549</data>
+</node>
+<node id="click.testing">
+  <data key="d0">click/testing.py</data>
+  <data key="d1">333</data>
+</node>
+<node id="click.types">
+  <data key="d0">click/types.py</data>
+  <data key="d1">591</data>
+</node>
+<node id="click.utils">
+  <data key="d0">click/utils.py</data>
+  <data key="d1">416</data>
+</node>
+<node id="click._bashcomplete">
+  <data key="d0">click/_bashcomplete.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="click._compat">
+  <data key="d0">click/_compat.py</data>
+  <data key="d1">651</data>
+</node>
+<node id="click._termui_impl">
+  <data key="d0">click/_termui_impl.py</data>
+  <data key="d1">556</data>
+</node>
+<node id="click._textwrap">
+  <data key="d0">click/_textwrap.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="click._unicodefun">
+  <data key="d0">click/_unicodefun.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="click._winconsole">
+  <data key="d0">click/_winconsole.py</data>
+  <data key="d1">273</data>
+</node>
+<node id="click">
+  <data key="d0">click/__init__.py</data>
+  <data key="d1">98</data>
+</node>
+<node id="docs.clickdoctools">
+  <data key="d0">docs/clickdoctools.py</data>
+  <data key="d1">275</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">219</data>
+</node>
+<node id="examples.aliases.aliases">
+  <data key="d0">examples/aliases/aliases.py</data>
+  <data key="d1">111</data>
+</node>
+<node id="examples.aliases.setup">
+  <data key="d0">examples/aliases/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.colors.colors">
+  <data key="d0">examples/colors/colors.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="examples.colors.setup">
+  <data key="d0">examples/colors/setup.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="examples.complex.setup">
+  <data key="d0">examples/complex/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.complex.complex.cli">
+  <data key="d0">examples/complex/complex/cli.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="examples.complex.complex">
+  <data key="d0">examples/complex/complex/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="examples.complex.complex.commands.cmd_init">
+  <data key="d0">examples/complex/complex/commands/cmd_init.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="examples.complex.complex.commands.cmd_status">
+  <data key="d0">examples/complex/complex/commands/cmd_status.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="examples.complex.complex.commands">
+  <data key="d0">examples/complex/complex/commands/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="examples.imagepipe.imagepipe">
+  <data key="d0">examples/imagepipe/imagepipe.py</data>
+  <data key="d1">266</data>
+</node>
+<node id="examples.imagepipe.setup">
+  <data key="d0">examples/imagepipe/setup.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="examples.inout.inout">
+  <data key="d0">examples/inout/inout.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="examples.inout.setup">
+  <data key="d0">examples/inout/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.naval.naval">
+  <data key="d0">examples/naval/naval.py</data>
+  <data key="d1">70</data>
+</node>
+<node id="examples.naval.setup">
+  <data key="d0">examples/naval/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.repo.repo">
+  <data key="d0">examples/repo/repo.py</data>
+  <data key="d1">151</data>
+</node>
+<node id="examples.repo.setup">
+  <data key="d0">examples/repo/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.termui.setup">
+  <data key="d0">examples/termui/setup.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="examples.termui.termui">
+  <data key="d0">examples/termui/termui.py</data>
+  <data key="d1">156</data>
+</node>
+<node id="examples.validation.setup">
+  <data key="d0">examples/validation/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.validation.validation">
+  <data key="d0">examples/validation/validation.py</data>
+  <data key="d1">44</data>
+</node>
+<edge source="click.core" target="click._unicodefun"/>
+<edge source="click.core" target="click._compat"/>
+<edge source="click.core" target="click.exceptions"/>
+<edge source="click.core" target="click.globals"/>
+<edge source="click.core" target="click.formatting"/>
+<edge source="click.core" target="click.decorators"/>
+<edge source="click.core" target="click.utils"/>
+<edge source="click.core" target="click.termui"/>
+<edge source="click.core" target="click.parser"/>
+<edge source="click.core" target="click.types"/>
+<edge source="click.core" target="click._bashcomplete"/>
+<edge source="click.decorators" target="click._unicodefun"/>
+<edge source="click.decorators" target="click._compat"/>
+<edge source="click.decorators" target="click.core"/>
+<edge source="click.decorators" target="click.globals"/>
+<edge source="click.decorators" target="click.utils"/>
+<edge source="click.exceptions" target="click._compat"/>
+<edge source="click.exceptions" target="click.utils"/>
+<edge source="click.formatting" target="click.termui"/>
+<edge source="click.formatting" target="click._textwrap"/>
+<edge source="click.formatting" target="click.parser"/>
+<edge source="click.formatting" target="click._compat"/>
+<edge source="click.parser" target="click.exceptions"/>
+<edge source="click.termui" target="click.types"/>
+<edge source="click.termui" target="click.exceptions"/>
+<edge source="click.termui" target="click.globals"/>
+<edge source="click.termui" target="click._termui_impl"/>
+<edge source="click.termui" target="click._compat"/>
+<edge source="click.termui" target="click.utils"/>
+<edge source="click.testing" target="click._compat"/>
+<edge source="click.types" target="click._compat"/>
+<edge source="click.types" target="click.utils"/>
+<edge source="click.types" target="click.exceptions"/>
+<edge source="click.utils" target="click._compat"/>
+<edge source="click.utils" target="click.globals"/>
+<edge source="click.utils" target="click._winconsole"/>
+<edge source="click.utils" target="click.exceptions"/>
+<edge source="click._bashcomplete" target="click.core"/>
+<edge source="click._bashcomplete" target="click.parser"/>
+<edge source="click._bashcomplete" target="click.utils"/>
+<edge source="click._compat" target="click._winconsole"/>
+<edge source="click._termui_impl" target="click._compat"/>
+<edge source="click._termui_impl" target="click.termui"/>
+<edge source="click._termui_impl" target="click.utils"/>
+<edge source="click._termui_impl" target="click.exceptions"/>
+<edge source="click._unicodefun" target="click._compat"/>
+<edge source="click._winconsole" target="click._compat"/>
+<edge source="docs.clickdoctools" target="click"/>
+<edge source="examples.aliases.aliases" target="click"/>
+<edge source="examples.colors.colors" target="click"/>
+<edge source="examples.complex.complex.cli" target="click"/>
+<edge source="examples.complex.complex.commands.cmd_init" target="click"/>
+<edge source="examples.complex.complex.commands.cmd_status" target="click"/>
+<edge source="examples.imagepipe.imagepipe" target="click"/>
+<edge source="examples.inout.inout" target="click"/>
+<edge source="examples.naval.naval" target="click"/>
+<edge source="examples.repo.repo" target="click"/>
+<edge source="examples.termui.termui" target="click"/>
+<edge source="examples.validation.validation" target="click"/>
+</graph></graphml>

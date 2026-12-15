@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="httpx._api">
+  <data key="d0">httpx/_api.py</data>
+  <data key="d1">445</data>
+</node>
+<node id="httpx._auth">
+  <data key="d0">httpx/_auth.py</data>
+  <data key="d1">347</data>
+</node>
+<node id="httpx._client">
+  <data key="d0">httpx/_client.py</data>
+  <data key="d1">2006</data>
+</node>
+<node id="httpx._compat">
+  <data key="d0">httpx/_compat.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="httpx._config">
+  <data key="d0">httpx/_config.py</data>
+  <data key="d1">369</data>
+</node>
+<node id="httpx._content">
+  <data key="d0">httpx/_content.py</data>
+  <data key="d1">238</data>
+</node>
+<node id="httpx._decoders">
+  <data key="d0">httpx/_decoders.py</data>
+  <data key="d1">324</data>
+</node>
+<node id="httpx._exceptions">
+  <data key="d0">httpx/_exceptions.py</data>
+  <data key="d1">343</data>
+</node>
+<node id="httpx._main">
+  <data key="d0">httpx/_main.py</data>
+  <data key="d1">506</data>
+</node>
+<node id="httpx._models">
+  <data key="d0">httpx/_models.py</data>
+  <data key="d1">1209</data>
+</node>
+<node id="httpx._multipart">
+  <data key="d0">httpx/_multipart.py</data>
+  <data key="d1">267</data>
+</node>
+<node id="httpx._status_codes">
+  <data key="d0">httpx/_status_codes.py</data>
+  <data key="d1">158</data>
+</node>
+<node id="httpx._types">
+  <data key="d0">httpx/_types.py</data>
+  <data key="d1">132</data>
+</node>
+<node id="httpx._urlparse">
+  <data key="d0">httpx/_urlparse.py</data>
+  <data key="d1">455</data>
+</node>
+<node id="httpx._urls">
+  <data key="d0">httpx/_urls.py</data>
+  <data key="d1">642</data>
+</node>
+<node id="httpx._utils">
+  <data key="d0">httpx/_utils.py</data>
+  <data key="d1">477</data>
+</node>
+<node id="httpx">
+  <data key="d0">httpx/__init__.py</data>
+  <data key="d1">138</data>
+</node>
+<node id="httpx.__version__">
+  <data key="d0">httpx/__version__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="httpx._transports.asgi">
+  <data key="d0">httpx/_transports/asgi.py</data>
+  <data key="d1">173</data>
+</node>
+<node id="httpx._transports.base">
+  <data key="d0">httpx/_transports/base.py</data>
+  <data key="d1">82</data>
+</node>
+<node id="httpx._transports.default">
+  <data key="d0">httpx/_transports/default.py</data>
+  <data key="d1">365</data>
+</node>
+<node id="httpx._transports.mock">
+  <data key="d0">httpx/_transports/mock.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="httpx._transports.wsgi">
+  <data key="d0">httpx/_transports/wsgi.py</data>
+  <data key="d1">143</data>
+</node>
+<node id="httpx._transports">
+  <data key="d0">httpx/_transports/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="httpx._api" target="httpx._models"/>
+<edge source="httpx._api" target="httpx._config"/>
+<edge source="httpx._api" target="httpx._types"/>
+<edge source="httpx._api" target="httpx._client"/>
+<edge source="httpx._auth" target="httpx._models"/>
+<edge source="httpx._auth" target="httpx._exceptions"/>
+<edge source="httpx._auth" target="httpx._utils"/>
+<edge source="httpx._client" target="httpx._models"/>
+<edge source="httpx._client" target="httpx._exceptions"/>
+<edge source="httpx._client" target="httpx._config"/>
+<edge source="httpx._client" target="httpx._types"/>
+<edge source="httpx._client" target="httpx._utils"/>
+<edge source="httpx._client" target="httpx._transports.base"/>
+<edge source="httpx._client" target="httpx._transports.default"/>
+<edge source="httpx._client" target="httpx._urls"/>
+<edge source="httpx._client" target="httpx._transports.asgi"/>
+<edge source="httpx._client" target="httpx._status_codes"/>
+<edge source="httpx._client" target="httpx._decoders"/>
+<edge source="httpx._client" target="httpx.__version__"/>
+<edge source="httpx._client" target="httpx._auth"/>
+<edge source="httpx._client" target="httpx._transports.wsgi"/>
+<edge source="httpx._config" target="httpx._types"/>
+<edge source="httpx._config" target="httpx._models"/>
+<edge source="httpx._config" target="httpx._urls"/>
+<edge source="httpx._config" target="httpx._utils"/>
+<edge source="httpx._config" target="httpx._compat"/>
+<edge source="httpx._content" target="httpx._exceptions"/>
+<edge source="httpx._content" target="httpx._types"/>
+<edge source="httpx._content" target="httpx._utils"/>
+<edge source="httpx._content" target="httpx._multipart"/>
+<edge source="httpx._decoders" target="httpx._compat"/>
+<edge source="httpx._decoders" target="httpx._exceptions"/>
+<edge source="httpx._exceptions" target="httpx._models"/>
+<edge source="httpx._main" target="httpx._models"/>
+<edge source="httpx._main" target="httpx._exceptions"/>
+<edge source="httpx._main" target="httpx._client"/>
+<edge source="httpx._main" target="httpx._status_codes"/>
+<edge source="httpx._models" target="httpx._exceptions"/>
+<edge source="httpx._models" target="httpx._decoders"/>
+<edge source="httpx._models" target="httpx._utils"/>
+<edge source="httpx._models" target="httpx._types"/>
+<edge source="httpx._models" target="httpx._content"/>
+<edge source="httpx._models" target="httpx._urls"/>
+<edge source="httpx._models" target="httpx._status_codes"/>
+<edge source="httpx._models" target="httpx._multipart"/>
+<edge source="httpx._multipart" target="httpx._utils"/>
+<edge source="httpx._multipart" target="httpx._types"/>
+<edge source="httpx._types" target="httpx._models"/>
+<edge source="httpx._types" target="httpx._config"/>
+<edge source="httpx._types" target="httpx._urls"/>
+<edge source="httpx._types" target="httpx._auth"/>
+<edge source="httpx._urlparse" target="httpx._exceptions"/>
+<edge source="httpx._urls" target="httpx._types"/>
+<edge source="httpx._urls" target="httpx._urlparse"/>
+<edge source="httpx._urls" target="httpx._utils"/>
+<edge source="httpx._utils" target="httpx._types"/>
+<edge source="httpx._utils" target="httpx._urls"/>
+<edge source="httpx._transports.asgi" target="httpx._models"/>
+<edge source="httpx._transports.asgi" target="httpx._types"/>
+<edge source="httpx._transports.asgi" target="httpx._transports.base"/>
+<edge source="httpx._transports.base" target="httpx._models"/>
+<edge source="httpx._transports.default" target="httpx._models"/>
+<edge source="httpx._transports.default" target="httpx._exceptions"/>
+<edge source="httpx._transports.default" target="httpx._config"/>
+<edge source="httpx._transports.default" target="httpx._transports.base"/>
+<edge source="httpx._transports.default" target="httpx._types"/>
+<edge source="httpx._transports.mock" target="httpx._models"/>
+<edge source="httpx._transports.mock" target="httpx._transports.base"/>
+<edge source="httpx._transports.wsgi" target="httpx._models"/>
+<edge source="httpx._transports.wsgi" target="httpx._types"/>
+<edge source="httpx._transports.wsgi" target="httpx._transports.base"/>
+</graph></graphml>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">53</data>
+</node>
+<node id="test_requests">
+  <data key="d0">test_requests.py</data>
+  <data key="d1">161</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">232</data>
+</node>
+<node id="requests.api">
+  <data key="d0">requests/api.py</data>
+  <data key="d1">115</data>
+</node>
+<node id="requests.async">
+  <data key="d0">requests/async.py</data>
+  <data key="d1">48</data>
+</node>
+<node id="requests.core">
+  <data key="d0">requests/core.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="requests.models">
+  <data key="d0">requests/models.py</data>
+  <data key="d1">435</data>
+</node>
+<node id="requests.monkeys">
+  <data key="d0">requests/monkeys.py</data>
+  <data key="d1">81</data>
+</node>
+<node id="requests.patches">
+  <data key="d0">requests/patches.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="requests.structures">
+  <data key="d0">requests/structures.py</data>
+  <data key="d1">360</data>
+</node>
+<node id="requests">
+  <data key="d0">requests/__init__.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="requests.packages">
+  <data key="d0">requests/packages/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="requests.packages.poster.encode">
+  <data key="d0">requests/packages/poster/encode.py</data>
+  <data key="d1">414</data>
+</node>
+<node id="requests.packages.poster.streaminghttp">
+  <data key="d0">requests/packages/poster/streaminghttp.py</data>
+  <data key="d1">199</data>
+</node>
+<node id="requests.packages.poster">
+  <data key="d0">requests/packages/poster/__init__.py</data>
+  <data key="d1">34</data>
+</node>
+<edge source="setup" target="requests"/>
+<edge source="test_requests" target="requests"/>
+<edge source="requests.api" target="requests.models"/>
+<edge source="requests.api" target="requests"/>
+<edge source="requests.async" target="requests.core"/>
+<edge source="requests.core" target="requests.api"/>
+<edge source="requests.core" target="requests.models"/>
+<edge source="requests.packages" target="requests"/>
+<edge source="requests.packages.poster" target="requests.packages"/>
+</graph></graphml>

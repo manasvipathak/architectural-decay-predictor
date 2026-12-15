@@ -1,0 +1,476 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="invokefile">
+  <data key="d0">invokefile.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">58</data>
+</node>
+<node id="tasks">
+  <data key="d0">tasks.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="test_requests">
+  <data key="d0">test_requests.py</data>
+  <data key="d1">670</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">243</data>
+</node>
+<node id="docs._themes.flask_theme_support">
+  <data key="d0">docs/_themes/flask_theme_support.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.adapters">
+  <data key="d0">requests/adapters.py</data>
+  <data key="d1">333</data>
+</node>
+<node id="requests.api">
+  <data key="d0">requests/api.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="requests.auth">
+  <data key="d0">requests/auth.py</data>
+  <data key="d1">177</data>
+</node>
+<node id="requests.certs">
+  <data key="d0">requests/certs.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="requests.compat">
+  <data key="d0">requests/compat.py</data>
+  <data key="d1">113</data>
+</node>
+<node id="requests.cookies">
+  <data key="d0">requests/cookies.py</data>
+  <data key="d1">385</data>
+</node>
+<node id="requests.exceptions">
+  <data key="d0">requests/exceptions.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="requests.hooks">
+  <data key="d0">requests/hooks.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="requests.models">
+  <data key="d0">requests/models.py</data>
+  <data key="d1">678</data>
+</node>
+<node id="requests.sessions">
+  <data key="d0">requests/sessions.py</data>
+  <data key="d1">511</data>
+</node>
+<node id="requests.status_codes">
+  <data key="d0">requests/status_codes.py</data>
+  <data key="d1">87</data>
+</node>
+<node id="requests.structures">
+  <data key="d0">requests/structures.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="requests.utils">
+  <data key="d0">requests/utils.py</data>
+  <data key="d1">550</data>
+</node>
+<node id="requests">
+  <data key="d0">requests/__init__.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="requests.packages">
+  <data key="d0">requests/packages/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="requests.packages.charade.big5freq">
+  <data key="d0">requests/packages/charade/big5freq.py</data>
+  <data key="d1">925</data>
+</node>
+<node id="requests.packages.charade.big5prober">
+  <data key="d0">requests/packages/charade/big5prober.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="requests.packages.charade.chardistribution">
+  <data key="d0">requests/packages/charade/chardistribution.py</data>
+  <data key="d1">231</data>
+</node>
+<node id="requests.packages.charade.charsetgroupprober">
+  <data key="d0">requests/packages/charade/charsetgroupprober.py</data>
+  <data key="d1">106</data>
+</node>
+<node id="requests.packages.charade.charsetprober">
+  <data key="d0">requests/packages/charade/charsetprober.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="requests.packages.charade.codingstatemachine">
+  <data key="d0">requests/packages/charade/codingstatemachine.py</data>
+  <data key="d1">61</data>
+</node>
+<node id="requests.packages.charade.compat">
+  <data key="d0">requests/packages/charade/compat.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="requests.packages.charade.constants">
+  <data key="d0">requests/packages/charade/constants.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="requests.packages.charade.cp949prober">
+  <data key="d0">requests/packages/charade/cp949prober.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="requests.packages.charade.escprober">
+  <data key="d0">requests/packages/charade/escprober.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.packages.charade.escsm">
+  <data key="d0">requests/packages/charade/escsm.py</data>
+  <data key="d1">242</data>
+</node>
+<node id="requests.packages.charade.eucjpprober">
+  <data key="d0">requests/packages/charade/eucjpprober.py</data>
+  <data key="d1">90</data>
+</node>
+<node id="requests.packages.charade.euckrfreq">
+  <data key="d0">requests/packages/charade/euckrfreq.py</data>
+  <data key="d1">596</data>
+</node>
+<node id="requests.packages.charade.euckrprober">
+  <data key="d0">requests/packages/charade/euckrprober.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="requests.packages.charade.euctwfreq">
+  <data key="d0">requests/packages/charade/euctwfreq.py</data>
+  <data key="d1">428</data>
+</node>
+<node id="requests.packages.charade.euctwprober">
+  <data key="d0">requests/packages/charade/euctwprober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.charade.gb2312freq">
+  <data key="d0">requests/packages/charade/gb2312freq.py</data>
+  <data key="d1">472</data>
+</node>
+<node id="requests.packages.charade.gb2312prober">
+  <data key="d0">requests/packages/charade/gb2312prober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.charade.hebrewprober">
+  <data key="d0">requests/packages/charade/hebrewprober.py</data>
+  <data key="d1">283</data>
+</node>
+<node id="requests.packages.charade.jisfreq">
+  <data key="d0">requests/packages/charade/jisfreq.py</data>
+  <data key="d1">569</data>
+</node>
+<node id="requests.packages.charade.jpcntx">
+  <data key="d0">requests/packages/charade/jpcntx.py</data>
+  <data key="d1">219</data>
+</node>
+<node id="requests.packages.charade.langbulgarianmodel">
+  <data key="d0">requests/packages/charade/langbulgarianmodel.py</data>
+  <data key="d1">229</data>
+</node>
+<node id="requests.packages.charade.langcyrillicmodel">
+  <data key="d0">requests/packages/charade/langcyrillicmodel.py</data>
+  <data key="d1">329</data>
+</node>
+<node id="requests.packages.charade.langgreekmodel">
+  <data key="d0">requests/packages/charade/langgreekmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.charade.langhebrewmodel">
+  <data key="d0">requests/packages/charade/langhebrewmodel.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="requests.packages.charade.langhungarianmodel">
+  <data key="d0">requests/packages/charade/langhungarianmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.charade.langthaimodel">
+  <data key="d0">requests/packages/charade/langthaimodel.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="requests.packages.charade.latin1prober">
+  <data key="d0">requests/packages/charade/latin1prober.py</data>
+  <data key="d1">139</data>
+</node>
+<node id="requests.packages.charade.mbcharsetprober">
+  <data key="d0">requests/packages/charade/mbcharsetprober.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.packages.charade.mbcsgroupprober">
+  <data key="d0">requests/packages/charade/mbcsgroupprober.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="requests.packages.charade.mbcssm">
+  <data key="d0">requests/packages/charade/mbcssm.py</data>
+  <data key="d1">575</data>
+</node>
+<node id="requests.packages.charade.sbcharsetprober">
+  <data key="d0">requests/packages/charade/sbcharsetprober.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="requests.packages.charade.sbcsgroupprober">
+  <data key="d0">requests/packages/charade/sbcsgroupprober.py</data>
+  <data key="d1">69</data>
+</node>
+<node id="requests.packages.charade.sjisprober">
+  <data key="d0">requests/packages/charade/sjisprober.py</data>
+  <data key="d1">91</data>
+</node>
+<node id="requests.packages.charade.universaldetector">
+  <data key="d0">requests/packages/charade/universaldetector.py</data>
+  <data key="d1">172</data>
+</node>
+<node id="requests.packages.charade.utf8prober">
+  <data key="d0">requests/packages/charade/utf8prober.py</data>
+  <data key="d1">76</data>
+</node>
+<node id="requests.packages.charade">
+  <data key="d0">requests/packages/charade/__init__.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="requests.packages.urllib3.connectionpool">
+  <data key="d0">requests/packages/urllib3/connectionpool.py</data>
+  <data key="d1">597</data>
+</node>
+<node id="requests.packages.urllib3.exceptions">
+  <data key="d0">requests/packages/urllib3/exceptions.py</data>
+  <data key="d1">95</data>
+</node>
+<node id="requests.packages.urllib3.filepost">
+  <data key="d0">requests/packages/urllib3/filepost.py</data>
+  <data key="d1">98</data>
+</node>
+<node id="requests.packages.urllib3.poolmanager">
+  <data key="d0">requests/packages/urllib3/poolmanager.py</data>
+  <data key="d1">192</data>
+</node>
+<node id="requests.packages.urllib3.request">
+  <data key="d0">requests/packages/urllib3/request.py</data>
+  <data key="d1">142</data>
+</node>
+<node id="requests.packages.urllib3.response">
+  <data key="d0">requests/packages/urllib3/response.py</data>
+  <data key="d1">241</data>
+</node>
+<node id="requests.packages.urllib3.util">
+  <data key="d0">requests/packages/urllib3/util.py</data>
+  <data key="d1">378</data>
+</node>
+<node id="requests.packages.urllib3._collections">
+  <data key="d0">requests/packages/urllib3/_collections.py</data>
+  <data key="d1">94</data>
+</node>
+<node id="requests.packages.urllib3">
+  <data key="d0">requests/packages/urllib3/__init__.py</data>
+  <data key="d1">58</data>
+</node>
+<node id="requests.packages.urllib3.contrib.ntlmpool">
+  <data key="d0">requests/packages/urllib3/contrib/ntlmpool.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="requests.packages.urllib3.contrib.pyopenssl">
+  <data key="d0">requests/packages/urllib3/contrib/pyopenssl.py</data>
+  <data key="d1">167</data>
+</node>
+<node id="requests.packages.urllib3.contrib">
+  <data key="d0">requests/packages/urllib3/contrib/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="requests.packages.urllib3.packages.ordered_dict">
+  <data key="d0">requests/packages/urllib3/packages/ordered_dict.py</data>
+  <data key="d1">260</data>
+</node>
+<node id="requests.packages.urllib3.packages.six">
+  <data key="d0">requests/packages/urllib3/packages/six.py</data>
+  <data key="d1">385</data>
+</node>
+<node id="requests.packages.urllib3.packages">
+  <data key="d0">requests/packages/urllib3/packages/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="requests.packages.urllib3.packages.ssl_match_hostname">
+  <data key="d0">requests/packages/urllib3/packages/ssl_match_hostname/__init__.py</data>
+  <data key="d1">61</data>
+</node>
+<edge source="setup" target="requests"/>
+<edge source="tasks" target="requests"/>
+<edge source="test_requests" target="requests.compat"/>
+<edge source="test_requests" target="requests.cookies"/>
+<edge source="test_requests" target="requests.adapters"/>
+<edge source="test_requests" target="requests.auth"/>
+<edge source="test_requests" target="requests.structures"/>
+<edge source="test_requests" target="requests"/>
+<edge source="docs.conf" target="requests"/>
+<edge source="requests.adapters" target="requests.packages.urllib3.response"/>
+<edge source="requests.adapters" target="requests.auth"/>
+<edge source="requests.adapters" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.adapters" target="requests.exceptions"/>
+<edge source="requests.adapters" target="requests.compat"/>
+<edge source="requests.adapters" target="requests.cookies"/>
+<edge source="requests.adapters" target="requests.utils"/>
+<edge source="requests.adapters" target="requests.models"/>
+<edge source="requests.adapters" target="requests.packages.urllib3.poolmanager"/>
+<edge source="requests.adapters" target="requests.structures"/>
+<edge source="requests.api" target="requests.sessions"/>
+<edge source="requests.api" target="requests"/>
+<edge source="requests.auth" target="requests.compat"/>
+<edge source="requests.auth" target="requests.utils"/>
+<edge source="requests.compat" target="requests.packages"/>
+<edge source="requests.compat" target="requests.packages.urllib3.packages.ordered_dict"/>
+<edge source="requests.compat" target="requests.packages.charade"/>
+<edge source="requests.cookies" target="requests.compat"/>
+<edge source="requests.models" target="requests.compat"/>
+<edge source="requests.models" target="requests.packages.urllib3.filepost"/>
+<edge source="requests.models" target="requests.utils"/>
+<edge source="requests.models" target="requests.hooks"/>
+<edge source="requests.models" target="requests.cookies"/>
+<edge source="requests.models" target="requests.exceptions"/>
+<edge source="requests.models" target="requests.auth"/>
+<edge source="requests.models" target="requests.structures"/>
+<edge source="requests.sessions" target="requests.hooks"/>
+<edge source="requests.sessions" target="requests.compat"/>
+<edge source="requests.sessions" target="requests.cookies"/>
+<edge source="requests.sessions" target="requests.exceptions"/>
+<edge source="requests.sessions" target="requests.adapters"/>
+<edge source="requests.sessions" target="requests.utils"/>
+<edge source="requests.sessions" target="requests.models"/>
+<edge source="requests.sessions" target="requests.status_codes"/>
+<edge source="requests.status_codes" target="requests.structures"/>
+<edge source="requests.utils" target="requests.compat"/>
+<edge source="requests.utils" target="requests.cookies"/>
+<edge source="requests.utils" target="requests.certs"/>
+<edge source="requests.utils" target="requests"/>
+<edge source="requests.utils" target="requests.structures"/>
+<edge source="requests" target="requests.packages.urllib3.contrib.pyopenssl"/>
+<edge source="requests" target="requests.packages.urllib3.contrib"/>
+<edge source="requests.packages" target="requests"/>
+<edge source="requests.packages.charade.big5prober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.big5prober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.big5prober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.big5prober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.gb2312freq"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.euctwfreq"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.big5freq"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.euckrfreq"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.jisfreq"/>
+<edge source="requests.packages.charade.chardistribution" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.charsetgroupprober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.charsetgroupprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.charsetgroupprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.charsetprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.charsetprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.codingstatemachine" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.codingstatemachine" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.cp949prober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.cp949prober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.cp949prober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.cp949prober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade.escsm"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.escprober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.escsm" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.jpcntx"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.eucjpprober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.euckrprober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.euckrprober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.euckrprober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.euckrprober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.euctwprober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.euctwprober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.euctwprober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.euctwprober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.gb2312prober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.gb2312prober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.gb2312prober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.gb2312prober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.hebrewprober" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.hebrewprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.hebrewprober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.jpcntx" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.latin1prober" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.latin1prober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.latin1prober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.mbcharsetprober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.mbcharsetprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.mbcharsetprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.utf8prober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.gb2312prober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.euckrprober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.big5prober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.euctwprober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.sjisprober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.eucjpprober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.cp949prober"/>
+<edge source="requests.packages.charade.mbcsgroupprober" target="requests.packages.charade.charsetgroupprober"/>
+<edge source="requests.packages.charade.mbcssm" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.sbcharsetprober" target="requests.packages.charade.compat"/>
+<edge source="requests.packages.charade.sbcharsetprober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.sbcharsetprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.sbcharsetprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langhungarianmodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langbulgarianmodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langcyrillicmodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langgreekmodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langthaimodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.langhebrewmodel"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.sbcharsetprober"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.charsetgroupprober"/>
+<edge source="requests.packages.charade.sbcsgroupprober" target="requests.packages.charade.hebrewprober"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.jpcntx"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.mbcharsetprober"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.sjisprober" target="requests.packages.charade.chardistribution"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade.sbcsgroupprober"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade.mbcsgroupprober"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade.escprober"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.universaldetector" target="requests.packages.charade.latin1prober"/>
+<edge source="requests.packages.charade.utf8prober" target="requests.packages.charade.mbcssm"/>
+<edge source="requests.packages.charade.utf8prober" target="requests.packages.charade.charsetprober"/>
+<edge source="requests.packages.charade.utf8prober" target="requests.packages.charade"/>
+<edge source="requests.packages.charade.utf8prober" target="requests.packages.charade.constants"/>
+<edge source="requests.packages.charade.utf8prober" target="requests.packages.charade.codingstatemachine"/>
+<edge source="requests.packages.charade" target="requests.packages"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.util"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.response"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages.ssl_match_hostname"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.request"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.filepost" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.filepost" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3._collections"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.connectionpool"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.request"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.util"/>
+<edge source="requests.packages.urllib3.request" target="requests.packages.urllib3.filepost"/>
+<edge source="requests.packages.urllib3.response" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.response" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3._collections" target="requests.packages.urllib3.packages.ordered_dict"/>
+<edge source="requests.packages.urllib3" target="requests.packages"/>
+<edge source="requests.packages.urllib3.contrib.pyopenssl" target="requests.packages.urllib3.connectionpool"/>
+<edge source="requests.packages.urllib3.contrib.pyopenssl" target="requests.packages.urllib3"/>
+<edge source="requests.packages.urllib3.contrib.pyopenssl" target="requests.packages.urllib3.util"/>
+<edge source="requests.packages.urllib3.packages" target="requests.packages.urllib3"/>
+</graph></graphml>

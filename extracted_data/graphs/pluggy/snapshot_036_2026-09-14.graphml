@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">129</data>
+</node>
+<node id="docs.examples.toy-example">
+  <data key="d0">docs/examples/toy-example.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs.examples.eggsample.setup">
+  <data key="d0">docs/examples/eggsample/setup.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.hookspecs">
+  <data key="d0">docs/examples/eggsample/eggsample/hookspecs.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.host">
+  <data key="d0">docs/examples/eggsample/eggsample/host.py</data>
+  <data key="d1">59</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.lib">
+  <data key="d0">docs/examples/eggsample/eggsample/lib.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.eggsample.eggsample">
+  <data key="d0">docs/examples/eggsample/eggsample/__init__.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs.examples.eggsample-spam.eggsample_spam">
+  <data key="d0">docs/examples/eggsample-spam/eggsample_spam.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.eggsample-spam.setup">
+  <data key="d0">docs/examples/eggsample-spam/setup.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="downstream.run_downstream">
+  <data key="d0">downstream/run_downstream.py</data>
+  <data key="d1">306</data>
+</node>
+<node id="scripts.release">
+  <data key="d0">scripts/release.py</data>
+  <data key="d1">74</data>
+</node>
+<node id="scripts.towncrier-draft-to-file">
+  <data key="d0">scripts/towncrier-draft-to-file.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="src.pluggy._callers">
+  <data key="d0">src/pluggy/_callers.py</data>
+  <data key="d1">174</data>
+</node>
+<node id="src.pluggy._compat">
+  <data key="d0">src/pluggy/_compat.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="src.pluggy._hooks">
+  <data key="d0">src/pluggy/_hooks.py</data>
+  <data key="d1">752</data>
+</node>
+<node id="src.pluggy._manager">
+  <data key="d0">src/pluggy/_manager.py</data>
+  <data key="d1">617</data>
+</node>
+<node id="src.pluggy._result">
+  <data key="d0">src/pluggy/_result.py</data>
+  <data key="d1">107</data>
+</node>
+<node id="src.pluggy._tracing">
+  <data key="d0">src/pluggy/_tracing.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="src.pluggy._warnings">
+  <data key="d0">src/pluggy/_warnings.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="src.pluggy">
+  <data key="d0">src/pluggy/__init__.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="testing.benchmark">
+  <data key="d0">testing/benchmark.py</data>
+  <data key="d1">199</data>
+</node>
+<node id="testing.conftest">
+  <data key="d0">testing/conftest.py</data>
+  <data key="d1">25</data>
+</node>
+<edge source="src.pluggy._callers" target="src.pluggy._hooks"/>
+<edge source="src.pluggy._callers" target="src.pluggy._warnings"/>
+<edge source="src.pluggy._callers" target="src.pluggy._result"/>
+<edge source="src.pluggy._hooks" target="src.pluggy._result"/>
+<edge source="src.pluggy._manager" target="src.pluggy._hooks"/>
+<edge source="src.pluggy._manager" target="src.pluggy._compat"/>
+<edge source="src.pluggy._manager" target="src.pluggy._result"/>
+<edge source="src.pluggy._manager" target="src.pluggy._callers"/>
+<edge source="src.pluggy._manager" target="src.pluggy._tracing"/>
+<edge source="src.pluggy._manager" target="src.pluggy"/>
+</graph></graphml>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">71</data>
+</node>
+<node id="docs.examples.firstexample">
+  <data key="d0">docs/examples/firstexample.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="pluggy.callers">
+  <data key="d0">pluggy/callers.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="pluggy.hooks">
+  <data key="d0">pluggy/hooks.py</data>
+  <data key="d1">303</data>
+</node>
+<node id="pluggy.manager">
+  <data key="d0">pluggy/manager.py</data>
+  <data key="d1">309</data>
+</node>
+<node id="pluggy._tracing">
+  <data key="d0">pluggy/_tracing.py</data>
+  <data key="d1">85</data>
+</node>
+<node id="pluggy">
+  <data key="d0">pluggy/__init__.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="testing.benchmark">
+  <data key="d0">testing/benchmark.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="testing.conftest">
+  <data key="d0">testing/conftest.py</data>
+  <data key="d1">30</data>
+</node>
+<edge source="docs.examples.firstexample" target="pluggy"/>
+<edge source="pluggy.hooks" target="pluggy.callers"/>
+<edge source="pluggy.manager" target="pluggy.hooks"/>
+<edge source="pluggy.manager" target="pluggy._tracing"/>
+<edge source="pluggy.manager" target="pluggy"/>
+<edge source="pluggy._tracing" target="pluggy.callers"/>
+<edge source="testing.benchmark" target="pluggy.hooks"/>
+<edge source="testing.benchmark" target="pluggy"/>
+<edge source="testing.benchmark" target="pluggy.callers"/>
+<edge source="testing.conftest" target="pluggy"/>
+</graph></graphml>

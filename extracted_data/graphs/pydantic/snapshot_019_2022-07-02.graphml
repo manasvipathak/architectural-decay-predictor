@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id=".github.set_version">
+  <data key="d0">.github/set_version.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="profiling.dict_model">
+  <data key="d0">profiling/dict_model.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="pydantic_core._types">
+  <data key="d0">pydantic_core/_types.py</data>
+  <data key="d1">280</data>
+</node>
+<node id="pydantic_core">
+  <data key="d0">pydantic_core/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<edge source="profiling.dict_model" target="pydantic_core"/>
+</graph></graphml>

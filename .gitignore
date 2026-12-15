@@ -1,0 +1,6 @@
+cloned_repos/
+custom_repos/
+__pycache__/
+*.pyc
+.venv/
+venv/

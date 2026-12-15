@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">56</data>
+</node>
+<node id="test_requests">
+  <data key="d0">test_requests.py</data>
+  <data key="d1">370</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">244</data>
+</node>
+<node id="docs._themes.flask_theme_support">
+  <data key="d0">docs/_themes/flask_theme_support.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.api">
+  <data key="d0">requests/api.py</data>
+  <data key="d1">184</data>
+</node>
+<node id="requests.async">
+  <data key="d0">requests/async.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.config">
+  <data key="d0">requests/config.py</data>
+  <data key="d1">59</data>
+</node>
+<node id="requests.core">
+  <data key="d0">requests/core.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="requests.exceptions">
+  <data key="d0">requests/exceptions.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="requests.models">
+  <data key="d0">requests/models.py</data>
+  <data key="d1">564</data>
+</node>
+<node id="requests.monkeys">
+  <data key="d0">requests/monkeys.py</data>
+  <data key="d1">148</data>
+</node>
+<node id="requests.patches">
+  <data key="d0">requests/patches.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="requests.structures">
+  <data key="d0">requests/structures.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="requests">
+  <data key="d0">requests/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="requests.packages">
+  <data key="d0">requests/packages/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="requests.packages.poster.encode">
+  <data key="d0">requests/packages/poster/encode.py</data>
+  <data key="d1">414</data>
+</node>
+<node id="requests.packages.poster.streaminghttp">
+  <data key="d0">requests/packages/poster/streaminghttp.py</data>
+  <data key="d1">199</data>
+</node>
+<node id="requests.packages.poster">
+  <data key="d0">requests/packages/poster/__init__.py</data>
+  <data key="d1">34</data>
+</node>
+<edge source="setup" target="requests"/>
+<edge source="test_requests" target="requests"/>
+<edge source="docs.conf" target="requests"/>
+<edge source="requests.api" target="requests.models"/>
+<edge source="requests.async" target="requests.core"/>
+<edge source="requests.packages" target="requests"/>
+<edge source="requests.packages.poster" target="requests.packages"/>
+</graph></graphml>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="pydantic.fields">
+  <data key="d0">pydantic/fields.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="pydantic.main">
+  <data key="d0">pydantic/main.py</data>
+  <data key="d1">53</data>
+</node>
+<node id="pydantic.meta">
+  <data key="d0">pydantic/meta.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="pydantic.settings">
+  <data key="d0">pydantic/settings.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="pydantic.types">
+  <data key="d0">pydantic/types.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.version">
+  <data key="d0">pydantic/version.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic">
+  <data key="d0">pydantic/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="pydantic.utils.dsn">
+  <data key="d0">pydantic/utils/dsn.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="pydantic.utils.python">
+  <data key="d0">pydantic/utils/python.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="pydantic.utils">
+  <data key="d0">pydantic/utils/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="pydantic.settings" target="pydantic.main"/>
+<edge source="pydantic.utils.dsn" target="pydantic.utils"/>
+</graph></graphml>

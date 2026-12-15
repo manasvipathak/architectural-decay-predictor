@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="click">
+  <data key="d0">click.py</data>
+  <data key="d1">1533</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">217</data>
+</node>
+<node id="examples.repo.repo">
+  <data key="d0">examples/repo/repo.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="examples.repo.setup">
+  <data key="d0">examples/repo/setup.py</data>
+  <data key="d1">15</data>
+</node>
+<edge source="examples.repo.repo" target="click"/>
+</graph></graphml>

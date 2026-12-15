@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">70</data>
+</node>
+<node id="http3.api">
+  <data key="d0">http3/api.py</data>
+  <data key="d1">272</data>
+</node>
+<node id="http3.auth">
+  <data key="d0">http3/auth.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="http3.client">
+  <data key="d0">http3/client.py</data>
+  <data key="d1">895</data>
+</node>
+<node id="http3.concurrency">
+  <data key="d0">http3/concurrency.py</data>
+  <data key="d1">271</data>
+</node>
+<node id="http3.config">
+  <data key="d0">http3/config.py</data>
+  <data key="d1">216</data>
+</node>
+<node id="http3.decoders">
+  <data key="d0">http3/decoders.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="http3.exceptions">
+  <data key="d0">http3/exceptions.py</data>
+  <data key="d1">135</data>
+</node>
+<node id="http3.interfaces">
+  <data key="d0">http3/interfaces.py</data>
+  <data key="d1">229</data>
+</node>
+<node id="http3.models">
+  <data key="d0">http3/models.py</data>
+  <data key="d1">1156</data>
+</node>
+<node id="http3.multipart">
+  <data key="d0">http3/multipart.py</data>
+  <data key="d1">100</data>
+</node>
+<node id="http3.status_codes">
+  <data key="d0">http3/status_codes.py</data>
+  <data key="d1">126</data>
+</node>
+<node id="http3.utils">
+  <data key="d0">http3/utils.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="http3">
+  <data key="d0">http3/__init__.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="http3.__version__">
+  <data key="d0">http3/__version__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="http3.dispatch.asgi">
+  <data key="d0">http3/dispatch/asgi.py</data>
+  <data key="d1">187</data>
+</node>
+<node id="http3.dispatch.connection">
+  <data key="d0">http3/dispatch/connection.py</data>
+  <data key="d1">109</data>
+</node>
+<node id="http3.dispatch.connection_pool">
+  <data key="d0">http3/dispatch/connection_pool.py</data>
+  <data key="d1">178</data>
+</node>
+<node id="http3.dispatch.http11">
+  <data key="d0">http3/dispatch/http11.py</data>
+  <data key="d1">190</data>
+</node>
+<node id="http3.dispatch.http2">
+  <data key="d0">http3/dispatch/http2.py</data>
+  <data key="d1">178</data>
+</node>
+<node id="http3.dispatch.threaded">
+  <data key="d0">http3/dispatch/threaded.py</data>
+  <data key="d1">96</data>
+</node>
+<node id="http3.dispatch.wsgi">
+  <data key="d0">http3/dispatch/wsgi.py</data>
+  <data key="d1">154</data>
+</node>
+<node id="http3.dispatch">
+  <data key="d0">http3/dispatch/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<edge source="http3.api" target="http3.models"/>
+<edge source="http3.api" target="http3.config"/>
+<edge source="http3.api" target="http3.client"/>
+<edge source="http3.auth" target="http3.models"/>
+<edge source="http3.client" target="http3.dispatch.threaded"/>
+<edge source="http3.client" target="http3.interfaces"/>
+<edge source="http3.client" target="http3.dispatch.wsgi"/>
+<edge source="http3.client" target="http3.models"/>
+<edge source="http3.client" target="http3.exceptions"/>
+<edge source="http3.client" target="http3.status_codes"/>
+<edge source="http3.client" target="http3.dispatch.connection_pool"/>
+<edge source="http3.client" target="http3.config"/>
+<edge source="http3.client" target="http3.dispatch.asgi"/>
+<edge source="http3.client" target="http3.concurrency"/>
+<edge source="http3.client" target="http3.auth"/>
+<edge source="http3.concurrency" target="http3.exceptions"/>
+<edge source="http3.concurrency" target="http3.interfaces"/>
+<edge source="http3.concurrency" target="http3.config"/>
+<edge source="http3.config" target="http3.__version__"/>
+<edge source="http3.decoders" target="http3.exceptions"/>
+<edge source="http3.interfaces" target="http3.models"/>
+<edge source="http3.interfaces" target="http3.config"/>
+<edge source="http3.models" target="http3.decoders"/>
+<edge source="http3.models" target="http3.exceptions"/>
+<edge source="http3.models" target="http3.utils"/>
+<edge source="http3.models" target="http3.status_codes"/>
+<edge source="http3.models" target="http3.config"/>
+<edge source="http3.models" target="http3.multipart"/>
+<edge source="http3.dispatch.asgi" target="http3.config"/>
+<edge source="http3.dispatch.asgi" target="http3.models"/>
+<edge source="http3.dispatch.asgi" target="http3.interfaces"/>
+<edge source="http3.dispatch.connection" target="http3.models"/>
+<edge source="http3.dispatch.connection" target="http3.config"/>
+<edge source="http3.dispatch.connection" target="http3.interfaces"/>
+<edge source="http3.dispatch.connection" target="http3.exceptions"/>
+<edge source="http3.dispatch.connection" target="http3.concurrency"/>
+<edge source="http3.dispatch.connection" target="http3.dispatch.http2"/>
+<edge source="http3.dispatch.connection" target="http3.dispatch.http11"/>
+<edge source="http3.dispatch.connection_pool" target="http3.decoders"/>
+<edge source="http3.dispatch.connection_pool" target="http3.models"/>
+<edge source="http3.dispatch.connection_pool" target="http3.config"/>
+<edge source="http3.dispatch.connection_pool" target="http3.interfaces"/>
+<edge source="http3.dispatch.connection_pool" target="http3.dispatch.connection"/>
+<edge source="http3.dispatch.connection_pool" target="http3.concurrency"/>
+<edge source="http3.dispatch.connection_pool" target="http3.exceptions"/>
+<edge source="http3.dispatch.http11" target="http3.interfaces"/>
+<edge source="http3.dispatch.http11" target="http3.models"/>
+<edge source="http3.dispatch.http11" target="http3.concurrency"/>
+<edge source="http3.dispatch.http11" target="http3.config"/>
+<edge source="http3.dispatch.http11" target="http3.exceptions"/>
+<edge source="http3.dispatch.http2" target="http3.interfaces"/>
+<edge source="http3.dispatch.http2" target="http3.models"/>
+<edge source="http3.dispatch.http2" target="http3.concurrency"/>
+<edge source="http3.dispatch.http2" target="http3.config"/>
+<edge source="http3.dispatch.http2" target="http3.exceptions"/>
+<edge source="http3.dispatch.threaded" target="http3.config"/>
+<edge source="http3.dispatch.threaded" target="http3.models"/>
+<edge source="http3.dispatch.threaded" target="http3.interfaces"/>
+<edge source="http3.dispatch.wsgi" target="http3.config"/>
+<edge source="http3.dispatch.wsgi" target="http3.interfaces"/>
+<edge source="http3.dispatch.wsgi" target="http3.models"/>
+</graph></graphml>

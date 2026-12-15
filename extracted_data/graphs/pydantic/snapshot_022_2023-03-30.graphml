@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="generate_self_schema">
+  <data key="d0">generate_self_schema.py</data>
+  <data key="d1">223</data>
+</node>
+<node id=".github.check_version">
+  <data key="d0">.github/check_version.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="profiling.dict_model">
+  <data key="d0">profiling/dict_model.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="pydantic_core.core_schema">
+  <data key="d0">pydantic_core/core_schema.py</data>
+  <data key="d1">3451</data>
+</node>
+<node id="pydantic_core">
+  <data key="d0">pydantic_core/__init__.py</data>
+  <data key="d1">59</data>
+</node>
+<node id="wasm-preview.run_tests">
+  <data key="d0">wasm-preview/run_tests.py</data>
+  <data key="d1">51</data>
+</node>
+<edge source="generate_self_schema" target="pydantic_core.core_schema"/>
+<edge source="generate_self_schema" target="pydantic_core"/>
+<edge source="profiling.dict_model" target="pydantic_core"/>
+</graph></graphml>

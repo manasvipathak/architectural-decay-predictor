@@ -1,0 +1,1038 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="docs.src.additional_responses.tutorial001">
+  <data key="d0">docs/src/additional_responses/tutorial001.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.additional_responses.tutorial002">
+  <data key="d0">docs/src/additional_responses/tutorial002.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.src.additional_responses.tutorial003">
+  <data key="d0">docs/src/additional_responses/tutorial003.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.src.additional_responses.tutorial004">
+  <data key="d0">docs/src/additional_responses/tutorial004.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs.src.additional_status_codes.tutorial001">
+  <data key="d0">docs/src/additional_status_codes/tutorial001.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.application_configuration.tutorial001">
+  <data key="d0">docs/src/application_configuration/tutorial001.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs.src.application_configuration.tutorial002">
+  <data key="d0">docs/src/application_configuration/tutorial002.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.application_configuration.tutorial003">
+  <data key="d0">docs/src/application_configuration/tutorial003.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.app_testing.main">
+  <data key="d0">docs/src/app_testing/main.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.app_testing.main_b">
+  <data key="d0">docs/src/app_testing/main_b.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs.src.app_testing.tutorial001">
+  <data key="d0">docs/src/app_testing/tutorial001.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.app_testing.tutorial002">
+  <data key="d0">docs/src/app_testing/tutorial002.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs.src.app_testing.tutorial003">
+  <data key="d0">docs/src/app_testing/tutorial003.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.src.app_testing">
+  <data key="d0">docs/src/app_testing/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.async_sql_databases.tutorial001">
+  <data key="d0">docs/src/async_sql_databases/tutorial001.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="docs.src.background_tasks.tutorial001">
+  <data key="d0">docs/src/background_tasks/tutorial001.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.background_tasks.tutorial002">
+  <data key="d0">docs/src/background_tasks/tutorial002.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.src.bigger_applications">
+  <data key="d0">docs/src/bigger_applications/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.bigger_applications.app.main">
+  <data key="d0">docs/src/bigger_applications/app/main.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.bigger_applications.app">
+  <data key="d0">docs/src/bigger_applications/app/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.bigger_applications.app.routers.items">
+  <data key="d0">docs/src/bigger_applications/app/routers/items.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.src.bigger_applications.app.routers.users">
+  <data key="d0">docs/src/bigger_applications/app/routers/users.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.bigger_applications.app.routers">
+  <data key="d0">docs/src/bigger_applications/app/routers/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.body.tutorial001">
+  <data key="d0">docs/src/body/tutorial001.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.body.tutorial002">
+  <data key="d0">docs/src/body/tutorial002.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.src.body.tutorial003">
+  <data key="d0">docs/src/body/tutorial003.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.body.tutorial004">
+  <data key="d0">docs/src/body/tutorial004.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.body_multiple_params.tutorial001">
+  <data key="d0">docs/src/body_multiple_params/tutorial001.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.body_multiple_params.tutorial002">
+  <data key="d0">docs/src/body_multiple_params/tutorial002.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.src.body_multiple_params.tutorial003">
+  <data key="d0">docs/src/body_multiple_params/tutorial003.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.src.body_multiple_params.tutorial004">
+  <data key="d0">docs/src/body_multiple_params/tutorial004.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs.src.body_multiple_params.tutorial005">
+  <data key="d0">docs/src/body_multiple_params/tutorial005.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial001">
+  <data key="d0">docs/src/body_nested_models/tutorial001.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial002">
+  <data key="d0">docs/src/body_nested_models/tutorial002.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial003">
+  <data key="d0">docs/src/body_nested_models/tutorial003.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial004">
+  <data key="d0">docs/src/body_nested_models/tutorial004.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial005">
+  <data key="d0">docs/src/body_nested_models/tutorial005.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial006">
+  <data key="d0">docs/src/body_nested_models/tutorial006.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial007">
+  <data key="d0">docs/src/body_nested_models/tutorial007.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial008">
+  <data key="d0">docs/src/body_nested_models/tutorial008.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.src.body_nested_models.tutorial009">
+  <data key="d0">docs/src/body_nested_models/tutorial009.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.body_schema.tutorial001">
+  <data key="d0">docs/src/body_schema/tutorial001.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.body_schema.tutorial002">
+  <data key="d0">docs/src/body_schema/tutorial002.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs.src.body_updates.tutorial001">
+  <data key="d0">docs/src/body_updates/tutorial001.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="docs.src.body_updates.tutorial002">
+  <data key="d0">docs/src/body_updates/tutorial002.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.src.cookie_params.tutorial001">
+  <data key="d0">docs/src/cookie_params/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.cors.tutorial001">
+  <data key="d0">docs/src/cors/tutorial001.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.src.custom_response.tutorial001">
+  <data key="d0">docs/src/custom_response/tutorial001.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.src.custom_response.tutorial002">
+  <data key="d0">docs/src/custom_response/tutorial002.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.custom_response.tutorial003">
+  <data key="d0">docs/src/custom_response/tutorial003.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.src.custom_response.tutorial004">
+  <data key="d0">docs/src/custom_response/tutorial004.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.debugging.tutorial001">
+  <data key="d0">docs/src/debugging/tutorial001.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.dependencies.tutorial001">
+  <data key="d0">docs/src/dependencies/tutorial001.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.dependencies.tutorial002">
+  <data key="d0">docs/src/dependencies/tutorial002.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.dependencies.tutorial003">
+  <data key="d0">docs/src/dependencies/tutorial003.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.dependencies.tutorial004">
+  <data key="d0">docs/src/dependencies/tutorial004.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.dependencies.tutorial005">
+  <data key="d0">docs/src/dependencies/tutorial005.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.dependencies.tutorial006">
+  <data key="d0">docs/src/dependencies/tutorial006.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.src.dependencies.tutorial007">
+  <data key="d0">docs/src/dependencies/tutorial007.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.src.dependency_testing.tutorial001">
+  <data key="d0">docs/src/dependency_testing/tutorial001.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="docs.src.encoder.tutorial001">
+  <data key="d0">docs/src/encoder/tutorial001.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.src.events.tutorial001">
+  <data key="d0">docs/src/events/tutorial001.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.src.events.tutorial002">
+  <data key="d0">docs/src/events/tutorial002.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.src.extending_openapi.tutorial001">
+  <data key="d0">docs/src/extending_openapi/tutorial001.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.src.extra_data_types.tutorial001">
+  <data key="d0">docs/src/extra_data_types/tutorial001.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs.src.extra_models.tutorial001">
+  <data key="d0">docs/src/extra_models/tutorial001.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs.src.extra_models.tutorial002">
+  <data key="d0">docs/src/extra_models/tutorial002.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="docs.src.extra_models.tutorial003">
+  <data key="d0">docs/src/extra_models/tutorial003.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs.src.extra_models.tutorial004">
+  <data key="d0">docs/src/extra_models/tutorial004.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.src.extra_models.tutorial005">
+  <data key="d0">docs/src/extra_models/tutorial005.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.first_steps.tutorial001">
+  <data key="d0">docs/src/first_steps/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.first_steps.tutorial002">
+  <data key="d0">docs/src/first_steps/tutorial002.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.first_steps.tutorial003">
+  <data key="d0">docs/src/first_steps/tutorial003.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.graphql.tutorial001">
+  <data key="d0">docs/src/graphql/tutorial001.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.src.handling_errors.tutorial001">
+  <data key="d0">docs/src/handling_errors/tutorial001.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs.src.handling_errors.tutorial002">
+  <data key="d0">docs/src/handling_errors/tutorial002.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.src.handling_errors.tutorial003">
+  <data key="d0">docs/src/handling_errors/tutorial003.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.handling_errors.tutorial004">
+  <data key="d0">docs/src/handling_errors/tutorial004.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.handling_errors.tutorial005">
+  <data key="d0">docs/src/handling_errors/tutorial005.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.src.header_params.tutorial001">
+  <data key="d0">docs/src/header_params/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.header_params.tutorial002">
+  <data key="d0">docs/src/header_params/tutorial002.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.header_params.tutorial003">
+  <data key="d0">docs/src/header_params/tutorial003.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.middleware.tutorial001">
+  <data key="d0">docs/src/middleware/tutorial001.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.nosql_databases.tutorial001">
+  <data key="d0">docs/src/nosql_databases/tutorial001.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="docs.src.path_operation_advanced_configuration.tutorial001">
+  <data key="d0">docs/src/path_operation_advanced_configuration/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.path_operation_advanced_configuration.tutorial002">
+  <data key="d0">docs/src/path_operation_advanced_configuration/tutorial002.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial001">
+  <data key="d0">docs/src/path_operation_configuration/tutorial001.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial002">
+  <data key="d0">docs/src/path_operation_configuration/tutorial002.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial003">
+  <data key="d0">docs/src/path_operation_configuration/tutorial003.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial004">
+  <data key="d0">docs/src/path_operation_configuration/tutorial004.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial005">
+  <data key="d0">docs/src/path_operation_configuration/tutorial005.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs.src.path_operation_configuration.tutorial006">
+  <data key="d0">docs/src/path_operation_configuration/tutorial006.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.path_params.tutorial001">
+  <data key="d0">docs/src/path_params/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.path_params.tutorial002">
+  <data key="d0">docs/src/path_params/tutorial002.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.path_params.tutorial003">
+  <data key="d0">docs/src/path_params/tutorial003.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.path_params.tutorial004">
+  <data key="d0">docs/src/path_params/tutorial004.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.path_params.tutorial005">
+  <data key="d0">docs/src/path_params/tutorial005.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial001">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial001.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial002">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial002.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial003">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial003.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial004">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial004.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial005">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial005.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.path_params_numeric_validations.tutorial006">
+  <data key="d0">docs/src/path_params_numeric_validations/tutorial006.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.src.python_types.tutorial001">
+  <data key="d0">docs/src/python_types/tutorial001.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs.src.python_types.tutorial002">
+  <data key="d0">docs/src/python_types/tutorial002.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs.src.python_types.tutorial003">
+  <data key="d0">docs/src/python_types/tutorial003.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="docs.src.python_types.tutorial004">
+  <data key="d0">docs/src/python_types/tutorial004.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="docs.src.python_types.tutorial005">
+  <data key="d0">docs/src/python_types/tutorial005.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="docs.src.python_types.tutorial006">
+  <data key="d0">docs/src/python_types/tutorial006.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs.src.python_types.tutorial007">
+  <data key="d0">docs/src/python_types/tutorial007.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs.src.python_types.tutorial008">
+  <data key="d0">docs/src/python_types/tutorial008.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs.src.python_types.tutorial009">
+  <data key="d0">docs/src/python_types/tutorial009.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs.src.python_types.tutorial010">
+  <data key="d0">docs/src/python_types/tutorial010.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.query_params.tutorial001">
+  <data key="d0">docs/src/query_params/tutorial001.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.query_params.tutorial002">
+  <data key="d0">docs/src/query_params/tutorial002.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.query_params.tutorial003">
+  <data key="d0">docs/src/query_params/tutorial003.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.query_params.tutorial004">
+  <data key="d0">docs/src/query_params/tutorial004.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.src.query_params.tutorial005">
+  <data key="d0">docs/src/query_params/tutorial005.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.src.query_params.tutorial006">
+  <data key="d0">docs/src/query_params/tutorial006.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.src.query_params.tutorial007">
+  <data key="d0">docs/src/query_params/tutorial007.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial001">
+  <data key="d0">docs/src/query_params_str_validations/tutorial001.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial002">
+  <data key="d0">docs/src/query_params_str_validations/tutorial002.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial003">
+  <data key="d0">docs/src/query_params_str_validations/tutorial003.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial004">
+  <data key="d0">docs/src/query_params_str_validations/tutorial004.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial005">
+  <data key="d0">docs/src/query_params_str_validations/tutorial005.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial006">
+  <data key="d0">docs/src/query_params_str_validations/tutorial006.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial007">
+  <data key="d0">docs/src/query_params_str_validations/tutorial007.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial008">
+  <data key="d0">docs/src/query_params_str_validations/tutorial008.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial009">
+  <data key="d0">docs/src/query_params_str_validations/tutorial009.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial010">
+  <data key="d0">docs/src/query_params_str_validations/tutorial010.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial011">
+  <data key="d0">docs/src/query_params_str_validations/tutorial011.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial012">
+  <data key="d0">docs/src/query_params_str_validations/tutorial012.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.query_params_str_validations.tutorial013">
+  <data key="d0">docs/src/query_params_str_validations/tutorial013.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.src.request_files.tutorial001">
+  <data key="d0">docs/src/request_files/tutorial001.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.request_files.tutorial002">
+  <data key="d0">docs/src/request_files/tutorial002.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs.src.request_forms.tutorial001">
+  <data key="d0">docs/src/request_forms/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.request_forms_and_files.tutorial001">
+  <data key="d0">docs/src/request_forms_and_files/tutorial001.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.src.response_change_status_code.tutorial001">
+  <data key="d0">docs/src/response_change_status_code/tutorial001.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.src.response_cookies.tutorial001">
+  <data key="d0">docs/src/response_cookies/tutorial001.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs.src.response_cookies.tutorial002">
+  <data key="d0">docs/src/response_cookies/tutorial002.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.response_directly.tutorial001">
+  <data key="d0">docs/src/response_directly/tutorial001.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.src.response_directly.tutorial002">
+  <data key="d0">docs/src/response_directly/tutorial002.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.src.response_headers.tutorial001">
+  <data key="d0">docs/src/response_headers/tutorial001.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.response_headers.tutorial002">
+  <data key="d0">docs/src/response_headers/tutorial002.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.response_model.tutorial001">
+  <data key="d0">docs/src/response_model/tutorial001.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.src.response_model.tutorial002">
+  <data key="d0">docs/src/response_model/tutorial002.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.src.response_model.tutorial003">
+  <data key="d0">docs/src/response_model/tutorial003.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.src.response_model.tutorial004">
+  <data key="d0">docs/src/response_model/tutorial004.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.response_model.tutorial005">
+  <data key="d0">docs/src/response_model/tutorial005.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.src.response_model.tutorial006">
+  <data key="d0">docs/src/response_model/tutorial006.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.src.response_status_code.tutorial001">
+  <data key="d0">docs/src/response_status_code/tutorial001.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.src.response_status_code.tutorial002">
+  <data key="d0">docs/src/response_status_code/tutorial002.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.src.security.tutorial001">
+  <data key="d0">docs/src/security/tutorial001.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.security.tutorial002">
+  <data key="d0">docs/src/security/tutorial002.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs.src.security.tutorial003">
+  <data key="d0">docs/src/security/tutorial003.py</data>
+  <data key="d1">89</data>
+</node>
+<node id="docs.src.security.tutorial004">
+  <data key="d0">docs/src/security/tutorial004.py</data>
+  <data key="d1">139</data>
+</node>
+<node id="docs.src.security.tutorial005">
+  <data key="d0">docs/src/security/tutorial005.py</data>
+  <data key="d1">175</data>
+</node>
+<node id="docs.src.security.tutorial006">
+  <data key="d0">docs/src/security/tutorial006.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.src.security.tutorial007">
+  <data key="d0">docs/src/security/tutorial007.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.src.sql_databases">
+  <data key="d0">docs/src/sql_databases/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.sql_databases.sql_app.crud">
+  <data key="d0">docs/src/sql_databases/sql_app/crud.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs.src.sql_databases.sql_app.database">
+  <data key="d0">docs/src/sql_databases/sql_app/database.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.src.sql_databases.sql_app.main">
+  <data key="d0">docs/src/sql_databases/sql_app/main.py</data>
+  <data key="d1">64</data>
+</node>
+<node id="docs.src.sql_databases.sql_app.models">
+  <data key="d0">docs/src/sql_databases/sql_app/models.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.src.sql_databases.sql_app.schemas">
+  <data key="d0">docs/src/sql_databases/sql_app/schemas.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.src.sql_databases.sql_app">
+  <data key="d0">docs/src/sql_databases/sql_app/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs.src.static_files.tutorial001">
+  <data key="d0">docs/src/static_files/tutorial001.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs.src.sub_applications.tutorial001">
+  <data key="d0">docs/src/sub_applications/tutorial001.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.src.templates.tutorial001">
+  <data key="d0">docs/src/templates/tutorial001.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.src.using_request_directly.tutorial001">
+  <data key="d0">docs/src/using_request_directly/tutorial001.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.src.websockets.tutorial001">
+  <data key="d0">docs/src/websockets/tutorial001.py</data>
+  <data key="d1">52</data>
+</node>
+<node id="docs.src.websockets.tutorial002">
+  <data key="d0">docs/src/websockets/tutorial002.py</data>
+  <data key="d1">78</data>
+</node>
+<node id="docs.src.websockets">
+  <data key="d0">docs/src/websockets/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.applications">
+  <data key="d0">fastapi/applications.py</data>
+  <data key="d1">594</data>
+</node>
+<node id="fastapi.datastructures">
+  <data key="d0">fastapi/datastructures.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="fastapi.encoders">
+  <data key="d0">fastapi/encoders.py</data>
+  <data key="d1">114</data>
+</node>
+<node id="fastapi.exceptions">
+  <data key="d0">fastapi/exceptions.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="fastapi.exception_handlers">
+  <data key="d0">fastapi/exception_handlers.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="fastapi.params">
+  <data key="d0">fastapi/params.py</data>
+  <data key="d1">325</data>
+</node>
+<node id="fastapi.param_functions">
+  <data key="d0">fastapi/param_functions.py</data>
+  <data key="d1">250</data>
+</node>
+<node id="fastapi.routing">
+  <data key="d0">fastapi/routing.py</data>
+  <data key="d1">858</data>
+</node>
+<node id="fastapi.utils">
+  <data key="d0">fastapi/utils.py</data>
+  <data key="d1">105</data>
+</node>
+<node id="fastapi">
+  <data key="d0">fastapi/__init__.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="fastapi.dependencies.models">
+  <data key="d0">fastapi/dependencies/models.py</data>
+  <data key="d1">56</data>
+</node>
+<node id="fastapi.dependencies.utils">
+  <data key="d0">fastapi/dependencies/utils.py</data>
+  <data key="d1">617</data>
+</node>
+<node id="fastapi.dependencies">
+  <data key="d0">fastapi/dependencies/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.openapi.constants">
+  <data key="d0">fastapi/openapi/constants.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="fastapi.openapi.docs">
+  <data key="d0">fastapi/openapi/docs.py</data>
+  <data key="d1">165</data>
+</node>
+<node id="fastapi.openapi.models">
+  <data key="d0">fastapi/openapi/models.py</data>
+  <data key="d1">352</data>
+</node>
+<node id="fastapi.openapi.utils">
+  <data key="d0">fastapi/openapi/utils.py</data>
+  <data key="d1">286</data>
+</node>
+<node id="fastapi.openapi">
+  <data key="d0">fastapi/openapi/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.security.api_key">
+  <data key="d0">fastapi/security/api_key.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="fastapi.security.base">
+  <data key="d0">fastapi/security/base.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="fastapi.security.http">
+  <data key="d0">fastapi/security/http.py</data>
+  <data key="d1">150</data>
+</node>
+<node id="fastapi.security.oauth2">
+  <data key="d0">fastapi/security/oauth2.py</data>
+  <data key="d1">169</data>
+</node>
+<node id="fastapi.security.open_id_connect_url">
+  <data key="d0">fastapi/security/open_id_connect_url.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="fastapi.security.utils">
+  <data key="d0">fastapi/security/utils.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="fastapi.security">
+  <data key="d0">fastapi/security/__init__.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="pending_tests.main">
+  <data key="d0">pending_tests/main.py</data>
+  <data key="d1">118</data>
+</node>
+<node id="scripts.gitter_releases_bot">
+  <data key="d0">scripts/gitter_releases_bot.py</data>
+  <data key="d1">67</data>
+</node>
+<edge source="docs.src.additional_responses.tutorial001" target="fastapi"/>
+<edge source="docs.src.additional_responses.tutorial002" target="fastapi"/>
+<edge source="docs.src.additional_responses.tutorial003" target="fastapi"/>
+<edge source="docs.src.additional_responses.tutorial004" target="fastapi"/>
+<edge source="docs.src.additional_status_codes.tutorial001" target="fastapi"/>
+<edge source="docs.src.application_configuration.tutorial001" target="fastapi"/>
+<edge source="docs.src.application_configuration.tutorial002" target="fastapi"/>
+<edge source="docs.src.application_configuration.tutorial003" target="fastapi"/>
+<edge source="docs.src.app_testing.main" target="fastapi"/>
+<edge source="docs.src.app_testing.main_b" target="fastapi"/>
+<edge source="docs.src.app_testing.tutorial001" target="fastapi"/>
+<edge source="docs.src.app_testing.tutorial002" target="fastapi"/>
+<edge source="docs.src.app_testing.tutorial003" target="fastapi"/>
+<edge source="docs.src.async_sql_databases.tutorial001" target="fastapi"/>
+<edge source="docs.src.background_tasks.tutorial001" target="fastapi"/>
+<edge source="docs.src.background_tasks.tutorial002" target="fastapi"/>
+<edge source="docs.src.bigger_applications.app.main" target="fastapi"/>
+<edge source="docs.src.bigger_applications.app.main" target="docs.src.bigger_applications.app.routers"/>
+<edge source="docs.src.bigger_applications.app.main" target="docs.src.bigger_applications.app.routers.users"/>
+<edge source="docs.src.bigger_applications.app.main" target="docs.src.bigger_applications.app.routers.items"/>
+<edge source="docs.src.bigger_applications.app.routers.items" target="fastapi"/>
+<edge source="docs.src.bigger_applications.app.routers.users" target="fastapi"/>
+<edge source="docs.src.body.tutorial001" target="fastapi"/>
+<edge source="docs.src.body.tutorial002" target="fastapi"/>
+<edge source="docs.src.body.tutorial003" target="fastapi"/>
+<edge source="docs.src.body.tutorial004" target="fastapi"/>
+<edge source="docs.src.body_multiple_params.tutorial001" target="fastapi"/>
+<edge source="docs.src.body_multiple_params.tutorial002" target="fastapi"/>
+<edge source="docs.src.body_multiple_params.tutorial003" target="fastapi"/>
+<edge source="docs.src.body_multiple_params.tutorial004" target="fastapi"/>
+<edge source="docs.src.body_multiple_params.tutorial005" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial001" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial002" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial003" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial004" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial005" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial006" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial007" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial008" target="fastapi"/>
+<edge source="docs.src.body_nested_models.tutorial009" target="fastapi"/>
+<edge source="docs.src.body_schema.tutorial001" target="fastapi"/>
+<edge source="docs.src.body_schema.tutorial002" target="fastapi"/>
+<edge source="docs.src.body_updates.tutorial001" target="fastapi"/>
+<edge source="docs.src.body_updates.tutorial001" target="fastapi.encoders"/>
+<edge source="docs.src.body_updates.tutorial002" target="fastapi"/>
+<edge source="docs.src.body_updates.tutorial002" target="fastapi.encoders"/>
+<edge source="docs.src.cookie_params.tutorial001" target="fastapi"/>
+<edge source="docs.src.cors.tutorial001" target="fastapi"/>
+<edge source="docs.src.custom_response.tutorial001" target="fastapi"/>
+<edge source="docs.src.custom_response.tutorial002" target="fastapi"/>
+<edge source="docs.src.custom_response.tutorial003" target="fastapi"/>
+<edge source="docs.src.custom_response.tutorial004" target="fastapi"/>
+<edge source="docs.src.debugging.tutorial001" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial001" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial002" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial003" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial004" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial005" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial006" target="fastapi"/>
+<edge source="docs.src.dependencies.tutorial007" target="fastapi"/>
+<edge source="docs.src.dependency_testing.tutorial001" target="fastapi"/>
+<edge source="docs.src.encoder.tutorial001" target="fastapi"/>
+<edge source="docs.src.encoder.tutorial001" target="fastapi.encoders"/>
+<edge source="docs.src.events.tutorial001" target="fastapi"/>
+<edge source="docs.src.events.tutorial002" target="fastapi"/>
+<edge source="docs.src.extending_openapi.tutorial001" target="fastapi"/>
+<edge source="docs.src.extending_openapi.tutorial001" target="fastapi.openapi.utils"/>
+<edge source="docs.src.extra_data_types.tutorial001" target="fastapi"/>
+<edge source="docs.src.extra_models.tutorial001" target="fastapi"/>
+<edge source="docs.src.extra_models.tutorial002" target="fastapi"/>
+<edge source="docs.src.extra_models.tutorial003" target="fastapi"/>
+<edge source="docs.src.extra_models.tutorial004" target="fastapi"/>
+<edge source="docs.src.extra_models.tutorial005" target="fastapi"/>
+<edge source="docs.src.first_steps.tutorial001" target="fastapi"/>
+<edge source="docs.src.first_steps.tutorial002" target="fastapi"/>
+<edge source="docs.src.first_steps.tutorial003" target="fastapi"/>
+<edge source="docs.src.graphql.tutorial001" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial001" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial002" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial003" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial004" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial004" target="fastapi.exceptions"/>
+<edge source="docs.src.handling_errors.tutorial005" target="fastapi"/>
+<edge source="docs.src.handling_errors.tutorial005" target="fastapi.exception_handlers"/>
+<edge source="docs.src.handling_errors.tutorial005" target="fastapi.exceptions"/>
+<edge source="docs.src.header_params.tutorial001" target="fastapi"/>
+<edge source="docs.src.header_params.tutorial002" target="fastapi"/>
+<edge source="docs.src.header_params.tutorial003" target="fastapi"/>
+<edge source="docs.src.middleware.tutorial001" target="fastapi"/>
+<edge source="docs.src.nosql_databases.tutorial001" target="fastapi"/>
+<edge source="docs.src.path_operation_advanced_configuration.tutorial001" target="fastapi"/>
+<edge source="docs.src.path_operation_advanced_configuration.tutorial002" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial001" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial002" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial003" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial004" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial005" target="fastapi"/>
+<edge source="docs.src.path_operation_configuration.tutorial006" target="fastapi"/>
+<edge source="docs.src.path_params.tutorial001" target="fastapi"/>
+<edge source="docs.src.path_params.tutorial002" target="fastapi"/>
+<edge source="docs.src.path_params.tutorial003" target="fastapi"/>
+<edge source="docs.src.path_params.tutorial004" target="fastapi"/>
+<edge source="docs.src.path_params.tutorial005" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial001" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial002" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial003" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial004" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial005" target="fastapi"/>
+<edge source="docs.src.path_params_numeric_validations.tutorial006" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial001" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial002" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial003" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial004" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial005" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial006" target="fastapi"/>
+<edge source="docs.src.query_params.tutorial007" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial001" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial002" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial003" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial004" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial005" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial006" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial007" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial008" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial009" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial010" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial011" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial012" target="fastapi"/>
+<edge source="docs.src.query_params_str_validations.tutorial013" target="fastapi"/>
+<edge source="docs.src.request_files.tutorial001" target="fastapi"/>
+<edge source="docs.src.request_files.tutorial002" target="fastapi"/>
+<edge source="docs.src.request_forms.tutorial001" target="fastapi"/>
+<edge source="docs.src.request_forms_and_files.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_change_status_code.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_cookies.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_cookies.tutorial002" target="fastapi"/>
+<edge source="docs.src.response_directly.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_directly.tutorial001" target="fastapi.encoders"/>
+<edge source="docs.src.response_directly.tutorial002" target="fastapi"/>
+<edge source="docs.src.response_headers.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_headers.tutorial002" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial002" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial003" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial004" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial005" target="fastapi"/>
+<edge source="docs.src.response_model.tutorial006" target="fastapi"/>
+<edge source="docs.src.response_status_code.tutorial001" target="fastapi"/>
+<edge source="docs.src.response_status_code.tutorial002" target="fastapi"/>
+<edge source="docs.src.security.tutorial001" target="fastapi"/>
+<edge source="docs.src.security.tutorial001" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial002" target="fastapi"/>
+<edge source="docs.src.security.tutorial002" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial003" target="fastapi"/>
+<edge source="docs.src.security.tutorial003" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial004" target="fastapi"/>
+<edge source="docs.src.security.tutorial004" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial005" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial005" target="fastapi"/>
+<edge source="docs.src.security.tutorial006" target="fastapi"/>
+<edge source="docs.src.security.tutorial006" target="fastapi.security"/>
+<edge source="docs.src.security.tutorial007" target="fastapi"/>
+<edge source="docs.src.security.tutorial007" target="fastapi.security"/>
+<edge source="docs.src.sql_databases.sql_app.crud" target="docs.src.sql_databases.sql_app.models"/>
+<edge source="docs.src.sql_databases.sql_app.crud" target="docs.src.sql_databases.sql_app"/>
+<edge source="docs.src.sql_databases.sql_app.crud" target="docs.src.sql_databases.sql_app.schemas"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="docs.src.sql_databases.sql_app.models"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="docs.src.sql_databases.sql_app.schemas"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="fastapi"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="docs.src.sql_databases.sql_app.database"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="docs.src.sql_databases.sql_app"/>
+<edge source="docs.src.sql_databases.sql_app.main" target="docs.src.sql_databases.sql_app.crud"/>
+<edge source="docs.src.sql_databases.sql_app.models" target="docs.src.sql_databases.sql_app.database"/>
+<edge source="docs.src.static_files.tutorial001" target="fastapi"/>
+<edge source="docs.src.sub_applications.tutorial001" target="fastapi"/>
+<edge source="docs.src.templates.tutorial001" target="fastapi"/>
+<edge source="docs.src.using_request_directly.tutorial001" target="fastapi"/>
+<edge source="docs.src.websockets.tutorial001" target="fastapi"/>
+<edge source="docs.src.websockets.tutorial002" target="fastapi"/>
+<edge source="fastapi.applications" target="fastapi.routing"/>
+<edge source="fastapi.applications" target="fastapi.exception_handlers"/>
+<edge source="fastapi.applications" target="fastapi"/>
+<edge source="fastapi.applications" target="fastapi.encoders"/>
+<edge source="fastapi.applications" target="fastapi.openapi.docs"/>
+<edge source="fastapi.applications" target="fastapi.openapi.utils"/>
+<edge source="fastapi.applications" target="fastapi.params"/>
+<edge source="fastapi.applications" target="fastapi.exceptions"/>
+<edge source="fastapi.exception_handlers" target="fastapi.exceptions"/>
+<edge source="fastapi.param_functions" target="fastapi.params"/>
+<edge source="fastapi.param_functions" target="fastapi"/>
+<edge source="fastapi.routing" target="fastapi.dependencies.utils"/>
+<edge source="fastapi.routing" target="fastapi.dependencies.models"/>
+<edge source="fastapi.routing" target="fastapi"/>
+<edge source="fastapi.routing" target="fastapi.encoders"/>
+<edge source="fastapi.routing" target="fastapi.params"/>
+<edge source="fastapi.routing" target="fastapi.exceptions"/>
+<edge source="fastapi.routing" target="fastapi.utils"/>
+<edge source="fastapi.utils" target="fastapi.routing"/>
+<edge source="fastapi.utils" target="fastapi.openapi.constants"/>
+<edge source="fastapi.utils" target="fastapi"/>
+<edge source="fastapi.dependencies.models" target="fastapi.security.base"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.security.open_id_connect_url"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.dependencies.models"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.security.oauth2"/>
+<edge source="fastapi.dependencies.utils" target="fastapi"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.security.base"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.params"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.utils"/>
+<edge source="fastapi.openapi.utils" target="fastapi.routing"/>
+<edge source="fastapi.openapi.utils" target="fastapi.dependencies.models"/>
+<edge source="fastapi.openapi.utils" target="fastapi.openapi.constants"/>
+<edge source="fastapi.openapi.utils" target="fastapi"/>
+<edge source="fastapi.openapi.utils" target="fastapi.utils"/>
+<edge source="fastapi.openapi.utils" target="fastapi.params"/>
+<edge source="fastapi.openapi.utils" target="fastapi.openapi.models"/>
+<edge source="fastapi.openapi.utils" target="fastapi.dependencies.utils"/>
+<edge source="fastapi.openapi.utils" target="fastapi.encoders"/>
+<edge source="fastapi.security.api_key" target="fastapi.security.base"/>
+<edge source="fastapi.security.api_key" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.base" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.http" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.http" target="fastapi.security.base"/>
+<edge source="fastapi.security.http" target="fastapi.exceptions"/>
+<edge source="fastapi.security.http" target="fastapi.security.utils"/>
+<edge source="fastapi.security.oauth2" target="fastapi.param_functions"/>
+<edge source="fastapi.security.oauth2" target="fastapi.security.base"/>
+<edge source="fastapi.security.oauth2" target="fastapi.exceptions"/>
+<edge source="fastapi.security.oauth2" target="fastapi.security.utils"/>
+<edge source="fastapi.security.oauth2" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.open_id_connect_url" target="fastapi.security.base"/>
+<edge source="fastapi.security.open_id_connect_url" target="fastapi.openapi.models"/>
+<edge source="fastapi.security" target="fastapi"/>
+<edge source="pending_tests.main" target="fastapi"/>
+<edge source="pending_tests.main" target="fastapi.security"/>
+</graph></graphml>

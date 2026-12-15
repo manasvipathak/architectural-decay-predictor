@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="benchmarks.profile">
+  <data key="d0">benchmarks/profile.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="benchmarks.run">
+  <data key="d0">benchmarks/run.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">361</data>
+</node>
+<node id="docs.examples.choices">
+  <data key="d0">docs/examples/choices.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.config">
+  <data key="d0">docs/examples/config.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.copy_values">
+  <data key="d0">docs/examples/copy_values.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs.examples.errors">
+  <data key="d0">docs/examples/errors.py</data>
+  <data key="d1">56</data>
+</node>
+<node id="docs.examples.example1">
+  <data key="d0">docs/examples/example1.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.example2">
+  <data key="d0">docs/examples/example2.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs.examples.exotic">
+  <data key="d0">docs/examples/exotic.py</data>
+  <data key="d1">59</data>
+</node>
+<node id="docs.examples.ex_pickle">
+  <data key="d0">docs/examples/ex_pickle.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.ex_typing">
+  <data key="d0">docs/examples/ex_typing.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs.examples.mutation">
+  <data key="d0">docs/examples/mutation.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.examples.mypy">
+  <data key="d0">docs/examples/mypy.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.parse">
+  <data key="d0">docs/examples/parse.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs.examples.recursive">
+  <data key="d0">docs/examples/recursive.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.settings">
+  <data key="d0">docs/examples/settings.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="docs.examples.validators_always">
+  <data key="d0">docs/examples/validators_always.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.validators_pre_whole">
+  <data key="d0">docs/examples/validators_pre_whole.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="docs.examples.validators_simple">
+  <data key="d0">docs/examples/validators_simple.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="pydantic.datetime_parse">
+  <data key="d0">pydantic/datetime_parse.py</data>
+  <data key="d1">183</data>
+</node>
+<node id="pydantic.env_settings">
+  <data key="d0">pydantic/env_settings.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="pydantic.exceptions">
+  <data key="d0">pydantic/exceptions.py</data>
+  <data key="d1">100</data>
+</node>
+<node id="pydantic.fields">
+  <data key="d0">pydantic/fields.py</data>
+  <data key="d1">357</data>
+</node>
+<node id="pydantic.main">
+  <data key="d0">pydantic/main.py</data>
+  <data key="d1">335</data>
+</node>
+<node id="pydantic.parse">
+  <data key="d0">pydantic/parse.py</data>
+  <data key="d1">73</data>
+</node>
+<node id="pydantic.types">
+  <data key="d0">pydantic/types.py</data>
+  <data key="d1">189</data>
+</node>
+<node id="pydantic.utils">
+  <data key="d0">pydantic/utils.py</data>
+  <data key="d1">105</data>
+</node>
+<node id="pydantic.validators">
+  <data key="d0">pydantic/validators.py</data>
+  <data key="d1">157</data>
+</node>
+<node id="pydantic.version">
+  <data key="d0">pydantic/version.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic">
+  <data key="d0">pydantic/__init__.py</data>
+  <data key="d1">8</data>
+</node>
+<edge source="docs.conf" target="pydantic.version"/>
+<edge source="docs.examples.choices" target="pydantic"/>
+<edge source="docs.examples.config" target="pydantic"/>
+<edge source="docs.examples.copy_values" target="pydantic"/>
+<edge source="docs.examples.errors" target="pydantic"/>
+<edge source="docs.examples.example1" target="pydantic"/>
+<edge source="docs.examples.example2" target="pydantic"/>
+<edge source="docs.examples.exotic" target="pydantic"/>
+<edge source="docs.examples.ex_pickle" target="pydantic"/>
+<edge source="docs.examples.ex_typing" target="pydantic"/>
+<edge source="docs.examples.mutation" target="pydantic"/>
+<edge source="docs.examples.mypy" target="pydantic"/>
+<edge source="docs.examples.parse" target="pydantic"/>
+<edge source="docs.examples.recursive" target="pydantic"/>
+<edge source="docs.examples.settings" target="pydantic"/>
+<edge source="docs.examples.validators_always" target="pydantic"/>
+<edge source="docs.examples.validators_pre_whole" target="pydantic"/>
+<edge source="docs.examples.validators_simple" target="pydantic"/>
+<edge source="pydantic.env_settings" target="pydantic.main"/>
+<edge source="pydantic.env_settings" target="pydantic.fields"/>
+<edge source="pydantic.fields" target="pydantic.exceptions"/>
+<edge source="pydantic.fields" target="pydantic.validators"/>
+<edge source="pydantic.main" target="pydantic.parse"/>
+<edge source="pydantic.main" target="pydantic.exceptions"/>
+<edge source="pydantic.main" target="pydantic.fields"/>
+<edge source="pydantic.main" target="pydantic.utils"/>
+<edge source="pydantic.main" target="pydantic.types"/>
+<edge source="pydantic.main" target="pydantic.validators"/>
+<edge source="pydantic.parse" target="pydantic.types"/>
+<edge source="pydantic.types" target="pydantic.validators"/>
+<edge source="pydantic.types" target="pydantic.utils"/>
+<edge source="pydantic.validators" target="pydantic.datetime_parse"/>
+<edge source="pydantic.validators" target="pydantic.exceptions"/>
+</graph></graphml>

@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="httpx._api">
+  <data key="d0">httpx/_api.py</data>
+  <data key="d1">396</data>
+</node>
+<node id="httpx._auth">
+  <data key="d0">httpx/_auth.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="httpx._client">
+  <data key="d0">httpx/_client.py</data>
+  <data key="d1">1462</data>
+</node>
+<node id="httpx._config">
+  <data key="d0">httpx/_config.py</data>
+  <data key="d1">358</data>
+</node>
+<node id="httpx._content_streams">
+  <data key="d0">httpx/_content_streams.py</data>
+  <data key="d1">351</data>
+</node>
+<node id="httpx._decoders">
+  <data key="d0">httpx/_decoders.py</data>
+  <data key="d1">290</data>
+</node>
+<node id="httpx._exceptions">
+  <data key="d0">httpx/_exceptions.py</data>
+  <data key="d1">175</data>
+</node>
+<node id="httpx._models">
+  <data key="d0">httpx/_models.py</data>
+  <data key="d1">1208</data>
+</node>
+<node id="httpx._status_codes">
+  <data key="d0">httpx/_status_codes.py</data>
+  <data key="d1">139</data>
+</node>
+<node id="httpx._types">
+  <data key="d0">httpx/_types.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="httpx._utils">
+  <data key="d0">httpx/_utils.py</data>
+  <data key="d1">370</data>
+</node>
+<node id="httpx">
+  <data key="d0">httpx/__init__.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="httpx.__version__">
+  <data key="d0">httpx/__version__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="httpx._backends.asyncio">
+  <data key="d0">httpx/_backends/asyncio.py</data>
+  <data key="d1">268</data>
+</node>
+<node id="httpx._backends.auto">
+  <data key="d0">httpx/_backends/auto.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="httpx._backends.base">
+  <data key="d0">httpx/_backends/base.py</data>
+  <data key="d1">121</data>
+</node>
+<node id="httpx._backends.trio">
+  <data key="d0">httpx/_backends/trio.py</data>
+  <data key="d1">176</data>
+</node>
+<node id="httpx._backends">
+  <data key="d0">httpx/_backends/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="httpx._dispatch.asgi">
+  <data key="d0">httpx/_dispatch/asgi.py</data>
+  <data key="d1">123</data>
+</node>
+<node id="httpx._dispatch.base">
+  <data key="d0">httpx/_dispatch/base.py</data>
+  <data key="d1">64</data>
+</node>
+<node id="httpx._dispatch.connection">
+  <data key="d0">httpx/_dispatch/connection.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="httpx._dispatch.connection_pool">
+  <data key="d0">httpx/_dispatch/connection_pool.py</data>
+  <data key="d1">221</data>
+</node>
+<node id="httpx._dispatch.http11">
+  <data key="d0">httpx/_dispatch/http11.py</data>
+  <data key="d1">206</data>
+</node>
+<node id="httpx._dispatch.http2">
+  <data key="d0">httpx/_dispatch/http2.py</data>
+  <data key="d1">298</data>
+</node>
+<node id="httpx._dispatch.proxy_http">
+  <data key="d0">httpx/_dispatch/proxy_http.py</data>
+  <data key="d1">208</data>
+</node>
+<node id="httpx._dispatch.urllib3">
+  <data key="d0">httpx/_dispatch/urllib3.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="httpx._dispatch.wsgi">
+  <data key="d0">httpx/_dispatch/wsgi.py</data>
+  <data key="d1">115</data>
+</node>
+<node id="httpx._dispatch">
+  <data key="d0">httpx/_dispatch/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="httpx._api" target="httpx._models"/>
+<edge source="httpx._api" target="httpx._config"/>
+<edge source="httpx._api" target="httpx._client"/>
+<edge source="httpx._api" target="httpx._auth"/>
+<edge source="httpx._auth" target="httpx._models"/>
+<edge source="httpx._auth" target="httpx._exceptions"/>
+<edge source="httpx._auth" target="httpx._utils"/>
+<edge source="httpx._client" target="httpx._dispatch.proxy_http"/>
+<edge source="httpx._client" target="httpx._exceptions"/>
+<edge source="httpx._client" target="httpx._models"/>
+<edge source="httpx._client" target="httpx._config"/>
+<edge source="httpx._client" target="httpx._dispatch.base"/>
+<edge source="httpx._client" target="httpx._content_streams"/>
+<edge source="httpx._client" target="httpx._utils"/>
+<edge source="httpx._client" target="httpx._status_codes"/>
+<edge source="httpx._client" target="httpx._dispatch.wsgi"/>
+<edge source="httpx._client" target="httpx._auth"/>
+<edge source="httpx._client" target="httpx._dispatch.urllib3"/>
+<edge source="httpx._client" target="httpx._dispatch.asgi"/>
+<edge source="httpx._client" target="httpx._dispatch.connection_pool"/>
+<edge source="httpx._config" target="httpx._utils"/>
+<edge source="httpx._config" target="httpx._models"/>
+<edge source="httpx._content_streams" target="httpx._types"/>
+<edge source="httpx._content_streams" target="httpx._exceptions"/>
+<edge source="httpx._content_streams" target="httpx._utils"/>
+<edge source="httpx._decoders" target="httpx._exceptions"/>
+<edge source="httpx._exceptions" target="httpx._models"/>
+<edge source="httpx._models" target="httpx._types"/>
+<edge source="httpx._models" target="httpx._exceptions"/>
+<edge source="httpx._models" target="httpx._decoders"/>
+<edge source="httpx._models" target="httpx._content_streams"/>
+<edge source="httpx._models" target="httpx._dispatch.base"/>
+<edge source="httpx._models" target="httpx._utils"/>
+<edge source="httpx._models" target="httpx._status_codes"/>
+<edge source="httpx._models" target="httpx.__version__"/>
+<edge source="httpx._utils" target="httpx._types"/>
+<edge source="httpx._utils" target="httpx._exceptions"/>
+<edge source="httpx._utils" target="httpx._models"/>
+<edge source="httpx._backends.asyncio" target="httpx._backends.base"/>
+<edge source="httpx._backends.asyncio" target="httpx._exceptions"/>
+<edge source="httpx._backends.asyncio" target="httpx._config"/>
+<edge source="httpx._backends.asyncio" target="httpx._utils"/>
+<edge source="httpx._backends.auto" target="httpx._backends.base"/>
+<edge source="httpx._backends.auto" target="httpx._config"/>
+<edge source="httpx._backends.base" target="httpx._backends.asyncio"/>
+<edge source="httpx._backends.base" target="httpx._backends.trio"/>
+<edge source="httpx._backends.base" target="httpx._backends.auto"/>
+<edge source="httpx._backends.base" target="httpx._config"/>
+<edge source="httpx._backends.trio" target="httpx._backends.base"/>
+<edge source="httpx._backends.trio" target="httpx._exceptions"/>
+<edge source="httpx._backends.trio" target="httpx._config"/>
+<edge source="httpx._backends.trio" target="httpx._utils"/>
+<edge source="httpx._dispatch.asgi" target="httpx._models"/>
+<edge source="httpx._dispatch.asgi" target="httpx._config"/>
+<edge source="httpx._dispatch.asgi" target="httpx._dispatch.base"/>
+<edge source="httpx._dispatch.asgi" target="httpx._content_streams"/>
+<edge source="httpx._dispatch.base" target="httpx._models"/>
+<edge source="httpx._dispatch.base" target="httpx._config"/>
+<edge source="httpx._dispatch.connection" target="httpx._models"/>
+<edge source="httpx._dispatch.connection" target="httpx._backends.base"/>
+<edge source="httpx._dispatch.connection" target="httpx._config"/>
+<edge source="httpx._dispatch.connection" target="httpx._dispatch.base"/>
+<edge source="httpx._dispatch.connection" target="httpx._dispatch.http2"/>
+<edge source="httpx._dispatch.connection" target="httpx._utils"/>
+<edge source="httpx._dispatch.connection" target="httpx._dispatch.http11"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._models"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._exceptions"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._backends.base"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._config"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._dispatch.base"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._utils"/>
+<edge source="httpx._dispatch.connection_pool" target="httpx._dispatch.connection"/>
+<edge source="httpx._dispatch.http11" target="httpx._exceptions"/>
+<edge source="httpx._dispatch.http11" target="httpx._models"/>
+<edge source="httpx._dispatch.http11" target="httpx._content_streams"/>
+<edge source="httpx._dispatch.http11" target="httpx._config"/>
+<edge source="httpx._dispatch.http11" target="httpx._backends.base"/>
+<edge source="httpx._dispatch.http11" target="httpx._utils"/>
+<edge source="httpx._dispatch.http2" target="httpx._models"/>
+<edge source="httpx._dispatch.http2" target="httpx._exceptions"/>
+<edge source="httpx._dispatch.http2" target="httpx._backends.base"/>
+<edge source="httpx._dispatch.http2" target="httpx._config"/>
+<edge source="httpx._dispatch.http2" target="httpx._content_streams"/>
+<edge source="httpx._dispatch.http2" target="httpx._utils"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._models"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._exceptions"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._backends.base"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._config"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._utils"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._dispatch.connection"/>
+<edge source="httpx._dispatch.proxy_http" target="httpx._dispatch.connection_pool"/>
+<edge source="httpx._dispatch.urllib3" target="httpx._content_streams"/>
+<edge source="httpx._dispatch.urllib3" target="httpx._models"/>
+<edge source="httpx._dispatch.urllib3" target="httpx._config"/>
+<edge source="httpx._dispatch.urllib3" target="httpx._utils"/>
+<edge source="httpx._dispatch.urllib3" target="httpx._dispatch.base"/>
+<edge source="httpx._dispatch.wsgi" target="httpx._content_streams"/>
+<edge source="httpx._dispatch.wsgi" target="httpx._models"/>
+<edge source="httpx._dispatch.wsgi" target="httpx._config"/>
+<edge source="httpx._dispatch.wsgi" target="httpx._dispatch.base"/>
+</graph></graphml>

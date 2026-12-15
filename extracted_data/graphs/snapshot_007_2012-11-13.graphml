@@ -1,0 +1,706 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">74</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">244</data>
+</node>
+<node id="docs._themes.flask_theme_support">
+  <data key="d0">docs/_themes/flask_theme_support.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.api">
+  <data key="d0">requests/api.py</data>
+  <data key="d1">130</data>
+</node>
+<node id="requests.async">
+  <data key="d0">requests/async.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="requests.auth">
+  <data key="d0">requests/auth.py</data>
+  <data key="d1">382</data>
+</node>
+<node id="requests.certs">
+  <data key="d0">requests/certs.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="requests.compat">
+  <data key="d0">requests/compat.py</data>
+  <data key="d1">119</data>
+</node>
+<node id="requests.cookies">
+  <data key="d0">requests/cookies.py</data>
+  <data key="d1">377</data>
+</node>
+<node id="requests.defaults">
+  <data key="d0">requests/defaults.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="requests.exceptions">
+  <data key="d0">requests/exceptions.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="requests.hooks">
+  <data key="d0">requests/hooks.py</data>
+  <data key="d1">48</data>
+</node>
+<node id="requests.models">
+  <data key="d0">requests/models.py</data>
+  <data key="d1">907</data>
+</node>
+<node id="requests.safe_mode">
+  <data key="d0">requests/safe_mode.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="requests.sessions">
+  <data key="d0">requests/sessions.py</data>
+  <data key="d1">328</data>
+</node>
+<node id="requests.status_codes">
+  <data key="d0">requests/status_codes.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.structures">
+  <data key="d0">requests/structures.py</data>
+  <data key="d1">67</data>
+</node>
+<node id="requests.utils">
+  <data key="d0">requests/utils.py</data>
+  <data key="d1">623</data>
+</node>
+<node id="requests._oauth">
+  <data key="d0">requests/_oauth.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="requests">
+  <data key="d0">requests/__init__.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="requests.packages">
+  <data key="d0">requests/packages/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="requests.packages.chardet.big5freq">
+  <data key="d0">requests/packages/chardet/big5freq.py</data>
+  <data key="d1">923</data>
+</node>
+<node id="requests.packages.chardet.big5prober">
+  <data key="d0">requests/packages/chardet/big5prober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet.chardistribution">
+  <data key="d0">requests/packages/chardet/chardistribution.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="requests.packages.chardet.charsetgroupprober">
+  <data key="d0">requests/packages/chardet/charsetgroupprober.py</data>
+  <data key="d1">96</data>
+</node>
+<node id="requests.packages.chardet.charsetprober">
+  <data key="d0">requests/packages/chardet/charsetprober.py</data>
+  <data key="d1">60</data>
+</node>
+<node id="requests.packages.chardet.codingstatemachine">
+  <data key="d0">requests/packages/chardet/codingstatemachine.py</data>
+  <data key="d1">56</data>
+</node>
+<node id="requests.packages.chardet.constants">
+  <data key="d0">requests/packages/chardet/constants.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="requests.packages.chardet.escprober">
+  <data key="d0">requests/packages/chardet/escprober.py</data>
+  <data key="d1">79</data>
+</node>
+<node id="requests.packages.chardet.escsm">
+  <data key="d0">requests/packages/chardet/escsm.py</data>
+  <data key="d1">240</data>
+</node>
+<node id="requests.packages.chardet.eucjpprober">
+  <data key="d0">requests/packages/chardet/eucjpprober.py</data>
+  <data key="d1">85</data>
+</node>
+<node id="requests.packages.chardet.euckrfreq">
+  <data key="d0">requests/packages/chardet/euckrfreq.py</data>
+  <data key="d1">594</data>
+</node>
+<node id="requests.packages.chardet.euckrprober">
+  <data key="d0">requests/packages/chardet/euckrprober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet.euctwfreq">
+  <data key="d0">requests/packages/chardet/euctwfreq.py</data>
+  <data key="d1">426</data>
+</node>
+<node id="requests.packages.chardet.euctwprober">
+  <data key="d0">requests/packages/chardet/euctwprober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet.gb2312freq">
+  <data key="d0">requests/packages/chardet/gb2312freq.py</data>
+  <data key="d1">471</data>
+</node>
+<node id="requests.packages.chardet.gb2312prober">
+  <data key="d0">requests/packages/chardet/gb2312prober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet.hebrewprober">
+  <data key="d0">requests/packages/chardet/hebrewprober.py</data>
+  <data key="d1">269</data>
+</node>
+<node id="requests.packages.chardet.jisfreq">
+  <data key="d0">requests/packages/chardet/jisfreq.py</data>
+  <data key="d1">567</data>
+</node>
+<node id="requests.packages.chardet.jpcntx">
+  <data key="d0">requests/packages/chardet/jpcntx.py</data>
+  <data key="d1">210</data>
+</node>
+<node id="requests.packages.chardet.langbulgarianmodel">
+  <data key="d0">requests/packages/chardet/langbulgarianmodel.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="requests.packages.chardet.langcyrillicmodel">
+  <data key="d0">requests/packages/chardet/langcyrillicmodel.py</data>
+  <data key="d1">329</data>
+</node>
+<node id="requests.packages.chardet.langgreekmodel">
+  <data key="d0">requests/packages/chardet/langgreekmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.chardet.langhebrewmodel">
+  <data key="d0">requests/packages/chardet/langhebrewmodel.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="requests.packages.chardet.langhungarianmodel">
+  <data key="d0">requests/packages/chardet/langhungarianmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.chardet.langthaimodel">
+  <data key="d0">requests/packages/chardet/langthaimodel.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="requests.packages.chardet.latin1prober">
+  <data key="d0">requests/packages/chardet/latin1prober.py</data>
+  <data key="d1">136</data>
+</node>
+<node id="requests.packages.chardet.mbcharsetprober">
+  <data key="d0">requests/packages/chardet/mbcharsetprober.py</data>
+  <data key="d1">82</data>
+</node>
+<node id="requests.packages.chardet.mbcsgroupprober">
+  <data key="d0">requests/packages/chardet/mbcsgroupprober.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="requests.packages.chardet.mbcssm">
+  <data key="d0">requests/packages/chardet/mbcssm.py</data>
+  <data key="d1">514</data>
+</node>
+<node id="requests.packages.chardet.sbcharsetprober">
+  <data key="d0">requests/packages/chardet/sbcharsetprober.py</data>
+  <data key="d1">106</data>
+</node>
+<node id="requests.packages.chardet.sbcsgroupprober">
+  <data key="d0">requests/packages/chardet/sbcsgroupprober.py</data>
+  <data key="d1">64</data>
+</node>
+<node id="requests.packages.chardet.sjisprober">
+  <data key="d0">requests/packages/chardet/sjisprober.py</data>
+  <data key="d1">85</data>
+</node>
+<node id="requests.packages.chardet.universaldetector">
+  <data key="d0">requests/packages/chardet/universaldetector.py</data>
+  <data key="d1">154</data>
+</node>
+<node id="requests.packages.chardet.utf8prober">
+  <data key="d0">requests/packages/chardet/utf8prober.py</data>
+  <data key="d1">76</data>
+</node>
+<node id="requests.packages.chardet">
+  <data key="d0">requests/packages/chardet/__init__.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="requests.packages.chardet2.big5freq">
+  <data key="d0">requests/packages/chardet2/big5freq.py</data>
+  <data key="d1">923</data>
+</node>
+<node id="requests.packages.chardet2.big5prober">
+  <data key="d0">requests/packages/chardet2/big5prober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet2.chardistribution">
+  <data key="d0">requests/packages/chardet2/chardistribution.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="requests.packages.chardet2.charsetgroupprober">
+  <data key="d0">requests/packages/chardet2/charsetgroupprober.py</data>
+  <data key="d1">97</data>
+</node>
+<node id="requests.packages.chardet2.charsetprober">
+  <data key="d0">requests/packages/chardet2/charsetprober.py</data>
+  <data key="d1">61</data>
+</node>
+<node id="requests.packages.chardet2.codingstatemachine">
+  <data key="d0">requests/packages/chardet2/codingstatemachine.py</data>
+  <data key="d1">57</data>
+</node>
+<node id="requests.packages.chardet2.constants">
+  <data key="d0">requests/packages/chardet2/constants.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="requests.packages.chardet2.escprober">
+  <data key="d0">requests/packages/chardet2/escprober.py</data>
+  <data key="d1">81</data>
+</node>
+<node id="requests.packages.chardet2.escsm">
+  <data key="d0">requests/packages/chardet2/escsm.py</data>
+  <data key="d1">240</data>
+</node>
+<node id="requests.packages.chardet2.eucjpprober">
+  <data key="d0">requests/packages/chardet2/eucjpprober.py</data>
+  <data key="d1">87</data>
+</node>
+<node id="requests.packages.chardet2.euckrfreq">
+  <data key="d0">requests/packages/chardet2/euckrfreq.py</data>
+  <data key="d1">594</data>
+</node>
+<node id="requests.packages.chardet2.euckrprober">
+  <data key="d0">requests/packages/chardet2/euckrprober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet2.euctwfreq">
+  <data key="d0">requests/packages/chardet2/euctwfreq.py</data>
+  <data key="d1">426</data>
+</node>
+<node id="requests.packages.chardet2.euctwprober">
+  <data key="d0">requests/packages/chardet2/euctwprober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet2.gb2312freq">
+  <data key="d0">requests/packages/chardet2/gb2312freq.py</data>
+  <data key="d1">471</data>
+</node>
+<node id="requests.packages.chardet2.gb2312prober">
+  <data key="d0">requests/packages/chardet2/gb2312prober.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="requests.packages.chardet2.hebrewprober">
+  <data key="d0">requests/packages/chardet2/hebrewprober.py</data>
+  <data key="d1">269</data>
+</node>
+<node id="requests.packages.chardet2.jisfreq">
+  <data key="d0">requests/packages/chardet2/jisfreq.py</data>
+  <data key="d1">567</data>
+</node>
+<node id="requests.packages.chardet2.jpcntx">
+  <data key="d0">requests/packages/chardet2/jpcntx.py</data>
+  <data key="d1">210</data>
+</node>
+<node id="requests.packages.chardet2.langbulgarianmodel">
+  <data key="d0">requests/packages/chardet2/langbulgarianmodel.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="requests.packages.chardet2.langcyrillicmodel">
+  <data key="d0">requests/packages/chardet2/langcyrillicmodel.py</data>
+  <data key="d1">329</data>
+</node>
+<node id="requests.packages.chardet2.langgreekmodel">
+  <data key="d0">requests/packages/chardet2/langgreekmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.chardet2.langhebrewmodel">
+  <data key="d0">requests/packages/chardet2/langhebrewmodel.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="requests.packages.chardet2.langhungarianmodel">
+  <data key="d0">requests/packages/chardet2/langhungarianmodel.py</data>
+  <data key="d1">225</data>
+</node>
+<node id="requests.packages.chardet2.langthaimodel">
+  <data key="d0">requests/packages/chardet2/langthaimodel.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="requests.packages.chardet2.latin1prober">
+  <data key="d0">requests/packages/chardet2/latin1prober.py</data>
+  <data key="d1">135</data>
+</node>
+<node id="requests.packages.chardet2.mbcharsetprober">
+  <data key="d0">requests/packages/chardet2/mbcharsetprober.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="requests.packages.chardet2.mbcsgroupprober">
+  <data key="d0">requests/packages/chardet2/mbcsgroupprober.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="requests.packages.chardet2.mbcssm">
+  <data key="d0">requests/packages/chardet2/mbcssm.py</data>
+  <data key="d1">514</data>
+</node>
+<node id="requests.packages.chardet2.sbcharsetprober">
+  <data key="d0">requests/packages/chardet2/sbcharsetprober.py</data>
+  <data key="d1">107</data>
+</node>
+<node id="requests.packages.chardet2.sbcsgroupprober">
+  <data key="d0">requests/packages/chardet2/sbcsgroupprober.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="requests.packages.chardet2.sjisprober">
+  <data key="d0">requests/packages/chardet2/sjisprober.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="requests.packages.chardet2.test">
+  <data key="d0">requests/packages/chardet2/test.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="requests.packages.chardet2.universaldetector">
+  <data key="d0">requests/packages/chardet2/universaldetector.py</data>
+  <data key="d1">155</data>
+</node>
+<node id="requests.packages.chardet2.utf8prober">
+  <data key="d0">requests/packages/chardet2/utf8prober.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="requests.packages.chardet2">
+  <data key="d0">requests/packages/chardet2/__init__.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="requests.packages.oauthlib.common">
+  <data key="d0">requests/packages/oauthlib/common.py</data>
+  <data key="d1">229</data>
+</node>
+<node id="requests.packages.oauthlib">
+  <data key="d0">requests/packages/oauthlib/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="requests.packages.oauthlib.oauth1">
+  <data key="d0">requests/packages/oauthlib/oauth1/__init__.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="requests.packages.oauthlib.oauth1.rfc5849.parameters">
+  <data key="d0">requests/packages/oauthlib/oauth1/rfc5849/parameters.py</data>
+  <data key="d1">134</data>
+</node>
+<node id="requests.packages.oauthlib.oauth1.rfc5849.signature">
+  <data key="d0">requests/packages/oauthlib/oauth1/rfc5849/signature.py</data>
+  <data key="d1">551</data>
+</node>
+<node id="requests.packages.oauthlib.oauth1.rfc5849.utils">
+  <data key="d0">requests/packages/oauthlib/oauth1/rfc5849/utils.py</data>
+  <data key="d1">99</data>
+</node>
+<node id="requests.packages.oauthlib.oauth1.rfc5849">
+  <data key="d0">requests/packages/oauthlib/oauth1/rfc5849/__init__.py</data>
+  <data key="d1">889</data>
+</node>
+<node id="requests.packages.oauthlib.oauth2">
+  <data key="d0">requests/packages/oauthlib/oauth2/__init__.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="requests.packages.oauthlib.oauth2.draft25.parameters">
+  <data key="d0">requests/packages/oauthlib/oauth2/draft25/parameters.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="requests.packages.oauthlib.oauth2.draft25.tokens">
+  <data key="d0">requests/packages/oauthlib/oauth2/draft25/tokens.py</data>
+  <data key="d1">132</data>
+</node>
+<node id="requests.packages.oauthlib.oauth2.draft25.utils">
+  <data key="d0">requests/packages/oauthlib/oauth2/draft25/utils.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="requests.packages.oauthlib.oauth2.draft25">
+  <data key="d0">requests/packages/oauthlib/oauth2/draft25/__init__.py</data>
+  <data key="d1">497</data>
+</node>
+<node id="requests.packages.urllib3.connectionpool">
+  <data key="d0">requests/packages/urllib3/connectionpool.py</data>
+  <data key="d1">562</data>
+</node>
+<node id="requests.packages.urllib3.exceptions">
+  <data key="d0">requests/packages/urllib3/exceptions.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="requests.packages.urllib3.filepost">
+  <data key="d0">requests/packages/urllib3/filepost.py</data>
+  <data key="d1">91</data>
+</node>
+<node id="requests.packages.urllib3.poolmanager">
+  <data key="d0">requests/packages/urllib3/poolmanager.py</data>
+  <data key="d1">158</data>
+</node>
+<node id="requests.packages.urllib3.request">
+  <data key="d0">requests/packages/urllib3/request.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="requests.packages.urllib3.response">
+  <data key="d0">requests/packages/urllib3/response.py</data>
+  <data key="d1">202</data>
+</node>
+<node id="requests.packages.urllib3.util">
+  <data key="d0">requests/packages/urllib3/util.py</data>
+  <data key="d1">252</data>
+</node>
+<node id="requests.packages.urllib3._collections">
+  <data key="d0">requests/packages/urllib3/_collections.py</data>
+  <data key="d1">94</data>
+</node>
+<node id="requests.packages.urllib3">
+  <data key="d0">requests/packages/urllib3/__init__.py</data>
+  <data key="d1">58</data>
+</node>
+<node id="requests.packages.urllib3.contrib.ntlmpool">
+  <data key="d0">requests/packages/urllib3/contrib/ntlmpool.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="requests.packages.urllib3.contrib">
+  <data key="d0">requests/packages/urllib3/contrib/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="requests.packages.urllib3.packages.ordered_dict">
+  <data key="d0">requests/packages/urllib3/packages/ordered_dict.py</data>
+  <data key="d1">260</data>
+</node>
+<node id="requests.packages.urllib3.packages.six">
+  <data key="d0">requests/packages/urllib3/packages/six.py</data>
+  <data key="d1">372</data>
+</node>
+<node id="requests.packages.urllib3.packages">
+  <data key="d0">requests/packages/urllib3/packages/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="requests.packages.urllib3.packages.ssl_match_hostname">
+  <data key="d0">requests/packages/urllib3/packages/ssl_match_hostname/__init__.py</data>
+  <data key="d1">61</data>
+</node>
+<node id="tests.test_cookies">
+  <data key="d0">tests/test_cookies.py</data>
+  <data key="d1">266</data>
+</node>
+<node id="tests.test_proxies">
+  <data key="d0">tests/test_proxies.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="tests.test_requests">
+  <data key="d0">tests/test_requests.py</data>
+  <data key="d1">1196</data>
+</node>
+<node id="tests.test_requests_ext">
+  <data key="d0">tests/test_requests_ext.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="tests.test_requests_https">
+  <data key="d0">tests/test_requests_https.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="tests.test_utils">
+  <data key="d0">tests/test_utils.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="tests.informal.test_leaked_connections">
+  <data key="d0">tests/informal/test_leaked_connections.py</data>
+  <data key="d1">31</data>
+</node>
+<edge source="setup" target="requests.compat"/>
+<edge source="setup" target="requests"/>
+<edge source="docs.conf" target="requests"/>
+<edge source="requests.api" target="requests.safe_mode"/>
+<edge source="requests.api" target="requests.sessions"/>
+<edge source="requests.api" target="requests"/>
+<edge source="requests.auth" target="requests._oauth"/>
+<edge source="requests.auth" target="requests.compat"/>
+<edge source="requests.auth" target="requests.utils"/>
+<edge source="requests.compat" target="requests.packages"/>
+<edge source="requests.compat" target="requests.packages.chardet2"/>
+<edge source="requests.compat" target="requests.packages.urllib3.packages.ordered_dict"/>
+<edge source="requests.compat" target="requests.packages.chardet"/>
+<edge source="requests.cookies" target="requests.compat"/>
+<edge source="requests.defaults" target="requests.utils"/>
+<edge source="requests.models" target="requests.packages.urllib3.connectionpool"/>
+<edge source="requests.models" target="requests.compat"/>
+<edge source="requests.models" target="requests.defaults"/>
+<edge source="requests.models" target="requests.packages.urllib3.filepost"/>
+<edge source="requests.models" target="requests.utils"/>
+<edge source="requests.models" target="requests.hooks"/>
+<edge source="requests.models" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.models" target="requests.exceptions"/>
+<edge source="requests.models" target="requests.cookies"/>
+<edge source="requests.models" target="requests.auth"/>
+<edge source="requests.models" target="requests.packages.urllib3"/>
+<edge source="requests.models" target="requests.packages.urllib3.poolmanager"/>
+<edge source="requests.models" target="requests.status_codes"/>
+<edge source="requests.models" target="requests.structures"/>
+<edge source="requests.safe_mode" target="requests.exceptions"/>
+<edge source="requests.safe_mode" target="requests.models"/>
+<edge source="requests.safe_mode" target="requests.packages.urllib3.response"/>
+<edge source="requests.sessions" target="requests.hooks"/>
+<edge source="requests.sessions" target="requests.cookies"/>
+<edge source="requests.sessions" target="requests.compat"/>
+<edge source="requests.sessions" target="requests.defaults"/>
+<edge source="requests.sessions" target="requests.packages.urllib3.poolmanager"/>
+<edge source="requests.sessions" target="requests.models"/>
+<edge source="requests.sessions" target="requests.utils"/>
+<edge source="requests.status_codes" target="requests.structures"/>
+<edge source="requests.utils" target="requests.compat"/>
+<edge source="requests.utils" target="requests.cookies"/>
+<edge source="requests.utils" target="requests.certs"/>
+<edge source="requests.utils" target="requests"/>
+<edge source="requests._oauth" target="requests.packages"/>
+<edge source="requests._oauth" target="requests.packages.oauthlib"/>
+<edge source="requests.packages" target="requests"/>
+<edge source="requests.packages.chardet2.big5prober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.big5prober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.big5prober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.big5prober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.big5freq"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.euctwfreq"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.gb2312freq"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.euckrfreq"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.jisfreq"/>
+<edge source="requests.packages.chardet2.chardistribution" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.charsetgroupprober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.charsetgroupprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.charsetgroupprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.charsetprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.charsetprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.codingstatemachine" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.escprober" target="requests.packages.chardet2.escsm"/>
+<edge source="requests.packages.chardet2.escprober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.escprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.escprober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.escprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.escsm" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.jpcntx"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.eucjpprober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.euckrprober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.euckrprober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.euckrprober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.euckrprober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.euctwprober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.euctwprober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.euctwprober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.euctwprober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.gb2312prober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.gb2312prober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.gb2312prober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.gb2312prober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.hebrewprober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.hebrewprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.hebrewprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.jpcntx" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.jpcntx" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langbulgarianmodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langbulgarianmodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langcyrillicmodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langcyrillicmodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langgreekmodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langgreekmodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langhebrewmodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langhebrewmodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langhungarianmodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langhungarianmodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.langthaimodel" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.langthaimodel" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.latin1prober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.latin1prober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.latin1prober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.mbcharsetprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.mbcharsetprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.mbcharsetprober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.sjisprober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.eucjpprober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.big5prober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.utf8prober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.euctwprober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.euckrprober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.gb2312prober"/>
+<edge source="requests.packages.chardet2.mbcsgroupprober" target="requests.packages.chardet2.charsetgroupprober"/>
+<edge source="requests.packages.chardet2.mbcssm" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.sbcharsetprober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2.sbcharsetprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.sbcharsetprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langbulgarianmodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langcyrillicmodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.hebrewprober"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.sbcharsetprober"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langgreekmodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langthaimodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langhungarianmodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.langhebrewmodel"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.charsetgroupprober"/>
+<edge source="requests.packages.chardet2.sbcsgroupprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.jpcntx"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.chardistribution"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2.mbcharsetprober"/>
+<edge source="requests.packages.chardet2.sjisprober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2.sbcsgroupprober"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2.latin1prober"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2.mbcsgroupprober"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2.escprober"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.universaldetector" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.utf8prober" target="requests.packages.chardet2.codingstatemachine"/>
+<edge source="requests.packages.chardet2.utf8prober" target="requests.packages.chardet2"/>
+<edge source="requests.packages.chardet2.utf8prober" target="requests.packages.chardet2.constants"/>
+<edge source="requests.packages.chardet2.utf8prober" target="requests.packages.chardet2.mbcssm"/>
+<edge source="requests.packages.chardet2.utf8prober" target="requests.packages.chardet2.charsetprober"/>
+<edge source="requests.packages.chardet2" target="requests.packages"/>
+<edge source="requests.packages.oauthlib.oauth1" target="requests.packages.oauthlib"/>
+<edge source="requests.packages.oauthlib.oauth1.rfc5849.parameters" target="requests.packages.oauthlib.oauth1.rfc5849"/>
+<edge source="requests.packages.oauthlib.oauth1.rfc5849.parameters" target="requests.packages.oauthlib.oauth1.rfc5849.utils"/>
+<edge source="requests.packages.oauthlib.oauth1.rfc5849.signature" target="requests.packages.oauthlib.oauth1.rfc5849"/>
+<edge source="requests.packages.oauthlib.oauth1.rfc5849.signature" target="requests.packages.oauthlib.oauth1.rfc5849.utils"/>
+<edge source="requests.packages.oauthlib.oauth1.rfc5849" target="requests.packages.oauthlib.oauth1"/>
+<edge source="requests.packages.oauthlib.oauth2" target="requests.packages.oauthlib"/>
+<edge source="requests.packages.oauthlib.oauth2.draft25.tokens" target="requests.packages.oauthlib.oauth2.draft25"/>
+<edge source="requests.packages.oauthlib.oauth2.draft25.tokens" target="requests.packages.oauthlib.oauth2.draft25.utils"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.response"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages.ssl_match_hostname"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.util"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.request"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3.connectionpool" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.filepost" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.filepost" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3._collections"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.connectionpool"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.request"/>
+<edge source="requests.packages.urllib3.poolmanager" target="requests.packages.urllib3.util"/>
+<edge source="requests.packages.urllib3.request" target="requests.packages.urllib3.filepost"/>
+<edge source="requests.packages.urllib3.response" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.response" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.exceptions"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.packages.six"/>
+<edge source="requests.packages.urllib3.util" target="requests.packages.urllib3.packages"/>
+<edge source="requests.packages.urllib3._collections" target="requests.packages.urllib3.packages.ordered_dict"/>
+<edge source="requests.packages.urllib3" target="requests.packages"/>
+<edge source="requests.packages.urllib3.packages" target="requests.packages.urllib3"/>
+<edge source="tests.test_cookies" target="requests.compat"/>
+<edge source="tests.test_cookies" target="requests"/>
+<edge source="tests.test_proxies" target="requests"/>
+<edge source="tests.test_requests" target="requests"/>
+<edge source="tests.test_requests" target="requests.compat"/>
+<edge source="tests.test_requests" target="requests.exceptions"/>
+<edge source="tests.test_requests" target="requests.auth"/>
+<edge source="tests.test_requests_ext" target="requests.compat"/>
+<edge source="tests.test_requests_ext" target="requests"/>
+<edge source="tests.test_requests_https" target="requests"/>
+<edge source="tests.test_utils" target="requests.compat"/>
+<edge source="tests.test_utils" target="requests.utils"/>
+<edge source="tests.informal.test_leaked_connections" target="requests"/>
+</graph></graphml>

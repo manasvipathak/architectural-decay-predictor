@@ -1,0 +1,1000 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id=".github.actions.people.people">
+  <data key="d0">.github/actions/people/people.py</data>
+  <data key="d1">778</data>
+</node>
+<node id="docs.plugins.algolia">
+  <data key="d0">docs/plugins/algolia.py</data>
+  <data key="d1">197</data>
+</node>
+<node id="docs.plugins.conversion_table">
+  <data key="d0">docs/plugins/conversion_table.py</data>
+  <data key="d1">1535</data>
+</node>
+<node id="docs.plugins.main">
+  <data key="d0">docs/plugins/main.py</data>
+  <data key="d1">472</data>
+</node>
+<node id="docs.plugins.using_update">
+  <data key="d0">docs/plugins/using_update.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="pydantic.aliases">
+  <data key="d0">pydantic/aliases.py</data>
+  <data key="d1">135</data>
+</node>
+<node id="pydantic.alias_generators">
+  <data key="d0">pydantic/alias_generators.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="pydantic.annotated_handlers">
+  <data key="d0">pydantic/annotated_handlers.py</data>
+  <data key="d1">122</data>
+</node>
+<node id="pydantic.class_validators">
+  <data key="d0">pydantic/class_validators.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.color">
+  <data key="d0">pydantic/color.py</data>
+  <data key="d1">604</data>
+</node>
+<node id="pydantic.config">
+  <data key="d0">pydantic/config.py</data>
+  <data key="d1">1288</data>
+</node>
+<node id="pydantic.dataclasses">
+  <data key="d0">pydantic/dataclasses.py</data>
+  <data key="d1">413</data>
+</node>
+<node id="pydantic.datetime_parse">
+  <data key="d0">pydantic/datetime_parse.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.decorator">
+  <data key="d0">pydantic/decorator.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.env_settings">
+  <data key="d0">pydantic/env_settings.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.errors">
+  <data key="d0">pydantic/errors.py</data>
+  <data key="d1">189</data>
+</node>
+<node id="pydantic.error_wrappers">
+  <data key="d0">pydantic/error_wrappers.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.fields">
+  <data key="d0">pydantic/fields.py</data>
+  <data key="d1">1856</data>
+</node>
+<node id="pydantic.functional_serializers">
+  <data key="d0">pydantic/functional_serializers.py</data>
+  <data key="d1">470</data>
+</node>
+<node id="pydantic.functional_validators">
+  <data key="d0">pydantic/functional_validators.py</data>
+  <data key="d1">889</data>
+</node>
+<node id="pydantic.generics">
+  <data key="d0">pydantic/generics.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.json">
+  <data key="d0">pydantic/json.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.json_schema">
+  <data key="d0">pydantic/json_schema.py</data>
+  <data key="d1">2859</data>
+</node>
+<node id="pydantic.main">
+  <data key="d0">pydantic/main.py</data>
+  <data key="d1">1826</data>
+</node>
+<node id="pydantic.mypy">
+  <data key="d0">pydantic/mypy.py</data>
+  <data key="d1">1374</data>
+</node>
+<node id="pydantic.networks">
+  <data key="d0">pydantic/networks.py</data>
+  <data key="d1">1332</data>
+</node>
+<node id="pydantic.parse">
+  <data key="d0">pydantic/parse.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.root_model">
+  <data key="d0">pydantic/root_model.py</data>
+  <data key="d1">155</data>
+</node>
+<node id="pydantic.schema">
+  <data key="d0">pydantic/schema.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.tools">
+  <data key="d0">pydantic/tools.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.types">
+  <data key="d0">pydantic/types.py</data>
+  <data key="d1">3295</data>
+</node>
+<node id="pydantic.type_adapter">
+  <data key="d0">pydantic/type_adapter.py</data>
+  <data key="d1">795</data>
+</node>
+<node id="pydantic.typing">
+  <data key="d0">pydantic/typing.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.utils">
+  <data key="d0">pydantic/utils.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.validate_call_decorator">
+  <data key="d0">pydantic/validate_call_decorator.py</data>
+  <data key="d1">116</data>
+</node>
+<node id="pydantic.validators">
+  <data key="d0">pydantic/validators.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.version">
+  <data key="d0">pydantic/version.py</data>
+  <data key="d1">113</data>
+</node>
+<node id="pydantic.warnings">
+  <data key="d0">pydantic/warnings.py</data>
+  <data key="d1">122</data>
+</node>
+<node id="pydantic._migration">
+  <data key="d0">pydantic/_migration.py</data>
+  <data key="d1">316</data>
+</node>
+<node id="pydantic">
+  <data key="d0">pydantic/__init__.py</data>
+  <data key="d1">456</data>
+</node>
+<node id="pydantic.deprecated.class_validators">
+  <data key="d0">pydantic/deprecated/class_validators.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="pydantic.deprecated.config">
+  <data key="d0">pydantic/deprecated/config.py</data>
+  <data key="d1">72</data>
+</node>
+<node id="pydantic.deprecated.copy_internals">
+  <data key="d0">pydantic/deprecated/copy_internals.py</data>
+  <data key="d1">224</data>
+</node>
+<node id="pydantic.deprecated.decorator">
+  <data key="d0">pydantic/deprecated/decorator.py</data>
+  <data key="d1">284</data>
+</node>
+<node id="pydantic.deprecated.json">
+  <data key="d0">pydantic/deprecated/json.py</data>
+  <data key="d1">141</data>
+</node>
+<node id="pydantic.deprecated.parse">
+  <data key="d0">pydantic/deprecated/parse.py</data>
+  <data key="d1">80</data>
+</node>
+<node id="pydantic.deprecated.tools">
+  <data key="d0">pydantic/deprecated/tools.py</data>
+  <data key="d1">103</data>
+</node>
+<node id="pydantic.deprecated">
+  <data key="d0">pydantic/deprecated/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="pydantic.experimental.arguments_schema">
+  <data key="d0">pydantic/experimental/arguments_schema.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="pydantic.experimental.missing_sentinel">
+  <data key="d0">pydantic/experimental/missing_sentinel.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="pydantic.experimental.pipeline">
+  <data key="d0">pydantic/experimental/pipeline.py</data>
+  <data key="d1">654</data>
+</node>
+<node id="pydantic.experimental">
+  <data key="d0">pydantic/experimental/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="pydantic.plugin._loader">
+  <data key="d0">pydantic/plugin/_loader.py</data>
+  <data key="d1">58</data>
+</node>
+<node id="pydantic.plugin._schema_validator">
+  <data key="d0">pydantic/plugin/_schema_validator.py</data>
+  <data key="d1">140</data>
+</node>
+<node id="pydantic.plugin">
+  <data key="d0">pydantic/plugin/__init__.py</data>
+  <data key="d1">193</data>
+</node>
+<node id="pydantic.v1.annotated_types">
+  <data key="d0">pydantic/v1/annotated_types.py</data>
+  <data key="d1">72</data>
+</node>
+<node id="pydantic.v1.class_validators">
+  <data key="d0">pydantic/v1/class_validators.py</data>
+  <data key="d1">361</data>
+</node>
+<node id="pydantic.v1.color">
+  <data key="d0">pydantic/v1/color.py</data>
+  <data key="d1">494</data>
+</node>
+<node id="pydantic.v1.config">
+  <data key="d0">pydantic/v1/config.py</data>
+  <data key="d1">191</data>
+</node>
+<node id="pydantic.v1.dataclasses">
+  <data key="d0">pydantic/v1/dataclasses.py</data>
+  <data key="d1">500</data>
+</node>
+<node id="pydantic.v1.datetime_parse">
+  <data key="d0">pydantic/v1/datetime_parse.py</data>
+  <data key="d1">248</data>
+</node>
+<node id="pydantic.v1.decorator">
+  <data key="d0">pydantic/v1/decorator.py</data>
+  <data key="d1">264</data>
+</node>
+<node id="pydantic.v1.env_settings">
+  <data key="d0">pydantic/v1/env_settings.py</data>
+  <data key="d1">350</data>
+</node>
+<node id="pydantic.v1.errors">
+  <data key="d0">pydantic/v1/errors.py</data>
+  <data key="d1">646</data>
+</node>
+<node id="pydantic.v1.error_wrappers">
+  <data key="d0">pydantic/v1/error_wrappers.py</data>
+  <data key="d1">161</data>
+</node>
+<node id="pydantic.v1.fields">
+  <data key="d0">pydantic/v1/fields.py</data>
+  <data key="d1">1253</data>
+</node>
+<node id="pydantic.v1.generics">
+  <data key="d0">pydantic/v1/generics.py</data>
+  <data key="d1">400</data>
+</node>
+<node id="pydantic.v1.json">
+  <data key="d0">pydantic/v1/json.py</data>
+  <data key="d1">112</data>
+</node>
+<node id="pydantic.v1.main">
+  <data key="d0">pydantic/v1/main.py</data>
+  <data key="d1">1113</data>
+</node>
+<node id="pydantic.v1.mypy">
+  <data key="d0">pydantic/v1/mypy.py</data>
+  <data key="d1">949</data>
+</node>
+<node id="pydantic.v1.networks">
+  <data key="d0">pydantic/v1/networks.py</data>
+  <data key="d1">747</data>
+</node>
+<node id="pydantic.v1.parse">
+  <data key="d0">pydantic/v1/parse.py</data>
+  <data key="d1">66</data>
+</node>
+<node id="pydantic.v1.schema">
+  <data key="d0">pydantic/v1/schema.py</data>
+  <data key="d1">1163</data>
+</node>
+<node id="pydantic.v1.tools">
+  <data key="d0">pydantic/v1/tools.py</data>
+  <data key="d1">92</data>
+</node>
+<node id="pydantic.v1.types">
+  <data key="d0">pydantic/v1/types.py</data>
+  <data key="d1">1205</data>
+</node>
+<node id="pydantic.v1.typing">
+  <data key="d0">pydantic/v1/typing.py</data>
+  <data key="d1">614</data>
+</node>
+<node id="pydantic.v1.utils">
+  <data key="d0">pydantic/v1/utils.py</data>
+  <data key="d1">806</data>
+</node>
+<node id="pydantic.v1.validators">
+  <data key="d0">pydantic/v1/validators.py</data>
+  <data key="d1">768</data>
+</node>
+<node id="pydantic.v1.version">
+  <data key="d0">pydantic/v1/version.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="pydantic.v1._hypothesis_plugin">
+  <data key="d0">pydantic/v1/_hypothesis_plugin.py</data>
+  <data key="d1">391</data>
+</node>
+<node id="pydantic.v1">
+  <data key="d0">pydantic/v1/__init__.py</data>
+  <data key="d1">142</data>
+</node>
+<node id="pydantic._internal._config">
+  <data key="d0">pydantic/_internal/_config.py</data>
+  <data key="d1">383</data>
+</node>
+<node id="pydantic._internal._core_metadata">
+  <data key="d0">pydantic/_internal/_core_metadata.py</data>
+  <data key="d1">97</data>
+</node>
+<node id="pydantic._internal._core_utils">
+  <data key="d0">pydantic/_internal/_core_utils.py</data>
+  <data key="d1">174</data>
+</node>
+<node id="pydantic._internal._dataclasses">
+  <data key="d0">pydantic/_internal/_dataclasses.py</data>
+  <data key="d1">315</data>
+</node>
+<node id="pydantic._internal._decorators">
+  <data key="d0">pydantic/_internal/_decorators.py</data>
+  <data key="d1">884</data>
+</node>
+<node id="pydantic._internal._decorators_v1">
+  <data key="d0">pydantic/_internal/_decorators_v1.py</data>
+  <data key="d1">174</data>
+</node>
+<node id="pydantic._internal._discriminated_union">
+  <data key="d0">pydantic/_internal/_discriminated_union.py</data>
+  <data key="d1">479</data>
+</node>
+<node id="pydantic._internal._docs_extraction">
+  <data key="d0">pydantic/_internal/_docs_extraction.py</data>
+  <data key="d1">113</data>
+</node>
+<node id="pydantic._internal._fields">
+  <data key="d0">pydantic/_internal/_fields.py</data>
+  <data key="d1">703</data>
+</node>
+<node id="pydantic._internal._forward_ref">
+  <data key="d0">pydantic/_internal/_forward_ref.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="pydantic._internal._generate_schema">
+  <data key="d0">pydantic/_internal/_generate_schema.py</data>
+  <data key="d1">2859</data>
+</node>
+<node id="pydantic._internal._generics">
+  <data key="d0">pydantic/_internal/_generics.py</data>
+  <data key="d1">527</data>
+</node>
+<node id="pydantic._internal._git">
+  <data key="d0">pydantic/_internal/_git.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="pydantic._internal._import_utils">
+  <data key="d0">pydantic/_internal/_import_utils.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="pydantic._internal._internal_dataclass">
+  <data key="d0">pydantic/_internal/_internal_dataclass.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="pydantic._internal._known_annotated_metadata">
+  <data key="d0">pydantic/_internal/_known_annotated_metadata.py</data>
+  <data key="d1">401</data>
+</node>
+<node id="pydantic._internal._mock_val_ser">
+  <data key="d0">pydantic/_internal/_mock_val_ser.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="pydantic._internal._model_construction">
+  <data key="d0">pydantic/_internal/_model_construction.py</data>
+  <data key="d1">858</data>
+</node>
+<node id="pydantic._internal._namespace_utils">
+  <data key="d0">pydantic/_internal/_namespace_utils.py</data>
+  <data key="d1">293</data>
+</node>
+<node id="pydantic._internal._repr">
+  <data key="d0">pydantic/_internal/_repr.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="pydantic._internal._schema_gather">
+  <data key="d0">pydantic/_internal/_schema_gather.py</data>
+  <data key="d1">209</data>
+</node>
+<node id="pydantic._internal._schema_generation_shared">
+  <data key="d0">pydantic/_internal/_schema_generation_shared.py</data>
+  <data key="d1">125</data>
+</node>
+<node id="pydantic._internal._serializers">
+  <data key="d0">pydantic/_internal/_serializers.py</data>
+  <data key="d1">53</data>
+</node>
+<node id="pydantic._internal._signature">
+  <data key="d0">pydantic/_internal/_signature.py</data>
+  <data key="d1">188</data>
+</node>
+<node id="pydantic._internal._typing_extra">
+  <data key="d0">pydantic/_internal/_typing_extra.py</data>
+  <data key="d1">760</data>
+</node>
+<node id="pydantic._internal._utils">
+  <data key="d0">pydantic/_internal/_utils.py</data>
+  <data key="d1">446</data>
+</node>
+<node id="pydantic._internal._validate_call">
+  <data key="d0">pydantic/_internal/_validate_call.py</data>
+  <data key="d1">140</data>
+</node>
+<node id="pydantic._internal._validators">
+  <data key="d0">pydantic/_internal/_validators.py</data>
+  <data key="d1">533</data>
+</node>
+<node id="pydantic._internal">
+  <data key="d0">pydantic/_internal/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="pydantic-core..github.check_version">
+  <data key="d0">pydantic-core/.github/check_version.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="pydantic-core.python.pydantic_core.core_schema">
+  <data key="d0">pydantic-core/python/pydantic_core/core_schema.py</data>
+  <data key="d1">4433</data>
+</node>
+<node id="pydantic-core.python.pydantic_core">
+  <data key="d0">pydantic-core/python/pydantic_core/__init__.py</data>
+  <data key="d1">171</data>
+</node>
+<node id="pydantic-core.src.self_schema">
+  <data key="d0">pydantic-core/src/self_schema.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="pydantic-core.wasm-preview.run_tests">
+  <data key="d0">pydantic-core/wasm-preview/run_tests.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="release.prepare">
+  <data key="d0">release/prepare.py</data>
+  <data key="d1">170</data>
+</node>
+<node id="release.push">
+  <data key="d0">release/push.py</data>
+  <data key="d1">151</data>
+</node>
+<node id="release.shared">
+  <data key="d0">release/shared.py</data>
+  <data key="d1">15</data>
+</node>
+<edge source=".github.actions.people.people" target="pydantic"/>
+<edge source="docs.plugins.algolia" target="pydantic"/>
+<edge source="docs.plugins.conversion_table" target="pydantic"/>
+<edge source="docs.plugins.main" target="docs.plugins.conversion_table"/>
+<edge source="pydantic.aliases" target="pydantic._internal"/>
+<edge source="pydantic.aliases" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.annotated_handlers" target="pydantic.json_schema"/>
+<edge source="pydantic.annotated_handlers" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.class_validators" target="pydantic._migration"/>
+<edge source="pydantic.color" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic.color" target="pydantic.json_schema"/>
+<edge source="pydantic.color" target="pydantic.warnings"/>
+<edge source="pydantic.color" target="pydantic._internal"/>
+<edge source="pydantic.color" target="pydantic._internal._repr"/>
+<edge source="pydantic.config" target="pydantic._internal._utils"/>
+<edge source="pydantic.config" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic.config" target="pydantic.aliases"/>
+<edge source="pydantic.config" target="pydantic.errors"/>
+<edge source="pydantic.config" target="pydantic._migration"/>
+<edge source="pydantic.config" target="pydantic.fields"/>
+<edge source="pydantic.config" target="pydantic.warnings"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._utils"/>
+<edge source="pydantic.dataclasses" target="pydantic.config"/>
+<edge source="pydantic.dataclasses" target="pydantic.errors"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._decorators"/>
+<edge source="pydantic.dataclasses" target="pydantic._migration"/>
+<edge source="pydantic.dataclasses" target="pydantic.fields"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._config"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.dataclasses" target="pydantic._internal._dataclasses"/>
+<edge source="pydantic.datetime_parse" target="pydantic._migration"/>
+<edge source="pydantic.decorator" target="pydantic._migration"/>
+<edge source="pydantic.env_settings" target="pydantic._migration"/>
+<edge source="pydantic.errors" target="pydantic.version"/>
+<edge source="pydantic.errors" target="pydantic._migration"/>
+<edge source="pydantic.errors" target="pydantic._internal"/>
+<edge source="pydantic.errors" target="pydantic._internal._repr"/>
+<edge source="pydantic.error_wrappers" target="pydantic._migration"/>
+<edge source="pydantic.fields" target="pydantic"/>
+<edge source="pydantic.fields" target="pydantic.aliases"/>
+<edge source="pydantic.fields" target="pydantic.json_schema"/>
+<edge source="pydantic.fields" target="pydantic._internal._fields"/>
+<edge source="pydantic.fields" target="pydantic._internal._generics"/>
+<edge source="pydantic.fields" target="pydantic.config"/>
+<edge source="pydantic.fields" target="pydantic.errors"/>
+<edge source="pydantic.fields" target="pydantic._internal._decorators"/>
+<edge source="pydantic.fields" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.fields" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.fields" target="pydantic._internal"/>
+<edge source="pydantic.fields" target="pydantic.warnings"/>
+<edge source="pydantic.fields" target="pydantic.types"/>
+<edge source="pydantic.fields" target="pydantic._internal._config"/>
+<edge source="pydantic.fields" target="pydantic._internal._repr"/>
+<edge source="pydantic.fields" target="pydantic._internal._utils"/>
+<edge source="pydantic.fields" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.functional_serializers" target="pydantic"/>
+<edge source="pydantic.functional_serializers" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.functional_serializers" target="pydantic.errors"/>
+<edge source="pydantic.functional_serializers" target="pydantic._internal._decorators"/>
+<edge source="pydantic.functional_serializers" target="pydantic._internal"/>
+<edge source="pydantic.functional_serializers" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.functional_validators" target="pydantic"/>
+<edge source="pydantic.functional_validators" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.functional_validators" target="pydantic._internal._generics"/>
+<edge source="pydantic.functional_validators" target="pydantic.errors"/>
+<edge source="pydantic.functional_validators" target="pydantic.version"/>
+<edge source="pydantic.functional_validators" target="pydantic._internal._decorators"/>
+<edge source="pydantic.functional_validators" target="pydantic.warnings"/>
+<edge source="pydantic.functional_validators" target="pydantic._internal"/>
+<edge source="pydantic.functional_validators" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.generics" target="pydantic._migration"/>
+<edge source="pydantic.json" target="pydantic._migration"/>
+<edge source="pydantic.json_schema" target="pydantic"/>
+<edge source="pydantic.json_schema" target="pydantic.root_model"/>
+<edge source="pydantic.json_schema" target="pydantic.config"/>
+<edge source="pydantic.json_schema" target="pydantic.main"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._core_metadata"/>
+<edge source="pydantic.json_schema" target="pydantic.warnings"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._config"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._core_utils"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._dataclasses"/>
+<edge source="pydantic.json_schema" target="pydantic.errors"/>
+<edge source="pydantic.json_schema" target="pydantic.type_adapter"/>
+<edge source="pydantic.json_schema" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._decorators"/>
+<edge source="pydantic.json_schema" target="pydantic._internal"/>
+<edge source="pydantic.json_schema" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic.main" target="pydantic.json_schema"/>
+<edge source="pydantic.main" target="pydantic"/>
+<edge source="pydantic.main" target="pydantic.aliases"/>
+<edge source="pydantic.main" target="pydantic.fields"/>
+<edge source="pydantic.main" target="pydantic.config"/>
+<edge source="pydantic.main" target="pydantic.deprecated.json"/>
+<edge source="pydantic.main" target="pydantic._internal._config"/>
+<edge source="pydantic.main" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.main" target="pydantic._internal._utils"/>
+<edge source="pydantic.main" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.main" target="pydantic._internal._generics"/>
+<edge source="pydantic.main" target="pydantic.errors"/>
+<edge source="pydantic.main" target="pydantic._migration"/>
+<edge source="pydantic.main" target="pydantic.deprecated.copy_internals"/>
+<edge source="pydantic.main" target="pydantic.deprecated"/>
+<edge source="pydantic.main" target="pydantic._internal._fields"/>
+<edge source="pydantic.main" target="pydantic._internal._forward_ref"/>
+<edge source="pydantic.main" target="pydantic.deprecated.parse"/>
+<edge source="pydantic.main" target="pydantic._internal._model_construction"/>
+<edge source="pydantic.main" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.main" target="pydantic._internal._decorators"/>
+<edge source="pydantic.main" target="pydantic._internal"/>
+<edge source="pydantic.main" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic.main" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic.main" target="pydantic._internal._repr"/>
+<edge source="pydantic.mypy" target="pydantic.version"/>
+<edge source="pydantic.mypy" target="pydantic._internal._fields"/>
+<edge source="pydantic.mypy" target="pydantic._internal"/>
+<edge source="pydantic.networks" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic.networks" target="pydantic.json_schema"/>
+<edge source="pydantic.networks" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.networks" target="pydantic.errors"/>
+<edge source="pydantic.networks" target="pydantic._migration"/>
+<edge source="pydantic.networks" target="pydantic._internal"/>
+<edge source="pydantic.networks" target="pydantic.type_adapter"/>
+<edge source="pydantic.networks" target="pydantic._internal._repr"/>
+<edge source="pydantic.parse" target="pydantic._migration"/>
+<edge source="pydantic.root_model" target="pydantic"/>
+<edge source="pydantic.root_model" target="pydantic.fields"/>
+<edge source="pydantic.root_model" target="pydantic._internal._model_construction"/>
+<edge source="pydantic.root_model" target="pydantic.main"/>
+<edge source="pydantic.root_model" target="pydantic._internal"/>
+<edge source="pydantic.root_model" target="pydantic._internal._repr"/>
+<edge source="pydantic.schema" target="pydantic._migration"/>
+<edge source="pydantic.tools" target="pydantic._migration"/>
+<edge source="pydantic.types" target="pydantic._internal._core_metadata"/>
+<edge source="pydantic.types" target="pydantic"/>
+<edge source="pydantic.types" target="pydantic.json_schema"/>
+<edge source="pydantic.types" target="pydantic._internal._fields"/>
+<edge source="pydantic.types" target="pydantic.annotated_handlers"/>
+<edge source="pydantic.types" target="pydantic.errors"/>
+<edge source="pydantic.types" target="pydantic._migration"/>
+<edge source="pydantic.types" target="pydantic._internal"/>
+<edge source="pydantic.types" target="pydantic.warnings"/>
+<edge source="pydantic.types" target="pydantic._internal._validators"/>
+<edge source="pydantic.types" target="pydantic._internal._utils"/>
+<edge source="pydantic.types" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.type_adapter" target="pydantic.json_schema"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic.type_adapter" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic.type_adapter" target="pydantic.config"/>
+<edge source="pydantic.type_adapter" target="pydantic.errors"/>
+<edge source="pydantic.type_adapter" target="pydantic.main"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._config"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._repr"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.type_adapter" target="pydantic._internal._utils"/>
+<edge source="pydantic.typing" target="pydantic._migration"/>
+<edge source="pydantic.utils" target="pydantic._migration"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic.config"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic._internal._validate_call"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic.errors"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.validate_call_decorator" target="pydantic._internal"/>
+<edge source="pydantic.validators" target="pydantic._migration"/>
+<edge source="pydantic.version" target="pydantic._internal"/>
+<edge source="pydantic.version" target="pydantic._internal._git"/>
+<edge source="pydantic.warnings" target="pydantic.version"/>
+<edge source="pydantic._migration" target="pydantic.errors"/>
+<edge source="pydantic._migration" target="pydantic.warnings"/>
+<edge source="pydantic._migration" target="pydantic._internal._validators"/>
+<edge source="pydantic._migration" target="pydantic.version"/>
+<edge source="pydantic" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.class_validators" target="pydantic._internal._decorators_v1"/>
+<edge source="pydantic.deprecated.class_validators" target="pydantic.errors"/>
+<edge source="pydantic.deprecated.class_validators" target="pydantic._internal._decorators"/>
+<edge source="pydantic.deprecated.class_validators" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.class_validators" target="pydantic._internal"/>
+<edge source="pydantic.deprecated.config" target="pydantic._internal"/>
+<edge source="pydantic.deprecated.config" target="pydantic._internal._config"/>
+<edge source="pydantic.deprecated.config" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.copy_internals" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.deprecated.copy_internals" target="pydantic._internal._utils"/>
+<edge source="pydantic.deprecated.copy_internals" target="pydantic"/>
+<edge source="pydantic.deprecated.copy_internals" target="pydantic._internal"/>
+<edge source="pydantic.deprecated.copy_internals" target="pydantic._internal._model_construction"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic.functional_validators"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic.errors"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic.main"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic.alias_generators"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic._internal"/>
+<edge source="pydantic.deprecated.decorator" target="pydantic._internal._config"/>
+<edge source="pydantic.deprecated.json" target="pydantic._internal._import_utils"/>
+<edge source="pydantic.deprecated.json" target="pydantic.types"/>
+<edge source="pydantic.deprecated.json" target="pydantic.networks"/>
+<edge source="pydantic.deprecated.json" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.json" target="pydantic.color"/>
+<edge source="pydantic.deprecated.parse" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.tools" target="pydantic.json_schema"/>
+<edge source="pydantic.deprecated.tools" target="pydantic.warnings"/>
+<edge source="pydantic.deprecated.tools" target="pydantic.type_adapter"/>
+<edge source="pydantic.experimental.arguments_schema" target="pydantic"/>
+<edge source="pydantic.experimental.arguments_schema" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic.experimental.arguments_schema" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic.experimental.arguments_schema" target="pydantic._internal"/>
+<edge source="pydantic.experimental.arguments_schema" target="pydantic._internal._config"/>
+<edge source="pydantic.experimental.pipeline" target="pydantic"/>
+<edge source="pydantic.experimental.pipeline" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic.plugin._loader" target="pydantic.plugin"/>
+<edge source="pydantic.plugin._schema_validator" target="pydantic.plugin"/>
+<edge source="pydantic.plugin._schema_validator" target="pydantic.plugin._loader"/>
+<edge source="pydantic.plugin" target="pydantic.config"/>
+<edge source="pydantic.v1.annotated_types" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.annotated_types" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.annotated_types" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.class_validators" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.color" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.color" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.color" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.config" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.config" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.config" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.config" target="pydantic.v1.version"/>
+<edge source="pydantic.v1.config" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.class_validators"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.error_wrappers"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.dataclasses" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.datetime_parse" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.datetime_parse" target="pydantic.v1"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1"/>
+<edge source="pydantic.v1.decorator" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.env_settings" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.errors" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.error_wrappers" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.error_wrappers" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.error_wrappers" target="pydantic.v1.json"/>
+<edge source="pydantic.v1.error_wrappers" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.error_wrappers" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.error_wrappers"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.schema"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.class_validators"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.validators"/>
+<edge source="pydantic.v1.fields" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.generics" target="pydantic.v1.class_validators"/>
+<edge source="pydantic.v1.json" target="pydantic.v1.color"/>
+<edge source="pydantic.v1.json" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.json" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.json" target="pydantic.v1.networks"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.class_validators"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.parse"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.error_wrappers"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.schema"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.main" target="pydantic.v1.json"/>
+<edge source="pydantic.v1.mypy" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.validators"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.networks" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.parse" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.networks"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.dataclasses"/>
+<edge source="pydantic.v1.schema" target="pydantic.v1.json"/>
+<edge source="pydantic.v1.tools" target="pydantic.v1.parse"/>
+<edge source="pydantic.v1.tools" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.tools" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.tools" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.validators"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.types" target="pydantic.v1"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.datetime_parse"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.types" target="pydantic.v1.dataclasses"/>
+<edge source="pydantic.v1.typing" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.typing" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.main"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.version"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.utils" target="pydantic.v1.dataclasses"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.typing"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.datetime_parse"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.dataclasses"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.annotated_types"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.types"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.config"/>
+<edge source="pydantic.v1.validators" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1._hypothesis_plugin" target="pydantic"/>
+<edge source="pydantic.v1._hypothesis_plugin" target="pydantic.v1.utils"/>
+<edge source="pydantic.v1._hypothesis_plugin" target="pydantic.types"/>
+<edge source="pydantic.v1._hypothesis_plugin" target="pydantic.color"/>
+<edge source="pydantic.v1" target="pydantic.v1.config"/>
+<edge source="pydantic.v1" target="pydantic.v1.decorator"/>
+<edge source="pydantic.v1" target="pydantic.v1.class_validators"/>
+<edge source="pydantic.v1" target="pydantic.v1.version"/>
+<edge source="pydantic.v1" target="pydantic.v1.annotated_types"/>
+<edge source="pydantic.v1" target="pydantic.v1.env_settings"/>
+<edge source="pydantic.v1" target="pydantic.v1.fields"/>
+<edge source="pydantic.v1" target="pydantic.v1.error_wrappers"/>
+<edge source="pydantic.v1" target="pydantic.v1.tools"/>
+<edge source="pydantic.v1" target="pydantic"/>
+<edge source="pydantic.v1" target="pydantic.v1.networks"/>
+<edge source="pydantic.v1" target="pydantic.v1.main"/>
+<edge source="pydantic.v1" target="pydantic.v1.types"/>
+<edge source="pydantic.v1" target="pydantic.v1.errors"/>
+<edge source="pydantic.v1" target="pydantic.v1.dataclasses"/>
+<edge source="pydantic.v1" target="pydantic.v1.parse"/>
+<edge source="pydantic._internal._config" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic._internal._config" target="pydantic.aliases"/>
+<edge source="pydantic._internal._config" target="pydantic.warnings"/>
+<edge source="pydantic._internal._config" target="pydantic.config"/>
+<edge source="pydantic._internal._config" target="pydantic.fields"/>
+<edge source="pydantic._internal._config" target="pydantic.errors"/>
+<edge source="pydantic._internal._core_metadata" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic._internal._core_metadata" target="pydantic.config"/>
+<edge source="pydantic._internal._core_metadata" target="pydantic.json_schema"/>
+<edge source="pydantic._internal._core_utils" target="pydantic"/>
+<edge source="pydantic._internal._core_utils" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._core_utils" target="pydantic._internal"/>
+<edge source="pydantic._internal._core_utils" target="pydantic.dataclasses"/>
+<edge source="pydantic._internal._core_utils" target="pydantic._internal._repr"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._fields"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic.config"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic.fields"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._generics"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic.errors"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._decorators"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic.warnings"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._dataclasses" target="pydantic._internal._signature"/>
+<edge source="pydantic._internal._decorators" target="pydantic.fields"/>
+<edge source="pydantic._internal._decorators" target="pydantic.functional_validators"/>
+<edge source="pydantic._internal._decorators" target="pydantic.errors"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._core_utils"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._decorators" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._decorators_v1" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._decorators_v1" target="pydantic.errors"/>
+<edge source="pydantic._internal._discriminated_union" target="pydantic._internal._core_metadata"/>
+<edge source="pydantic._internal._discriminated_union" target="pydantic.types"/>
+<edge source="pydantic._internal._discriminated_union" target="pydantic.errors"/>
+<edge source="pydantic._internal._discriminated_union" target="pydantic._internal"/>
+<edge source="pydantic._internal._discriminated_union" target="pydantic._internal._core_utils"/>
+<edge source="pydantic._internal._fields" target="pydantic"/>
+<edge source="pydantic._internal._fields" target="pydantic.aliases"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._fields" target="pydantic.fields"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._generics"/>
+<edge source="pydantic._internal._fields" target="pydantic.errors"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._fields" target="pydantic.main"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._decorators"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._docs_extraction"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._internal_dataclass"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._dataclasses"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._fields" target="pydantic._internal._repr"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._decorators"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.aliases"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.warnings"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.config"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._core_utils"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._generics"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._schema_gather"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.json_schema"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.main"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.fields"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._schema_generation_shared"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._validators"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._docs_extraction"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.functional_validators"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._dataclasses"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.v1"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._core_metadata"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.types"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._fields"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.version"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.annotated_handlers"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._known_annotated_metadata"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.errors"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._forward_ref"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._serializers"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic.dataclasses"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._repr"/>
+<edge source="pydantic._internal._generate_schema" target="pydantic._internal._discriminated_union"/>
+<edge source="pydantic._internal._generics" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._generics" target="pydantic._internal._core_utils"/>
+<edge source="pydantic._internal._generics" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._generics" target="pydantic.main"/>
+<edge source="pydantic._internal._generics" target="pydantic._internal"/>
+<edge source="pydantic._internal._generics" target="pydantic._internal._forward_ref"/>
+<edge source="pydantic._internal._import_utils" target="pydantic"/>
+<edge source="pydantic._internal._import_utils" target="pydantic.fields"/>
+<edge source="pydantic._internal._known_annotated_metadata" target="pydantic._internal._fields"/>
+<edge source="pydantic._internal._known_annotated_metadata" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._known_annotated_metadata" target="pydantic._internal._validators"/>
+<edge source="pydantic._internal._mock_val_ser" target="pydantic.dataclasses"/>
+<edge source="pydantic._internal._mock_val_ser" target="pydantic.errors"/>
+<edge source="pydantic._internal._mock_val_ser" target="pydantic.main"/>
+<edge source="pydantic._internal._mock_val_ser" target="pydantic.type_adapter"/>
+<edge source="pydantic._internal._mock_val_ser" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.fields"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._decorators"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.main"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.warnings"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._generics"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._fields"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.errors"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._mock_val_ser"/>
+<edge source="pydantic._internal._model_construction" target="pydantic.root_model"/>
+<edge source="pydantic._internal._model_construction" target="pydantic._internal._signature"/>
+<edge source="pydantic._internal._repr" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._repr" target="pydantic._internal"/>
+<edge source="pydantic._internal._schema_generation_shared" target="pydantic.json_schema"/>
+<edge source="pydantic._internal._schema_generation_shared" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic._internal._schema_generation_shared" target="pydantic.annotated_handlers"/>
+<edge source="pydantic._internal._schema_generation_shared" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._schema_generation_shared" target="pydantic._internal._core_utils"/>
+<edge source="pydantic._internal._signature" target="pydantic.fields"/>
+<edge source="pydantic._internal._signature" target="pydantic.config"/>
+<edge source="pydantic._internal._signature" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._typing_extra" target="pydantic"/>
+<edge source="pydantic._internal._typing_extra" target="pydantic.version"/>
+<edge source="pydantic._internal._typing_extra" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._typing_extra" target="pydantic._internal._utils"/>
+<edge source="pydantic._internal._utils" target="pydantic"/>
+<edge source="pydantic._internal._utils" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._utils" target="pydantic._internal._typing_extra"/>
+<edge source="pydantic._internal._utils" target="pydantic.main"/>
+<edge source="pydantic._internal._utils" target="pydantic._internal"/>
+<edge source="pydantic._internal._utils" target="pydantic._internal._repr"/>
+<edge source="pydantic._internal._validate_call" target="pydantic._internal._generate_schema"/>
+<edge source="pydantic._internal._validate_call" target="pydantic.plugin._schema_validator"/>
+<edge source="pydantic._internal._validate_call" target="pydantic.config"/>
+<edge source="pydantic._internal._validate_call" target="pydantic._internal._namespace_utils"/>
+<edge source="pydantic._internal._validate_call" target="pydantic._internal._config"/>
+<edge source="pydantic._internal._validators" target="pydantic._internal._import_utils"/>
+<edge source="pydantic._internal._validators" target="pydantic.errors"/>
+<edge source="release.prepare" target="release.shared"/>
+<edge source="release.push" target="release.shared"/>
+</graph></graphml>

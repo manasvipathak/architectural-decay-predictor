@@ -1,0 +1,2816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="docs_src.additional_responses.tutorial001_py310">
+  <data key="d0">docs_src/additional_responses/tutorial001_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.additional_responses.tutorial002_py310">
+  <data key="d0">docs_src/additional_responses/tutorial002_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.additional_responses.tutorial003_py310">
+  <data key="d0">docs_src/additional_responses/tutorial003_py310.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs_src.additional_responses.tutorial004_py310">
+  <data key="d0">docs_src/additional_responses/tutorial004_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.additional_responses">
+  <data key="d0">docs_src/additional_responses/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.additional_status_codes.tutorial001_an_py310">
+  <data key="d0">docs_src/additional_status_codes/tutorial001_an_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.additional_status_codes.tutorial001_py310">
+  <data key="d0">docs_src/additional_status_codes/tutorial001_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.additional_status_codes">
+  <data key="d0">docs_src/additional_status_codes/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.advanced_middleware.tutorial001_py310">
+  <data key="d0">docs_src/advanced_middleware/tutorial001_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.advanced_middleware.tutorial002_py310">
+  <data key="d0">docs_src/advanced_middleware/tutorial002_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.advanced_middleware.tutorial003_py310">
+  <data key="d0">docs_src/advanced_middleware/tutorial003_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.advanced_middleware">
+  <data key="d0">docs_src/advanced_middleware/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.app_testing.tutorial001_py310">
+  <data key="d0">docs_src/app_testing/tutorial001_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.app_testing.tutorial002_py310">
+  <data key="d0">docs_src/app_testing/tutorial002_py310.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs_src.app_testing.tutorial003_py310">
+  <data key="d0">docs_src/app_testing/tutorial003_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.app_testing.tutorial004_py310">
+  <data key="d0">docs_src/app_testing/tutorial004_py310.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs_src.app_testing">
+  <data key="d0">docs_src/app_testing/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.app_testing.app_a_py310.main">
+  <data key="d0">docs_src/app_testing/app_a_py310/main.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.app_testing.app_a_py310">
+  <data key="d0">docs_src/app_testing/app_a_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.app_testing.app_b_an_py310.main">
+  <data key="d0">docs_src/app_testing/app_b_an_py310/main.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.app_testing.app_b_an_py310">
+  <data key="d0">docs_src/app_testing/app_b_an_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.app_testing.app_b_py310.main">
+  <data key="d0">docs_src/app_testing/app_b_py310/main.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs_src.app_testing.app_b_py310">
+  <data key="d0">docs_src/app_testing/app_b_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.async_tests">
+  <data key="d0">docs_src/async_tests/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.async_tests.app_a_py310.main">
+  <data key="d0">docs_src/async_tests/app_a_py310/main.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.async_tests.app_a_py310">
+  <data key="d0">docs_src/async_tests/app_a_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.authentication_error_status_code.tutorial001_an_py310">
+  <data key="d0">docs_src/authentication_error_status_code/tutorial001_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.authentication_error_status_code">
+  <data key="d0">docs_src/authentication_error_status_code/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.background_tasks.tutorial001_py310">
+  <data key="d0">docs_src/background_tasks/tutorial001_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.background_tasks.tutorial002_an_py310">
+  <data key="d0">docs_src/background_tasks/tutorial002_an_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.background_tasks.tutorial002_py310">
+  <data key="d0">docs_src/background_tasks/tutorial002_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.background_tasks">
+  <data key="d0">docs_src/background_tasks/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.behind_a_proxy.tutorial001_01_py310">
+  <data key="d0">docs_src/behind_a_proxy/tutorial001_01_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.behind_a_proxy.tutorial001_py310">
+  <data key="d0">docs_src/behind_a_proxy/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.behind_a_proxy.tutorial002_py310">
+  <data key="d0">docs_src/behind_a_proxy/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.behind_a_proxy.tutorial003_py310">
+  <data key="d0">docs_src/behind_a_proxy/tutorial003_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.behind_a_proxy.tutorial004_py310">
+  <data key="d0">docs_src/behind_a_proxy/tutorial004_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.behind_a_proxy">
+  <data key="d0">docs_src/behind_a_proxy/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.bigger_applications">
+  <data key="d0">docs_src/bigger_applications/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.dependencies">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/dependencies.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.main">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/main.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.internal.admin">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/internal/admin.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.internal">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/internal/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.routers.items">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/routers/items.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.routers.users">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/routers/users.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.bigger_applications.app_an_py310.routers">
+  <data key="d0">docs_src/bigger_applications/app_an_py310/routers/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.body.tutorial001_py310">
+  <data key="d0">docs_src/body/tutorial001_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.body.tutorial002_py310">
+  <data key="d0">docs_src/body/tutorial002_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.body.tutorial003_py310">
+  <data key="d0">docs_src/body/tutorial003_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.body.tutorial004_py310">
+  <data key="d0">docs_src/body/tutorial004_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.body">
+  <data key="d0">docs_src/body/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.body_fields.tutorial001_an_py310">
+  <data key="d0">docs_src/body_fields/tutorial001_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.body_fields.tutorial001_py310">
+  <data key="d0">docs_src/body_fields/tutorial001_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.body_fields">
+  <data key="d0">docs_src/body_fields/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial001_an_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial001_an_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial001_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial001_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial002_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial002_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial003_an_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial003_an_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial003_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial003_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial004_an_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial004_an_py310.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial004_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial004_py310.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial005_an_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial005_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.body_multiple_params.tutorial005_py310">
+  <data key="d0">docs_src/body_multiple_params/tutorial005_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.body_multiple_params">
+  <data key="d0">docs_src/body_multiple_params/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial001_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial001_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial002_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial002_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial003_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial003_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial004_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial004_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial005_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial005_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial006_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial006_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial007_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial007_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial008_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial008_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.body_nested_models.tutorial009_py310">
+  <data key="d0">docs_src/body_nested_models/tutorial009_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.body_nested_models">
+  <data key="d0">docs_src/body_nested_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.body_updates.tutorial001_py310">
+  <data key="d0">docs_src/body_updates/tutorial001_py310.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs_src.body_updates.tutorial002_py310">
+  <data key="d0">docs_src/body_updates/tutorial002_py310.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs_src.body_updates">
+  <data key="d0">docs_src/body_updates/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.conditional_openapi.tutorial001_py310">
+  <data key="d0">docs_src/conditional_openapi/tutorial001_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.conditional_openapi">
+  <data key="d0">docs_src/conditional_openapi/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.configure_swagger_ui.tutorial001_py310">
+  <data key="d0">docs_src/configure_swagger_ui/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.configure_swagger_ui.tutorial002_py310">
+  <data key="d0">docs_src/configure_swagger_ui/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.configure_swagger_ui.tutorial003_py310">
+  <data key="d0">docs_src/configure_swagger_ui/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.configure_swagger_ui">
+  <data key="d0">docs_src/configure_swagger_ui/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.cookie_params.tutorial001_an_py310">
+  <data key="d0">docs_src/cookie_params/tutorial001_an_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.cookie_params.tutorial001_py310">
+  <data key="d0">docs_src/cookie_params/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.cookie_params">
+  <data key="d0">docs_src/cookie_params/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial001_an_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial001_an_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial001_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial001_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial002_an_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial002_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial002_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial002_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial003_an_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial003_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.cookie_param_models.tutorial003_py310">
+  <data key="d0">docs_src/cookie_param_models/tutorial003_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.cookie_param_models">
+  <data key="d0">docs_src/cookie_param_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.cors.tutorial001_py310">
+  <data key="d0">docs_src/cors/tutorial001_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.cors">
+  <data key="d0">docs_src/cors/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.custom_docs_ui.tutorial001_py310">
+  <data key="d0">docs_src/custom_docs_ui/tutorial001_py310.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.custom_docs_ui.tutorial002_py310">
+  <data key="d0">docs_src/custom_docs_ui/tutorial002_py310.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="docs_src.custom_docs_ui">
+  <data key="d0">docs_src/custom_docs_ui/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.custom_request_and_route.tutorial001_an_py310">
+  <data key="d0">docs_src/custom_request_and_route/tutorial001_an_py310.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs_src.custom_request_and_route.tutorial001_py310">
+  <data key="d0">docs_src/custom_request_and_route/tutorial001_py310.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs_src.custom_request_and_route.tutorial002_an_py310">
+  <data key="d0">docs_src/custom_request_and_route/tutorial002_an_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.custom_request_and_route.tutorial002_py310">
+  <data key="d0">docs_src/custom_request_and_route/tutorial002_py310.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs_src.custom_request_and_route.tutorial003_py310">
+  <data key="d0">docs_src/custom_request_and_route/tutorial003_py310.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs_src.custom_request_and_route">
+  <data key="d0">docs_src/custom_request_and_route/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.custom_response.tutorial001b_py310">
+  <data key="d0">docs_src/custom_response/tutorial001b_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial001_py310">
+  <data key="d0">docs_src/custom_response/tutorial001_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial002_py310">
+  <data key="d0">docs_src/custom_response/tutorial002_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.custom_response.tutorial003_py310">
+  <data key="d0">docs_src/custom_response/tutorial003_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.custom_response.tutorial004_py310">
+  <data key="d0">docs_src/custom_response/tutorial004_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.custom_response.tutorial005_py310">
+  <data key="d0">docs_src/custom_response/tutorial005_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial006b_py310">
+  <data key="d0">docs_src/custom_response/tutorial006b_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial006c_py310">
+  <data key="d0">docs_src/custom_response/tutorial006c_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial006_py310">
+  <data key="d0">docs_src/custom_response/tutorial006_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response.tutorial007_py310">
+  <data key="d0">docs_src/custom_response/tutorial007_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.custom_response.tutorial008_py310">
+  <data key="d0">docs_src/custom_response/tutorial008_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.custom_response.tutorial009b_py310">
+  <data key="d0">docs_src/custom_response/tutorial009b_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.custom_response.tutorial009c_py310">
+  <data key="d0">docs_src/custom_response/tutorial009c_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.custom_response.tutorial009_py310">
+  <data key="d0">docs_src/custom_response/tutorial009_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.custom_response.tutorial010_py310">
+  <data key="d0">docs_src/custom_response/tutorial010_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.custom_response">
+  <data key="d0">docs_src/custom_response/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.dataclasses_.tutorial001_py310">
+  <data key="d0">docs_src/dataclasses_/tutorial001_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.dataclasses_.tutorial002_py310">
+  <data key="d0">docs_src/dataclasses_/tutorial002_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dataclasses_.tutorial003_py310">
+  <data key="d0">docs_src/dataclasses_/tutorial003_py310.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="docs_src.dataclasses_">
+  <data key="d0">docs_src/dataclasses_/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.debugging.tutorial001_py310">
+  <data key="d0">docs_src/debugging/tutorial001_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.debugging">
+  <data key="d0">docs_src/debugging/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.dependencies.tutorial001_02_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial001_02_an_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.dependencies.tutorial001_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial001_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.dependencies.tutorial001_py310">
+  <data key="d0">docs_src/dependencies/tutorial001_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.dependencies.tutorial002_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial002_an_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial002_py310">
+  <data key="d0">docs_src/dependencies/tutorial002_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.dependencies.tutorial003_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial003_an_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial003_py310">
+  <data key="d0">docs_src/dependencies/tutorial003_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.dependencies.tutorial004_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial004_an_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial004_py310">
+  <data key="d0">docs_src/dependencies/tutorial004_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.dependencies.tutorial005_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial005_an_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial005_py310">
+  <data key="d0">docs_src/dependencies/tutorial005_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.dependencies.tutorial006_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial006_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.dependencies.tutorial006_py310">
+  <data key="d0">docs_src/dependencies/tutorial006_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.dependencies.tutorial007_py310">
+  <data key="d0">docs_src/dependencies/tutorial007_py310.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs_src.dependencies.tutorial008b_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial008b_an_py310.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs_src.dependencies.tutorial008b_py310">
+  <data key="d0">docs_src/dependencies/tutorial008b_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.dependencies.tutorial008c_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial008c_an_py310.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs_src.dependencies.tutorial008c_py310">
+  <data key="d0">docs_src/dependencies/tutorial008c_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.dependencies.tutorial008d_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial008d_an_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.dependencies.tutorial008d_py310">
+  <data key="d0">docs_src/dependencies/tutorial008d_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.dependencies.tutorial008e_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial008e_an_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.dependencies.tutorial008e_py310">
+  <data key="d0">docs_src/dependencies/tutorial008e_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.dependencies.tutorial008_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial008_an_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.dependencies.tutorial008_py310">
+  <data key="d0">docs_src/dependencies/tutorial008_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial010_py310">
+  <data key="d0">docs_src/dependencies/tutorial010_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.dependencies.tutorial011_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial011_an_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.dependencies.tutorial011_py310">
+  <data key="d0">docs_src/dependencies/tutorial011_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.dependencies.tutorial012_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial012_an_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.dependencies.tutorial012_py310">
+  <data key="d0">docs_src/dependencies/tutorial012_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.dependencies.tutorial013_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial013_an_py310.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.dependencies.tutorial014_an_py310">
+  <data key="d0">docs_src/dependencies/tutorial014_an_py310.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs_src.dependencies">
+  <data key="d0">docs_src/dependencies/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.dependency_testing.tutorial001_an_py310">
+  <data key="d0">docs_src/dependency_testing/tutorial001_an_py310.py</data>
+  <data key="d1">57</data>
+</node>
+<node id="docs_src.dependency_testing.tutorial001_py310">
+  <data key="d0">docs_src/dependency_testing/tutorial001_py310.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="docs_src.dependency_testing">
+  <data key="d0">docs_src/dependency_testing/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.encoder.tutorial001_py310">
+  <data key="d0">docs_src/encoder/tutorial001_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.encoder">
+  <data key="d0">docs_src/encoder/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.events.tutorial001_py310">
+  <data key="d0">docs_src/events/tutorial001_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.events.tutorial002_py310">
+  <data key="d0">docs_src/events/tutorial002_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.events.tutorial003_py310">
+  <data key="d0">docs_src/events/tutorial003_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.events">
+  <data key="d0">docs_src/events/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.extending_openapi.tutorial001_py310">
+  <data key="d0">docs_src/extending_openapi/tutorial001_py310.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs_src.extending_openapi">
+  <data key="d0">docs_src/extending_openapi/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.extra_data_types.tutorial001_an_py310">
+  <data key="d0">docs_src/extra_data_types/tutorial001_an_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.extra_data_types.tutorial001_py310">
+  <data key="d0">docs_src/extra_data_types/tutorial001_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.extra_data_types">
+  <data key="d0">docs_src/extra_data_types/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.extra_models.tutorial001_py310">
+  <data key="d0">docs_src/extra_models/tutorial001_py310.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="docs_src.extra_models.tutorial002_py310">
+  <data key="d0">docs_src/extra_models/tutorial002_py310.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs_src.extra_models.tutorial003_py310">
+  <data key="d0">docs_src/extra_models/tutorial003_py310.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs_src.extra_models.tutorial004_py310">
+  <data key="d0">docs_src/extra_models/tutorial004_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.extra_models.tutorial005_py310">
+  <data key="d0">docs_src/extra_models/tutorial005_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.extra_models">
+  <data key="d0">docs_src/extra_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.first_steps.tutorial001_py310">
+  <data key="d0">docs_src/first_steps/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.first_steps.tutorial003_py310">
+  <data key="d0">docs_src/first_steps/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.first_steps">
+  <data key="d0">docs_src/first_steps/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.frontend.tutorial001_py310">
+  <data key="d0">docs_src/frontend/tutorial001_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.frontend.tutorial002_py310">
+  <data key="d0">docs_src/frontend/tutorial002_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.frontend.tutorial003_py310">
+  <data key="d0">docs_src/frontend/tutorial003_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.frontend.tutorial004_py310">
+  <data key="d0">docs_src/frontend/tutorial004_py310.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs_src.frontend.tutorial005_py310">
+  <data key="d0">docs_src/frontend/tutorial005_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.frontend.tutorial006_py310">
+  <data key="d0">docs_src/frontend/tutorial006_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.frontend">
+  <data key="d0">docs_src/frontend/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.generate_clients.tutorial001_py310">
+  <data key="d0">docs_src/generate_clients/tutorial001_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.generate_clients.tutorial002_py310">
+  <data key="d0">docs_src/generate_clients/tutorial002_py310.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs_src.generate_clients.tutorial003_py310">
+  <data key="d0">docs_src/generate_clients/tutorial003_py310.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs_src.generate_clients.tutorial004_py310">
+  <data key="d0">docs_src/generate_clients/tutorial004_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.generate_clients">
+  <data key="d0">docs_src/generate_clients/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.graphql_.tutorial001_py310">
+  <data key="d0">docs_src/graphql_/tutorial001_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.graphql_">
+  <data key="d0">docs_src/graphql_/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.handling_errors.tutorial001_py310">
+  <data key="d0">docs_src/handling_errors/tutorial001_py310.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs_src.handling_errors.tutorial002_py310">
+  <data key="d0">docs_src/handling_errors/tutorial002_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.handling_errors.tutorial003_py310">
+  <data key="d0">docs_src/handling_errors/tutorial003_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.handling_errors.tutorial004_py310">
+  <data key="d0">docs_src/handling_errors/tutorial004_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.handling_errors.tutorial005_py310">
+  <data key="d0">docs_src/handling_errors/tutorial005_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.handling_errors.tutorial006_py310">
+  <data key="d0">docs_src/handling_errors/tutorial006_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.handling_errors">
+  <data key="d0">docs_src/handling_errors/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.header_params.tutorial001_an_py310">
+  <data key="d0">docs_src/header_params/tutorial001_an_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.header_params.tutorial001_py310">
+  <data key="d0">docs_src/header_params/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.header_params.tutorial002_an_py310">
+  <data key="d0">docs_src/header_params/tutorial002_an_py310.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs_src.header_params.tutorial002_py310">
+  <data key="d0">docs_src/header_params/tutorial002_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.header_params.tutorial003_an_py310">
+  <data key="d0">docs_src/header_params/tutorial003_an_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.header_params.tutorial003_py310">
+  <data key="d0">docs_src/header_params/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.header_params">
+  <data key="d0">docs_src/header_params/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.header_param_models.tutorial001_an_py310">
+  <data key="d0">docs_src/header_param_models/tutorial001_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.header_param_models.tutorial001_py310">
+  <data key="d0">docs_src/header_param_models/tutorial001_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.header_param_models.tutorial002_an_py310">
+  <data key="d0">docs_src/header_param_models/tutorial002_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.header_param_models.tutorial002_py310">
+  <data key="d0">docs_src/header_param_models/tutorial002_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.header_param_models.tutorial003_an_py310">
+  <data key="d0">docs_src/header_param_models/tutorial003_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.header_param_models.tutorial003_py310">
+  <data key="d0">docs_src/header_param_models/tutorial003_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.header_param_models.tutorial004_an_py310">
+  <data key="d0">docs_src/header_param_models/tutorial004_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.header_param_models.tutorial004_py310">
+  <data key="d0">docs_src/header_param_models/tutorial004_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.header_param_models">
+  <data key="d0">docs_src/header_param_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.json_base64_bytes.tutorial001_py310">
+  <data key="d0">docs_src/json_base64_bytes/tutorial001_py310.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="docs_src.json_base64_bytes">
+  <data key="d0">docs_src/json_base64_bytes/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.metadata.tutorial001_1_py310">
+  <data key="d0">docs_src/metadata/tutorial001_1_py310.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.metadata.tutorial001_py310">
+  <data key="d0">docs_src/metadata/tutorial001_py310.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.metadata.tutorial002_py310">
+  <data key="d0">docs_src/metadata/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.metadata.tutorial003_py310">
+  <data key="d0">docs_src/metadata/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.metadata.tutorial004_py310">
+  <data key="d0">docs_src/metadata/tutorial004_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.metadata">
+  <data key="d0">docs_src/metadata/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.middleware.tutorial001_py310">
+  <data key="d0">docs_src/middleware/tutorial001_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.middleware">
+  <data key="d0">docs_src/middleware/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.openapi_callbacks.tutorial001_py310">
+  <data key="d0">docs_src/openapi_callbacks/tutorial001_py310.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="docs_src.openapi_callbacks">
+  <data key="d0">docs_src/openapi_callbacks/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.openapi_webhooks.tutorial001_py310">
+  <data key="d0">docs_src/openapi_webhooks/tutorial001_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.openapi_webhooks">
+  <data key="d0">docs_src/openapi_webhooks/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.opentelemetry.tutorial001_py310">
+  <data key="d0">docs_src/opentelemetry/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.opentelemetry.tutorial002_py310">
+  <data key="d0">docs_src/opentelemetry/tutorial002_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.opentelemetry.tutorial003_py310">
+  <data key="d0">docs_src/opentelemetry/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial001_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial002_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial002_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial003_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial003_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial004_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial004_py310.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial005_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial005_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial006_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial006_py310.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration.tutorial007_py310">
+  <data key="d0">docs_src/path_operation_advanced_configuration/tutorial007_py310.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs_src.path_operation_advanced_configuration">
+  <data key="d0">docs_src/path_operation_advanced_configuration/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial001_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial001_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial002b_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial002b_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial002_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial002_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial003_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial003_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial004_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial004_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial005_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial005_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.path_operation_configuration.tutorial006_py310">
+  <data key="d0">docs_src/path_operation_configuration/tutorial006_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.path_operation_configuration">
+  <data key="d0">docs_src/path_operation_configuration/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.path_params.tutorial001_py310">
+  <data key="d0">docs_src/path_params/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_params.tutorial002_py310">
+  <data key="d0">docs_src/path_params/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_params.tutorial003b_py310">
+  <data key="d0">docs_src/path_params/tutorial003b_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.path_params.tutorial003_py310">
+  <data key="d0">docs_src/path_params/tutorial003_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.path_params.tutorial004_py310">
+  <data key="d0">docs_src/path_params/tutorial004_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.path_params.tutorial005_py310">
+  <data key="d0">docs_src/path_params/tutorial005_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.path_params">
+  <data key="d0">docs_src/path_params/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial001_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial001_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial001_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial001_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial002_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial002_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial002_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial002_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial003_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial003_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial003_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial003_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial004_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial004_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial004_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial004_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial005_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial005_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial005_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial005_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial006_an_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial006_an_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.path_params_numeric_validations.tutorial006_py310">
+  <data key="d0">docs_src/path_params_numeric_validations/tutorial006_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.path_params_numeric_validations">
+  <data key="d0">docs_src/path_params_numeric_validations/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.pydantic_v1_in_v2.tutorial001_an_py310">
+  <data key="d0">docs_src/pydantic_v1_in_v2/tutorial001_an_py310.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs_src.pydantic_v1_in_v2.tutorial002_an_py310">
+  <data key="d0">docs_src/pydantic_v1_in_v2/tutorial002_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.pydantic_v1_in_v2.tutorial003_an_py310">
+  <data key="d0">docs_src/pydantic_v1_in_v2/tutorial003_an_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.pydantic_v1_in_v2.tutorial004_an_py310">
+  <data key="d0">docs_src/pydantic_v1_in_v2/tutorial004_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.pydantic_v1_in_v2">
+  <data key="d0">docs_src/pydantic_v1_in_v2/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.python_types.tutorial001_py310">
+  <data key="d0">docs_src/python_types/tutorial001_py310.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs_src.python_types.tutorial002_py310">
+  <data key="d0">docs_src/python_types/tutorial002_py310.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs_src.python_types.tutorial003_py310">
+  <data key="d0">docs_src/python_types/tutorial003_py310.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="docs_src.python_types.tutorial004_py310">
+  <data key="d0">docs_src/python_types/tutorial004_py310.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="docs_src.python_types.tutorial005_py310">
+  <data key="d0">docs_src/python_types/tutorial005_py310.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="docs_src.python_types.tutorial006_py310">
+  <data key="d0">docs_src/python_types/tutorial006_py310.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="docs_src.python_types.tutorial007_py310">
+  <data key="d0">docs_src/python_types/tutorial007_py310.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="docs_src.python_types.tutorial008b_py310">
+  <data key="d0">docs_src/python_types/tutorial008b_py310.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="docs_src.python_types.tutorial008_py310">
+  <data key="d0">docs_src/python_types/tutorial008_py310.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="docs_src.python_types.tutorial009_py310">
+  <data key="d0">docs_src/python_types/tutorial009_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.python_types.tutorial010_py310">
+  <data key="d0">docs_src/python_types/tutorial010_py310.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs_src.python_types.tutorial011_py310">
+  <data key="d0">docs_src/python_types/tutorial011_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.python_types.tutorial013_py310">
+  <data key="d0">docs_src/python_types/tutorial013_py310.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="docs_src.python_types">
+  <data key="d0">docs_src/python_types/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.query_params.tutorial001_py310">
+  <data key="d0">docs_src/query_params/tutorial001_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.query_params.tutorial002_py310">
+  <data key="d0">docs_src/query_params/tutorial002_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.query_params.tutorial003_py310">
+  <data key="d0">docs_src/query_params/tutorial003_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.query_params.tutorial004_py310">
+  <data key="d0">docs_src/query_params/tutorial004_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.query_params.tutorial005_py310">
+  <data key="d0">docs_src/query_params/tutorial005_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.query_params.tutorial006_py310">
+  <data key="d0">docs_src/query_params/tutorial006_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params">
+  <data key="d0">docs_src/query_params/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial001_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial001_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial002_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial002_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial002_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial002_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial003_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial003_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial003_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial003_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial004_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial004_an_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial004_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial004_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial005_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial005_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial005_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial005_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial006c_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial006c_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial006c_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial006c_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial006_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial006_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial006_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial006_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial007_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial007_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial007_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial007_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial008_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial008_an_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial008_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial008_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial009_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial009_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial009_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial009_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial010_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial010_an_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial010_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial010_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial011_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial011_an_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial011_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial011_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial012_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial012_an_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial012_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial012_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial013_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial013_an_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial013_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial013_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial014_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial014_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial014_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial014_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.query_params_str_validations.tutorial015_an_py310">
+  <data key="d0">docs_src/query_params_str_validations/tutorial015_an_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.query_params_str_validations">
+  <data key="d0">docs_src/query_params_str_validations/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.query_param_models.tutorial001_an_py310">
+  <data key="d0">docs_src/query_param_models/tutorial001_an_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.query_param_models.tutorial001_py310">
+  <data key="d0">docs_src/query_param_models/tutorial001_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.query_param_models.tutorial002_an_py310">
+  <data key="d0">docs_src/query_param_models/tutorial002_an_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.query_param_models.tutorial002_py310">
+  <data key="d0">docs_src/query_param_models/tutorial002_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.query_param_models.tutorial003_an_py310">
+  <data key="d0">docs_src/query_param_models/tutorial003_an_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.query_param_models.tutorial003_py310">
+  <data key="d0">docs_src/query_param_models/tutorial003_py310.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.query_param_models.tutorial004_an_py310">
+  <data key="d0">docs_src/query_param_models/tutorial004_an_py310.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs_src.query_param_models.tutorial004_py310">
+  <data key="d0">docs_src/query_param_models/tutorial004_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.query_param_models">
+  <data key="d0">docs_src/query_param_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.request_files.tutorial001_02_an_py310">
+  <data key="d0">docs_src/request_files/tutorial001_02_an_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.request_files.tutorial001_02_py310">
+  <data key="d0">docs_src/request_files/tutorial001_02_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.request_files.tutorial001_03_an_py310">
+  <data key="d0">docs_src/request_files/tutorial001_03_an_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.request_files.tutorial001_03_py310">
+  <data key="d0">docs_src/request_files/tutorial001_03_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.request_files.tutorial001_an_py310">
+  <data key="d0">docs_src/request_files/tutorial001_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.request_files.tutorial001_py310">
+  <data key="d0">docs_src/request_files/tutorial001_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.request_files.tutorial002_an_py310">
+  <data key="d0">docs_src/request_files/tutorial002_an_py310.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs_src.request_files.tutorial002_py310">
+  <data key="d0">docs_src/request_files/tutorial002_py310.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs_src.request_files.tutorial003_an_py310">
+  <data key="d0">docs_src/request_files/tutorial003_an_py310.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs_src.request_files.tutorial003_py310">
+  <data key="d0">docs_src/request_files/tutorial003_py310.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs_src.request_files">
+  <data key="d0">docs_src/request_files/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.request_forms.tutorial001_an_py310">
+  <data key="d0">docs_src/request_forms/tutorial001_an_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.request_forms.tutorial001_py310">
+  <data key="d0">docs_src/request_forms/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.request_forms.tutorial002_an_py310">
+  <data key="d0">docs_src/request_forms/tutorial002_an_py310.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.request_forms.tutorial002_py310">
+  <data key="d0">docs_src/request_forms/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.request_forms">
+  <data key="d0">docs_src/request_forms/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.request_forms_and_files.tutorial001_an_py310">
+  <data key="d0">docs_src/request_forms_and_files/tutorial001_an_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.request_forms_and_files.tutorial001_py310">
+  <data key="d0">docs_src/request_forms_and_files/tutorial001_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.request_forms_and_files">
+  <data key="d0">docs_src/request_forms_and_files/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.request_form_models.tutorial001_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial001_an_py310.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs_src.request_form_models.tutorial001_py310">
+  <data key="d0">docs_src/request_form_models/tutorial001_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.request_form_models.tutorial002_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial002_an_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.request_form_models.tutorial002_py310">
+  <data key="d0">docs_src/request_form_models/tutorial002_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.request_form_models.tutorial003_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial003_an_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.request_form_models.tutorial003_py310">
+  <data key="d0">docs_src/request_form_models/tutorial003_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.request_form_models.tutorial004_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial004_an_py310.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs_src.request_form_models.tutorial004_py310">
+  <data key="d0">docs_src/request_form_models/tutorial004_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.request_form_models.tutorial005_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial005_an_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.request_form_models.tutorial005_py310">
+  <data key="d0">docs_src/request_form_models/tutorial005_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.request_form_models.tutorial006_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial006_an_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.request_form_models.tutorial006_py310">
+  <data key="d0">docs_src/request_form_models/tutorial006_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.request_form_models.tutorial007_an_py310">
+  <data key="d0">docs_src/request_form_models/tutorial007_an_py310.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs_src.request_form_models.tutorial007_py310">
+  <data key="d0">docs_src/request_form_models/tutorial007_py310.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs_src.request_form_models">
+  <data key="d0">docs_src/request_form_models/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_change_status_code.tutorial001_py310">
+  <data key="d0">docs_src/response_change_status_code/tutorial001_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.response_change_status_code">
+  <data key="d0">docs_src/response_change_status_code/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_cookies.tutorial001_py310">
+  <data key="d0">docs_src/response_cookies/tutorial001_py310.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs_src.response_cookies.tutorial002_py310">
+  <data key="d0">docs_src/response_cookies/tutorial002_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.response_cookies">
+  <data key="d0">docs_src/response_cookies/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_directly.tutorial001_py310">
+  <data key="d0">docs_src/response_directly/tutorial001_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.response_directly.tutorial002_py310">
+  <data key="d0">docs_src/response_directly/tutorial002_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.response_directly">
+  <data key="d0">docs_src/response_directly/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_headers.tutorial001_py310">
+  <data key="d0">docs_src/response_headers/tutorial001_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.response_headers.tutorial002_py310">
+  <data key="d0">docs_src/response_headers/tutorial002_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.response_headers">
+  <data key="d0">docs_src/response_headers/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_model.tutorial001_01_py310">
+  <data key="d0">docs_src/response_model/tutorial001_01_py310.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs_src.response_model.tutorial001_py310">
+  <data key="d0">docs_src/response_model/tutorial001_py310.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs_src.response_model.tutorial002_py310">
+  <data key="d0">docs_src/response_model/tutorial002_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.response_model.tutorial003_01_py310">
+  <data key="d0">docs_src/response_model/tutorial003_01_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.response_model.tutorial003_02_py310">
+  <data key="d0">docs_src/response_model/tutorial003_02_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.response_model.tutorial003_03_py310">
+  <data key="d0">docs_src/response_model/tutorial003_03_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.response_model.tutorial003_04_py310">
+  <data key="d0">docs_src/response_model/tutorial003_04_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.response_model.tutorial003_05_py310">
+  <data key="d0">docs_src/response_model/tutorial003_05_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.response_model.tutorial003_py310">
+  <data key="d0">docs_src/response_model/tutorial003_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.response_model.tutorial004_py310">
+  <data key="d0">docs_src/response_model/tutorial004_py310.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs_src.response_model.tutorial005_py310">
+  <data key="d0">docs_src/response_model/tutorial005_py310.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs_src.response_model.tutorial006_py310">
+  <data key="d0">docs_src/response_model/tutorial006_py310.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs_src.response_model">
+  <data key="d0">docs_src/response_model/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.response_status_code.tutorial001_py310">
+  <data key="d0">docs_src/response_status_code/tutorial001_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.response_status_code.tutorial002_py310">
+  <data key="d0">docs_src/response_status_code/tutorial002_py310.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs_src.response_status_code">
+  <data key="d0">docs_src/response_status_code/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial001_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial001_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial002_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial002_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial003_an_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial003_an_py310.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial003_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial003_py310.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial004_an_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial004_an_py310.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial004_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial004_py310.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial005_an_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial005_an_py310.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="docs_src.schema_extra_example.tutorial005_py310">
+  <data key="d0">docs_src/schema_extra_example/tutorial005_py310.py</data>
+  <data key="d1">49</data>
+</node>
+<node id="docs_src.schema_extra_example">
+  <data key="d0">docs_src/schema_extra_example/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.security.tutorial001_an_py310">
+  <data key="d0">docs_src/security/tutorial001_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.security.tutorial001_py310">
+  <data key="d0">docs_src/security/tutorial001_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.security.tutorial002_an_py310">
+  <data key="d0">docs_src/security/tutorial002_an_py310.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs_src.security.tutorial002_py310">
+  <data key="d0">docs_src/security/tutorial002_py310.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs_src.security.tutorial003_an_py310">
+  <data key="d0">docs_src/security/tutorial003_an_py310.py</data>
+  <data key="d1">94</data>
+</node>
+<node id="docs_src.security.tutorial003_py310">
+  <data key="d0">docs_src/security/tutorial003_py310.py</data>
+  <data key="d1">88</data>
+</node>
+<node id="docs_src.security.tutorial004_an_py310">
+  <data key="d0">docs_src/security/tutorial004_an_py310.py</data>
+  <data key="d1">150</data>
+</node>
+<node id="docs_src.security.tutorial004_py310">
+  <data key="d0">docs_src/security/tutorial004_py310.py</data>
+  <data key="d1">143</data>
+</node>
+<node id="docs_src.security.tutorial005_an_py310">
+  <data key="d0">docs_src/security/tutorial005_an_py310.py</data>
+  <data key="d1">182</data>
+</node>
+<node id="docs_src.security.tutorial005_py310">
+  <data key="d0">docs_src/security/tutorial005_py310.py</data>
+  <data key="d1">179</data>
+</node>
+<node id="docs_src.security.tutorial006_an_py310">
+  <data key="d0">docs_src/security/tutorial006_an_py310.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs_src.security.tutorial006_py310">
+  <data key="d0">docs_src/security/tutorial006_py310.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs_src.security.tutorial007_an_py310">
+  <data key="d0">docs_src/security/tutorial007_an_py310.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs_src.security.tutorial007_py310">
+  <data key="d0">docs_src/security/tutorial007_py310.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs_src.security">
+  <data key="d0">docs_src/security/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.separate_openapi_schemas.tutorial001_py310">
+  <data key="d0">docs_src/separate_openapi_schemas/tutorial001_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.separate_openapi_schemas.tutorial002_py310">
+  <data key="d0">docs_src/separate_openapi_schemas/tutorial002_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.separate_openapi_schemas">
+  <data key="d0">docs_src/separate_openapi_schemas/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.server_sent_events.tutorial001_py310">
+  <data key="d0">docs_src/server_sent_events/tutorial001_py310.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs_src.server_sent_events.tutorial002_py310">
+  <data key="d0">docs_src/server_sent_events/tutorial002_py310.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs_src.server_sent_events.tutorial003_py310">
+  <data key="d0">docs_src/server_sent_events/tutorial003_py310.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs_src.server_sent_events.tutorial004_py310">
+  <data key="d0">docs_src/server_sent_events/tutorial004_py310.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs_src.server_sent_events.tutorial005_py310">
+  <data key="d0">docs_src/server_sent_events/tutorial005_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.server_sent_events">
+  <data key="d0">docs_src/server_sent_events/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.tutorial001_py310">
+  <data key="d0">docs_src/settings/tutorial001_py310.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.settings">
+  <data key="d0">docs_src/settings/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.app01_py310.config">
+  <data key="d0">docs_src/settings/app01_py310/config.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs_src.settings.app01_py310.main">
+  <data key="d0">docs_src/settings/app01_py310/main.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.settings.app01_py310">
+  <data key="d0">docs_src/settings/app01_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.app02_an_py310.config">
+  <data key="d0">docs_src/settings/app02_an_py310/config.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs_src.settings.app02_an_py310.main">
+  <data key="d0">docs_src/settings/app02_an_py310/main.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.settings.app02_an_py310">
+  <data key="d0">docs_src/settings/app02_an_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.app02_py310.config">
+  <data key="d0">docs_src/settings/app02_py310/config.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs_src.settings.app02_py310.main">
+  <data key="d0">docs_src/settings/app02_py310/main.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.settings.app02_py310">
+  <data key="d0">docs_src/settings/app02_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.app03_an_py310.config">
+  <data key="d0">docs_src/settings/app03_an_py310/config.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.settings.app03_an_py310.main">
+  <data key="d0">docs_src/settings/app03_an_py310/main.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs_src.settings.app03_an_py310">
+  <data key="d0">docs_src/settings/app03_an_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.settings.app03_py310.config">
+  <data key="d0">docs_src/settings/app03_py310/config.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.settings.app03_py310.main">
+  <data key="d0">docs_src/settings/app03_py310/main.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs_src.settings.app03_py310">
+  <data key="d0">docs_src/settings/app03_py310/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.sql_databases.tutorial001_an_py310">
+  <data key="d0">docs_src/sql_databases/tutorial001_an_py310.py</data>
+  <data key="d1">73</data>
+</node>
+<node id="docs_src.sql_databases.tutorial001_py310">
+  <data key="d0">docs_src/sql_databases/tutorial001_py310.py</data>
+  <data key="d1">69</data>
+</node>
+<node id="docs_src.sql_databases.tutorial002_an_py310">
+  <data key="d0">docs_src/sql_databases/tutorial002_an_py310.py</data>
+  <data key="d1">103</data>
+</node>
+<node id="docs_src.sql_databases.tutorial002_py310">
+  <data key="d0">docs_src/sql_databases/tutorial002_py310.py</data>
+  <data key="d1">102</data>
+</node>
+<node id="docs_src.sql_databases">
+  <data key="d0">docs_src/sql_databases/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.static_files.tutorial001_py310">
+  <data key="d0">docs_src/static_files/tutorial001_py310.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="docs_src.static_files">
+  <data key="d0">docs_src/static_files/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.stream_data.tutorial001_py310">
+  <data key="d0">docs_src/stream_data/tutorial001_py310.py</data>
+  <data key="d1">65</data>
+</node>
+<node id="docs_src.stream_data.tutorial002_py310">
+  <data key="d0">docs_src/stream_data/tutorial002_py310.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="docs_src.stream_data">
+  <data key="d0">docs_src/stream_data/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.stream_json_lines.tutorial001_py310">
+  <data key="d0">docs_src/stream_json_lines/tutorial001_py310.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs_src.stream_json_lines">
+  <data key="d0">docs_src/stream_json_lines/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.strict_content_type.tutorial001_py310">
+  <data key="d0">docs_src/strict_content_type/tutorial001_py310.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs_src.strict_content_type">
+  <data key="d0">docs_src/strict_content_type/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.sub_applications.tutorial001_py310">
+  <data key="d0">docs_src/sub_applications/tutorial001_py310.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs_src.sub_applications">
+  <data key="d0">docs_src/sub_applications/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.templates.tutorial001_py310">
+  <data key="d0">docs_src/templates/tutorial001_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.templates.tutorial002_py310">
+  <data key="d0">docs_src/templates/tutorial002_py310.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs_src.templates">
+  <data key="d0">docs_src/templates/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.templates.static">
+  <data key="d0">docs_src/templates/static/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.templates.templates">
+  <data key="d0">docs_src/templates/templates/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.using_request_directly.tutorial001_py310">
+  <data key="d0">docs_src/using_request_directly/tutorial001_py310.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs_src.using_request_directly">
+  <data key="d0">docs_src/using_request_directly/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.websockets_.tutorial001_py310">
+  <data key="d0">docs_src/websockets_/tutorial001_py310.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="docs_src.websockets_.tutorial002_an_py310">
+  <data key="d0">docs_src/websockets_/tutorial002_an_py310.py</data>
+  <data key="d1">92</data>
+</node>
+<node id="docs_src.websockets_.tutorial002_py310">
+  <data key="d0">docs_src/websockets_/tutorial002_py310.py</data>
+  <data key="d1">89</data>
+</node>
+<node id="docs_src.websockets_.tutorial003_py310">
+  <data key="d0">docs_src/websockets_/tutorial003_py310.py</data>
+  <data key="d1">81</data>
+</node>
+<node id="docs_src.websockets_">
+  <data key="d0">docs_src/websockets_/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="docs_src.wsgi.tutorial001_py310">
+  <data key="d0">docs_src/wsgi/tutorial001_py310.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs_src.wsgi">
+  <data key="d0">docs_src/wsgi/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.applications">
+  <data key="d0">fastapi/applications.py</data>
+  <data key="d1">4816</data>
+</node>
+<node id="fastapi.background">
+  <data key="d0">fastapi/background.py</data>
+  <data key="d1">67</data>
+</node>
+<node id="fastapi.cli">
+  <data key="d0">fastapi/cli.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="fastapi.concurrency">
+  <data key="d0">fastapi/concurrency.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="fastapi.datastructures">
+  <data key="d0">fastapi/datastructures.py</data>
+  <data key="d1">186</data>
+</node>
+<node id="fastapi.encoders">
+  <data key="d0">fastapi/encoders.py</data>
+  <data key="d1">366</data>
+</node>
+<node id="fastapi.exceptions">
+  <data key="d0">fastapi/exceptions.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="fastapi.exception_handlers">
+  <data key="d0">fastapi/exception_handlers.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="fastapi.logger">
+  <data key="d0">fastapi/logger.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.params">
+  <data key="d0">fastapi/params.py</data>
+  <data key="d1">799</data>
+</node>
+<node id="fastapi.param_functions">
+  <data key="d0">fastapi/param_functions.py</data>
+  <data key="d1">2568</data>
+</node>
+<node id="fastapi.requests">
+  <data key="d0">fastapi/requests.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="fastapi.responses">
+  <data key="d0">fastapi/responses.py</data>
+  <data key="d1">98</data>
+</node>
+<node id="fastapi.routing">
+  <data key="d0">fastapi/routing.py</data>
+  <data key="d1">6552</data>
+</node>
+<node id="fastapi.sse">
+  <data key="d0">fastapi/sse.py</data>
+  <data key="d1">241</data>
+</node>
+<node id="fastapi.staticfiles">
+  <data key="d0">fastapi/staticfiles.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.templating">
+  <data key="d0">fastapi/templating.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.testclient">
+  <data key="d0">fastapi/testclient.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.types">
+  <data key="d0">fastapi/types.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="fastapi.utils">
+  <data key="d0">fastapi/utils.py</data>
+  <data key="d1">136</data>
+</node>
+<node id="fastapi.websockets">
+  <data key="d0">fastapi/websockets.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi">
+  <data key="d0">fastapi/__init__.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="fastapi.__main__">
+  <data key="d0">fastapi/__main__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.dependencies.models">
+  <data key="d0">fastapi/dependencies/models.py</data>
+  <data key="d1">234</data>
+</node>
+<node id="fastapi.dependencies.utils">
+  <data key="d0">fastapi/dependencies/utils.py</data>
+  <data key="d1">1464</data>
+</node>
+<node id="fastapi.dependencies">
+  <data key="d0">fastapi/dependencies/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.middleware.asyncexitstack">
+  <data key="d0">fastapi/middleware/asyncexitstack.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="fastapi.middleware.cors">
+  <data key="d0">fastapi/middleware/cors.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.middleware.gzip">
+  <data key="d0">fastapi/middleware/gzip.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.middleware.httpsredirect">
+  <data key="d0">fastapi/middleware/httpsredirect.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.middleware.trustedhost">
+  <data key="d0">fastapi/middleware/trustedhost.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.middleware.wsgi">
+  <data key="d0">fastapi/middleware/wsgi.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.middleware">
+  <data key="d0">fastapi/middleware/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="fastapi.openapi.constants">
+  <data key="d0">fastapi/openapi/constants.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.openapi.docs">
+  <data key="d0">fastapi/openapi/docs.py</data>
+  <data key="d1">389</data>
+</node>
+<node id="fastapi.openapi.models">
+  <data key="d0">fastapi/openapi/models.py</data>
+  <data key="d1">435</data>
+</node>
+<node id="fastapi.openapi.utils">
+  <data key="d0">fastapi/openapi/utils.py</data>
+  <data key="d1">671</data>
+</node>
+<node id="fastapi.openapi">
+  <data key="d0">fastapi/openapi/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="fastapi.security.api_key">
+  <data key="d0">fastapi/security/api_key.py</data>
+  <data key="d1">320</data>
+</node>
+<node id="fastapi.security.base">
+  <data key="d0">fastapi/security/base.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="fastapi.security.http">
+  <data key="d0">fastapi/security/http.py</data>
+  <data key="d1">423</data>
+</node>
+<node id="fastapi.security.oauth2">
+  <data key="d0">fastapi/security/oauth2.py</data>
+  <data key="d1">693</data>
+</node>
+<node id="fastapi.security.open_id_connect_url">
+  <data key="d0">fastapi/security/open_id_connect_url.py</data>
+  <data key="d1">94</data>
+</node>
+<node id="fastapi.security.utils">
+  <data key="d0">fastapi/security/utils.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="fastapi.security">
+  <data key="d0">fastapi/security/__init__.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="fastapi.telemetry._api">
+  <data key="d0">fastapi/telemetry/_api.py</data>
+  <data key="d1">280</data>
+</node>
+<node id="fastapi.telemetry._asgi">
+  <data key="d0">fastapi/telemetry/_asgi.py</data>
+  <data key="d1">457</data>
+</node>
+<node id="fastapi.telemetry._runtime">
+  <data key="d0">fastapi/telemetry/_runtime.py</data>
+  <data key="d1">238</data>
+</node>
+<node id="fastapi.telemetry">
+  <data key="d0">fastapi/telemetry/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi._compat.shared">
+  <data key="d0">fastapi/_compat/shared.py</data>
+  <data key="d1">222</data>
+</node>
+<node id="fastapi._compat.v2">
+  <data key="d0">fastapi/_compat/v2.py</data>
+  <data key="d1">500</data>
+</node>
+<node id="fastapi._compat">
+  <data key="d0">fastapi/_compat/__init__.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="scripts.add_latest_release_date">
+  <data key="d0">scripts/add_latest_release_date.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="scripts.deploy_docs_status">
+  <data key="d0">scripts/deploy_docs_status.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="scripts.docs">
+  <data key="d0">scripts/docs.py</data>
+  <data key="d1">919</data>
+</node>
+<node id="scripts.doc_parsing_utils">
+  <data key="d0">scripts/doc_parsing_utils.py</data>
+  <data key="d1">733</data>
+</node>
+<node id="scripts.prepare_release">
+  <data key="d0">scripts/prepare_release.py</data>
+  <data key="d1">216</data>
+</node>
+<node id="scripts.sponsors">
+  <data key="d0">scripts/sponsors.py</data>
+  <data key="d1">222</data>
+</node>
+<node id="scripts.topic_repos">
+  <data key="d0">scripts/topic_repos.py</data>
+  <data key="d1">81</data>
+</node>
+<node id="scripts.translate">
+  <data key="d0">scripts/translate.py</data>
+  <data key="d1">489</data>
+</node>
+<node id="scripts.translation_fixer">
+  <data key="d0">scripts/translation_fixer.py</data>
+  <data key="d1">133</data>
+</node>
+<node id="scripts.translation_git">
+  <data key="d0">scripts/translation_git.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="scripts.playwright.cookie_param_models.image01">
+  <data key="d0">scripts/playwright/cookie_param_models/image01.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="scripts.playwright.header_param_models.image01">
+  <data key="d0">scripts/playwright/header_param_models/image01.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="scripts.playwright.json_base64_bytes.image01">
+  <data key="d0">scripts/playwright/json_base64_bytes/image01.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="scripts.playwright.query_param_models.image01">
+  <data key="d0">scripts/playwright/query_param_models/image01.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="scripts.playwright.request_form_models.image01">
+  <data key="d0">scripts/playwright/request_form_models/image01.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="scripts.playwright.separate_openapi_schemas.image01">
+  <data key="d0">scripts/playwright/separate_openapi_schemas/image01.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="scripts.playwright.separate_openapi_schemas.image02">
+  <data key="d0">scripts/playwright/separate_openapi_schemas/image02.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="scripts.playwright.separate_openapi_schemas.image03">
+  <data key="d0">scripts/playwright/separate_openapi_schemas/image03.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="scripts.playwright.separate_openapi_schemas.image04">
+  <data key="d0">scripts/playwright/separate_openapi_schemas/image04.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="scripts.playwright.separate_openapi_schemas.image05">
+  <data key="d0">scripts/playwright/separate_openapi_schemas/image05.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="scripts.playwright.sql_databases.image01">
+  <data key="d0">scripts/playwright/sql_databases/image01.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="scripts.playwright.sql_databases.image02">
+  <data key="d0">scripts/playwright/sql_databases/image02.py</data>
+  <data key="d1">37</data>
+</node>
+<edge source="docs_src.additional_responses.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.additional_responses.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.additional_responses.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.additional_responses.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.additional_responses.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.additional_responses.tutorial003_py310" target="fastapi.responses"/>
+<edge source="docs_src.additional_responses.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.additional_responses.tutorial004_py310" target="fastapi.responses"/>
+<edge source="docs_src.additional_status_codes.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.additional_status_codes.tutorial001_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.additional_status_codes.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.additional_status_codes.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.advanced_middleware.tutorial001_py310" target="fastapi.middleware.httpsredirect"/>
+<edge source="docs_src.advanced_middleware.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.advanced_middleware.tutorial002_py310" target="fastapi.middleware.trustedhost"/>
+<edge source="docs_src.advanced_middleware.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.advanced_middleware.tutorial003_py310" target="fastapi.middleware.gzip"/>
+<edge source="docs_src.advanced_middleware.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.app_testing.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.app_testing.tutorial001_py310" target="fastapi.testclient"/>
+<edge source="docs_src.app_testing.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.app_testing.tutorial002_py310" target="fastapi.websockets"/>
+<edge source="docs_src.app_testing.tutorial002_py310" target="fastapi.testclient"/>
+<edge source="docs_src.app_testing.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.app_testing.tutorial003_py310" target="fastapi.testclient"/>
+<edge source="docs_src.app_testing.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.app_testing.tutorial004_py310" target="fastapi.testclient"/>
+<edge source="docs_src.app_testing.app_a_py310.main" target="fastapi"/>
+<edge source="docs_src.app_testing.app_b_an_py310.main" target="fastapi"/>
+<edge source="docs_src.app_testing.app_b_py310.main" target="fastapi"/>
+<edge source="docs_src.async_tests.app_a_py310.main" target="fastapi"/>
+<edge source="docs_src.authentication_error_status_code.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.authentication_error_status_code.tutorial001_an_py310" target="fastapi.security"/>
+<edge source="docs_src.background_tasks.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.background_tasks.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.background_tasks.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.behind_a_proxy.tutorial001_01_py310" target="fastapi"/>
+<edge source="docs_src.behind_a_proxy.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.behind_a_proxy.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.behind_a_proxy.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.behind_a_proxy.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.bigger_applications.app_an_py310.dependencies" target="fastapi"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="fastapi"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.internal"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.internal.admin"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.routers.users"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.dependencies"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.routers"/>
+<edge source="docs_src.bigger_applications.app_an_py310.main" target="docs_src.bigger_applications.app_an_py310.routers.items"/>
+<edge source="docs_src.bigger_applications.app_an_py310.internal.admin" target="fastapi"/>
+<edge source="docs_src.bigger_applications.app_an_py310.routers.items" target="fastapi"/>
+<edge source="docs_src.bigger_applications.app_an_py310.routers.items" target="docs_src.bigger_applications.app_an_py310.dependencies"/>
+<edge source="docs_src.bigger_applications.app_an_py310.routers.users" target="fastapi"/>
+<edge source="docs_src.body.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.body.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.body.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.body.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.body_fields.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.body_fields.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.body_multiple_params.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial008_py310" target="fastapi"/>
+<edge source="docs_src.body_nested_models.tutorial009_py310" target="fastapi"/>
+<edge source="docs_src.body_updates.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.body_updates.tutorial001_py310" target="fastapi.encoders"/>
+<edge source="docs_src.body_updates.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.body_updates.tutorial002_py310" target="fastapi.encoders"/>
+<edge source="docs_src.conditional_openapi.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.configure_swagger_ui.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.configure_swagger_ui.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.configure_swagger_ui.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.cookie_params.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.cookie_params.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.cookie_param_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.cors.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.cors.tutorial001_py310" target="fastapi.middleware.cors"/>
+<edge source="docs_src.custom_docs_ui.tutorial001_py310" target="fastapi.openapi.docs"/>
+<edge source="docs_src.custom_docs_ui.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.custom_docs_ui.tutorial002_py310" target="fastapi.openapi.docs"/>
+<edge source="docs_src.custom_docs_ui.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.custom_docs_ui.tutorial002_py310" target="fastapi.staticfiles"/>
+<edge source="docs_src.custom_request_and_route.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.custom_request_and_route.tutorial001_an_py310" target="fastapi.routing"/>
+<edge source="docs_src.custom_request_and_route.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.custom_request_and_route.tutorial001_py310" target="fastapi.routing"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_an_py310" target="fastapi.routing"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_an_py310" target="fastapi.exceptions"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_py310" target="fastapi.routing"/>
+<edge source="docs_src.custom_request_and_route.tutorial002_py310" target="fastapi.exceptions"/>
+<edge source="docs_src.custom_request_and_route.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.custom_request_and_route.tutorial003_py310" target="fastapi.routing"/>
+<edge source="docs_src.custom_response.tutorial001b_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial001b_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial003_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial004_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial005_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial006b_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial006b_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial006c_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial006c_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial006_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial007_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial008_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial008_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial009b_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial009b_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial009c_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial009_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial009_py310" target="fastapi"/>
+<edge source="docs_src.custom_response.tutorial010_py310" target="fastapi.responses"/>
+<edge source="docs_src.custom_response.tutorial010_py310" target="fastapi"/>
+<edge source="docs_src.dataclasses_.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.dataclasses_.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.dataclasses_.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.debugging.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial001_02_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial006_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008b_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008b_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008c_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008c_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008d_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008d_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008e_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008e_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial008_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial011_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial011_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial012_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial012_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial013_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial013_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.dependencies.tutorial014_an_py310" target="fastapi"/>
+<edge source="docs_src.dependencies.tutorial014_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.dependency_testing.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.dependency_testing.tutorial001_an_py310" target="fastapi.testclient"/>
+<edge source="docs_src.dependency_testing.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.dependency_testing.tutorial001_py310" target="fastapi.testclient"/>
+<edge source="docs_src.encoder.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.encoder.tutorial001_py310" target="fastapi.encoders"/>
+<edge source="docs_src.events.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.events.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.events.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.extending_openapi.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.extending_openapi.tutorial001_py310" target="fastapi.openapi.utils"/>
+<edge source="docs_src.extra_data_types.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.extra_data_types.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.extra_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.extra_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.extra_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.extra_models.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.extra_models.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.first_steps.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.first_steps.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.frontend.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.generate_clients.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.generate_clients.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.generate_clients.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.generate_clients.tutorial003_py310" target="fastapi.routing"/>
+<edge source="docs_src.graphql_.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial003_py310" target="fastapi.responses"/>
+<edge source="docs_src.handling_errors.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial004_py310" target="fastapi.exceptions"/>
+<edge source="docs_src.handling_errors.tutorial004_py310" target="fastapi.responses"/>
+<edge source="docs_src.handling_errors.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial005_py310" target="fastapi.exceptions"/>
+<edge source="docs_src.handling_errors.tutorial005_py310" target="fastapi.responses"/>
+<edge source="docs_src.handling_errors.tutorial005_py310" target="fastapi.encoders"/>
+<edge source="docs_src.handling_errors.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.handling_errors.tutorial006_py310" target="fastapi.exception_handlers"/>
+<edge source="docs_src.handling_errors.tutorial006_py310" target="fastapi.exceptions"/>
+<edge source="docs_src.header_params.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.header_params.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.header_params.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.header_params.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.header_params.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.header_params.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.header_param_models.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.json_base64_bytes.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.metadata.tutorial001_1_py310" target="fastapi"/>
+<edge source="docs_src.metadata.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.metadata.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.metadata.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.metadata.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.middleware.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.openapi_callbacks.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.openapi_webhooks.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.opentelemetry.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.opentelemetry.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.opentelemetry.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial002_py310" target="fastapi.routing"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_advanced_configuration.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial002b_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.path_operation_configuration.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial003b_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.path_params.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial006_an_py310" target="fastapi"/>
+<edge source="docs_src.path_params_numeric_validations.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.pydantic_v1_in_v2.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.pydantic_v1_in_v2.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.pydantic_v1_in_v2.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.query_params.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial006c_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial006c_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial006_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial007_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial008_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial008_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial009_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial009_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial010_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial010_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial011_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial011_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial012_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial012_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial013_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial013_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial014_an_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial014_py310" target="fastapi"/>
+<edge source="docs_src.query_params_str_validations.tutorial015_an_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.query_param_models.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_02_an_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_02_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_03_an_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_03_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial002_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.request_files.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.request_files.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial003_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.request_files.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.request_files.tutorial003_py310" target="fastapi.responses"/>
+<edge source="docs_src.request_forms.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.request_forms.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.request_forms.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.request_forms.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.request_forms_and_files.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.request_forms_and_files.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial006_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial007_an_py310" target="fastapi"/>
+<edge source="docs_src.request_form_models.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.response_change_status_code.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_cookies.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_cookies.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_cookies.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.response_directly.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_directly.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_directly.tutorial001_py310" target="fastapi.encoders"/>
+<edge source="docs_src.response_directly.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.response_headers.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_headers.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_headers.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial001_01_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_01_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_02_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_02_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_model.tutorial003_03_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_model.tutorial003_03_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_04_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_04_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_model.tutorial003_05_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial003_05_py310" target="fastapi.responses"/>
+<edge source="docs_src.response_model.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.response_model.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.response_status_code.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.response_status_code.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.schema_extra_example.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial001_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial001_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial002_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial002_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial003_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial003_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial003_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial004_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial004_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial004_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial005_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial005_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial005_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial006_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial006_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial006_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial006_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial007_an_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial007_an_py310" target="fastapi.security"/>
+<edge source="docs_src.security.tutorial007_py310" target="fastapi"/>
+<edge source="docs_src.security.tutorial007_py310" target="fastapi.security"/>
+<edge source="docs_src.separate_openapi_schemas.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.separate_openapi_schemas.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial001_py310" target="fastapi.sse"/>
+<edge source="docs_src.server_sent_events.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial002_py310" target="fastapi.sse"/>
+<edge source="docs_src.server_sent_events.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial003_py310" target="fastapi.sse"/>
+<edge source="docs_src.server_sent_events.tutorial004_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial004_py310" target="fastapi.sse"/>
+<edge source="docs_src.server_sent_events.tutorial005_py310" target="fastapi"/>
+<edge source="docs_src.server_sent_events.tutorial005_py310" target="fastapi.sse"/>
+<edge source="docs_src.settings.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.settings.app01_py310.main" target="docs_src.settings.app01_py310.config"/>
+<edge source="docs_src.settings.app01_py310.main" target="fastapi"/>
+<edge source="docs_src.settings.app02_an_py310.main" target="docs_src.settings.app02_an_py310.config"/>
+<edge source="docs_src.settings.app02_an_py310.main" target="fastapi"/>
+<edge source="docs_src.settings.app02_py310.main" target="fastapi"/>
+<edge source="docs_src.settings.app02_py310.main" target="docs_src.settings.app02_py310.config"/>
+<edge source="docs_src.settings.app03_an_py310.main" target="fastapi"/>
+<edge source="docs_src.settings.app03_an_py310.main" target="docs_src.settings.app03_an_py310.config"/>
+<edge source="docs_src.settings.app03_an_py310.main" target="docs_src.settings.app03_an_py310"/>
+<edge source="docs_src.settings.app03_py310.main" target="fastapi"/>
+<edge source="docs_src.settings.app03_py310.main" target="docs_src.settings.app03_py310.config"/>
+<edge source="docs_src.settings.app03_py310.main" target="docs_src.settings.app03_py310"/>
+<edge source="docs_src.sql_databases.tutorial001_an_py310" target="fastapi"/>
+<edge source="docs_src.sql_databases.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.sql_databases.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.sql_databases.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.static_files.tutorial001_py310" target="fastapi.staticfiles"/>
+<edge source="docs_src.static_files.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.stream_data.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.stream_data.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.stream_data.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.stream_data.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.stream_json_lines.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.strict_content_type.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.sub_applications.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.templates.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.templates.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.templates.tutorial001_py310" target="fastapi.staticfiles"/>
+<edge source="docs_src.templates.tutorial001_py310" target="fastapi.templating"/>
+<edge source="docs_src.templates.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.templates.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.templates.tutorial002_py310" target="fastapi.staticfiles"/>
+<edge source="docs_src.templates.tutorial002_py310" target="fastapi.templating"/>
+<edge source="docs_src.using_request_directly.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.websockets_.tutorial001_py310" target="fastapi"/>
+<edge source="docs_src.websockets_.tutorial001_py310" target="fastapi.responses"/>
+<edge source="docs_src.websockets_.tutorial002_an_py310" target="fastapi"/>
+<edge source="docs_src.websockets_.tutorial002_an_py310" target="fastapi.responses"/>
+<edge source="docs_src.websockets_.tutorial002_py310" target="fastapi"/>
+<edge source="docs_src.websockets_.tutorial002_py310" target="fastapi.responses"/>
+<edge source="docs_src.websockets_.tutorial003_py310" target="fastapi"/>
+<edge source="docs_src.websockets_.tutorial003_py310" target="fastapi.responses"/>
+<edge source="docs_src.wsgi.tutorial001_py310" target="fastapi"/>
+<edge source="fastapi.applications" target="fastapi.types"/>
+<edge source="fastapi.applications" target="fastapi.datastructures"/>
+<edge source="fastapi.applications" target="fastapi.openapi.docs"/>
+<edge source="fastapi.applications" target="fastapi.openapi.utils"/>
+<edge source="fastapi.applications" target="fastapi.middleware.asyncexitstack"/>
+<edge source="fastapi.applications" target="fastapi.exception_handlers"/>
+<edge source="fastapi.applications" target="fastapi.telemetry._runtime"/>
+<edge source="fastapi.applications" target="fastapi.exceptions"/>
+<edge source="fastapi.applications" target="fastapi.utils"/>
+<edge source="fastapi.applications" target="fastapi"/>
+<edge source="fastapi.applications" target="fastapi.telemetry"/>
+<edge source="fastapi.applications" target="fastapi.telemetry._asgi"/>
+<edge source="fastapi.applications" target="fastapi.routing"/>
+<edge source="fastapi.applications" target="fastapi.params"/>
+<edge source="fastapi.background" target="fastapi.telemetry._api"/>
+<edge source="fastapi.datastructures" target="fastapi._compat.v2"/>
+<edge source="fastapi.encoders" target="fastapi.types"/>
+<edge source="fastapi.encoders" target="fastapi.exceptions"/>
+<edge source="fastapi.encoders" target="fastapi._compat"/>
+<edge source="fastapi.exception_handlers" target="fastapi.exceptions"/>
+<edge source="fastapi.exception_handlers" target="fastapi.websockets"/>
+<edge source="fastapi.exception_handlers" target="fastapi.utils"/>
+<edge source="fastapi.exception_handlers" target="fastapi.encoders"/>
+<edge source="fastapi.params" target="fastapi.datastructures"/>
+<edge source="fastapi.params" target="fastapi.exceptions"/>
+<edge source="fastapi.params" target="fastapi._compat"/>
+<edge source="fastapi.params" target="fastapi.openapi.models"/>
+<edge source="fastapi.param_functions" target="fastapi.datastructures"/>
+<edge source="fastapi.param_functions" target="fastapi"/>
+<edge source="fastapi.param_functions" target="fastapi._compat"/>
+<edge source="fastapi.param_functions" target="fastapi.params"/>
+<edge source="fastapi.param_functions" target="fastapi.openapi.models"/>
+<edge source="fastapi.responses" target="fastapi.sse"/>
+<edge source="fastapi.responses" target="fastapi.exceptions"/>
+<edge source="fastapi.routing" target="fastapi.dependencies.models"/>
+<edge source="fastapi.routing" target="fastapi.types"/>
+<edge source="fastapi.routing" target="fastapi.datastructures"/>
+<edge source="fastapi.routing" target="fastapi.telemetry._api"/>
+<edge source="fastapi.routing" target="fastapi.sse"/>
+<edge source="fastapi.routing" target="fastapi.dependencies.utils"/>
+<edge source="fastapi.routing" target="fastapi.exceptions"/>
+<edge source="fastapi.routing" target="fastapi.utils"/>
+<edge source="fastapi.routing" target="fastapi"/>
+<edge source="fastapi.routing" target="fastapi.encoders"/>
+<edge source="fastapi.routing" target="fastapi._compat"/>
+<edge source="fastapi.routing" target="fastapi.params"/>
+<edge source="fastapi.utils" target="fastapi.routing"/>
+<edge source="fastapi.utils" target="fastapi._compat"/>
+<edge source="fastapi.utils" target="fastapi"/>
+<edge source="fastapi.utils" target="fastapi.exceptions"/>
+<edge source="fastapi.utils" target="fastapi.datastructures"/>
+<edge source="fastapi.utils" target="fastapi._compat.v2"/>
+<edge source="fastapi.__main__" target="fastapi.cli"/>
+<edge source="fastapi.dependencies.models" target="fastapi.types"/>
+<edge source="fastapi.dependencies.models" target="fastapi.security.base"/>
+<edge source="fastapi.dependencies.models" target="fastapi._compat"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.dependencies.models"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.types"/>
+<edge source="fastapi.dependencies.utils" target="fastapi._compat"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.concurrency"/>
+<edge source="fastapi.dependencies.utils" target="fastapi"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.exceptions"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.background"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.utils"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.security.oauth2"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.params"/>
+<edge source="fastapi.dependencies.utils" target="fastapi.logger"/>
+<edge source="fastapi.openapi.docs" target="fastapi.encoders"/>
+<edge source="fastapi.openapi.models" target="fastapi._compat"/>
+<edge source="fastapi.openapi.models" target="fastapi.logger"/>
+<edge source="fastapi.openapi.utils" target="fastapi.routing"/>
+<edge source="fastapi.openapi.utils" target="fastapi.dependencies.models"/>
+<edge source="fastapi.openapi.utils" target="fastapi.types"/>
+<edge source="fastapi.openapi.utils" target="fastapi.sse"/>
+<edge source="fastapi.openapi.utils" target="fastapi.datastructures"/>
+<edge source="fastapi.openapi.utils" target="fastapi.openapi.constants"/>
+<edge source="fastapi.openapi.utils" target="fastapi._compat"/>
+<edge source="fastapi.openapi.utils" target="fastapi"/>
+<edge source="fastapi.openapi.utils" target="fastapi.dependencies.utils"/>
+<edge source="fastapi.openapi.utils" target="fastapi.exceptions"/>
+<edge source="fastapi.openapi.utils" target="fastapi.params"/>
+<edge source="fastapi.openapi.utils" target="fastapi.responses"/>
+<edge source="fastapi.openapi.utils" target="fastapi.openapi.models"/>
+<edge source="fastapi.openapi.utils" target="fastapi.utils"/>
+<edge source="fastapi.openapi.utils" target="fastapi.encoders"/>
+<edge source="fastapi.security.api_key" target="fastapi.security.base"/>
+<edge source="fastapi.security.api_key" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.base" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.http" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.http" target="fastapi.security.base"/>
+<edge source="fastapi.security.http" target="fastapi.exceptions"/>
+<edge source="fastapi.security.http" target="fastapi.security.utils"/>
+<edge source="fastapi.security.oauth2" target="fastapi.param_functions"/>
+<edge source="fastapi.security.oauth2" target="fastapi.security.base"/>
+<edge source="fastapi.security.oauth2" target="fastapi.exceptions"/>
+<edge source="fastapi.security.oauth2" target="fastapi.security.utils"/>
+<edge source="fastapi.security.oauth2" target="fastapi.openapi.models"/>
+<edge source="fastapi.security.open_id_connect_url" target="fastapi.security.base"/>
+<edge source="fastapi.security.open_id_connect_url" target="fastapi.openapi.models"/>
+<edge source="fastapi.security" target="fastapi"/>
+<edge source="fastapi.telemetry._api" target="fastapi.exceptions"/>
+<edge source="fastapi.telemetry._asgi" target="fastapi.telemetry._api"/>
+<edge source="fastapi.telemetry._asgi" target="fastapi"/>
+<edge source="fastapi.telemetry._runtime" target="fastapi.logger"/>
+<edge source="fastapi.telemetry._runtime" target="fastapi.exceptions"/>
+<edge source="fastapi.telemetry._runtime" target="fastapi.telemetry._api"/>
+<edge source="fastapi.telemetry" target="fastapi"/>
+<edge source="fastapi._compat.shared" target="fastapi.types"/>
+<edge source="fastapi._compat.v2" target="fastapi.types"/>
+<edge source="fastapi._compat.v2" target="fastapi.openapi.constants"/>
+<edge source="fastapi._compat.v2" target="fastapi"/>
+<edge source="fastapi._compat.v2" target="fastapi._compat"/>
+<edge source="fastapi._compat.v2" target="fastapi.params"/>
+<edge source="fastapi._compat.v2" target="fastapi._compat.shared"/>
+<edge source="fastapi._compat" target="fastapi"/>
+<edge source="scripts.translate" target="scripts.doc_parsing_utils"/>
+<edge source="scripts.translate" target="scripts.translation_git"/>
+<edge source="scripts.translation_fixer" target="scripts.doc_parsing_utils"/>
+</graph></graphml>

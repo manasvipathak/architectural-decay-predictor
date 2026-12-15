@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="fastapi.applications">
+  <data key="d0">fastapi/applications.py</data>
+  <data key="d1">581</data>
+</node>
+<node id="fastapi.params">
+  <data key="d0">fastapi/params.py</data>
+  <data key="d1">246</data>
+</node>
+<node id="fastapi.pydantic_utils">
+  <data key="d0">fastapi/pydantic_utils.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="fastapi.routing">
+  <data key="d0">fastapi/routing.py</data>
+  <data key="d1">785</data>
+</node>
+<node id="fastapi">
+  <data key="d0">fastapi/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="fastapi.security.api_key">
+  <data key="d0">fastapi/security/api_key.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="fastapi.security.base">
+  <data key="d0">fastapi/security/base.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="fastapi.security.http">
+  <data key="d0">fastapi/security/http.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="fastapi.security.oauth2">
+  <data key="d0">fastapi/security/oauth2.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="fastapi.security.open_id_connect_url">
+  <data key="d0">fastapi/security/open_id_connect_url.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="fastapi.security">
+  <data key="d0">fastapi/security/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="fastapi.applications" target="fastapi.routing"/>
+<edge source="fastapi.applications" target="fastapi.pydantic_utils"/>
+<edge source="fastapi.routing" target="fastapi.pydantic_utils"/>
+<edge source="fastapi.routing" target="fastapi"/>
+<edge source="fastapi.routing" target="fastapi.security.base"/>
+<edge source="fastapi.routing" target="fastapi.params"/>
+<edge source="fastapi.security.api_key" target="fastapi.security.base"/>
+<edge source="fastapi.security.http" target="fastapi.security.base"/>
+<edge source="fastapi.security.oauth2" target="fastapi.security.base"/>
+<edge source="fastapi.security.open_id_connect_url" target="fastapi.security.base"/>
+</graph></graphml>

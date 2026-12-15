@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="docs.source.conf">
+  <data key="d0">docs/source/conf.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="examples.log">
+  <data key="d0">examples/log.py</data>
+  <data key="d1">72</data>
+</node>
+<node id="examples.table">
+  <data key="d0">examples/table.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="rich.box">
+  <data key="d0">rich/box.py</data>
+  <data key="d1">373</data>
+</node>
+<node id="rich.color">
+  <data key="d0">rich/color.py</data>
+  <data key="d1">511</data>
+</node>
+<node id="rich.color_triplet">
+  <data key="d0">rich/color_triplet.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="rich.console">
+  <data key="d0">rich/console.py</data>
+  <data key="d1">986</data>
+</node>
+<node id="rich.containers">
+  <data key="d0">rich/containers.py</data>
+  <data key="d1">135</data>
+</node>
+<node id="rich.default_styles">
+  <data key="d0">rich/default_styles.py</data>
+  <data key="d1">185</data>
+</node>
+<node id="rich.emoji">
+  <data key="d0">rich/emoji.py</data>
+  <data key="d1">75</data>
+</node>
+<node id="rich.errors">
+  <data key="d0">rich/errors.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="rich.highlighter">
+  <data key="d0">rich/highlighter.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="rich.logging">
+  <data key="d0">rich/logging.py</data>
+  <data key="d1">92</data>
+</node>
+<node id="rich.markdown">
+  <data key="d0">rich/markdown.py</data>
+  <data key="d1">501</data>
+</node>
+<node id="rich.markup">
+  <data key="d0">rich/markup.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="rich.padding">
+  <data key="d0">rich/padding.py</data>
+  <data key="d1">89</data>
+</node>
+<node id="rich.palette">
+  <data key="d0">rich/palette.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="rich.panel">
+  <data key="d0">rich/panel.py</data>
+  <data key="d1">101</data>
+</node>
+<node id="rich.pretty">
+  <data key="d0">rich/pretty.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="rich.render_width">
+  <data key="d0">rich/render_width.py</data>
+  <data key="d1">59</data>
+</node>
+<node id="rich.segment">
+  <data key="d0">rich/segment.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="rich.style">
+  <data key="d0">rich/style.py</data>
+  <data key="d1">453</data>
+</node>
+<node id="rich.syntax">
+  <data key="d0">rich/syntax.py</data>
+  <data key="d1">231</data>
+</node>
+<node id="rich.table">
+  <data key="d0">rich/table.py</data>
+  <data key="d1">502</data>
+</node>
+<node id="rich.tabulate">
+  <data key="d0">rich/tabulate.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="rich.text">
+  <data key="d0">rich/text.py</data>
+  <data key="d1">574</data>
+</node>
+<node id="rich.theme">
+  <data key="d0">rich/theme.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="rich.themes">
+  <data key="d0">rich/themes.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="rich._emoji_codes">
+  <data key="d0">rich/_emoji_codes.py</data>
+  <data key="d1">3611</data>
+</node>
+<node id="rich._emoji_replace">
+  <data key="d0">rich/_emoji_replace.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="rich._log_render">
+  <data key="d0">rich/_log_render.py</data>
+  <data key="d1">66</data>
+</node>
+<node id="rich._palettes">
+  <data key="d0">rich/_palettes.py</data>
+  <data key="d1">279</data>
+</node>
+<node id="rich._stack">
+  <data key="d0">rich/_stack.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="rich._tools">
+  <data key="d0">rich/_tools.py</data>
+  <data key="d1">90</data>
+</node>
+<node id="rich._wrap">
+  <data key="d0">rich/_wrap.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="rich">
+  <data key="d0">rich/__init__.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="tools.make_emoji">
+  <data key="d0">tools/make_emoji.py</data>
+  <data key="d1">12</data>
+</node>
+<edge source="examples.log" target="rich.highlighter"/>
+<edge source="examples.log" target="rich.style"/>
+<edge source="examples.log" target="rich.console"/>
+<edge source="examples.table" target="rich.table"/>
+<edge source="examples.table" target="rich.console"/>
+<edge source="rich.box" target="rich.panel"/>
+<edge source="rich.box" target="rich.table"/>
+<edge source="rich.box" target="rich.console"/>
+<edge source="rich.box" target="rich.text"/>
+<edge source="rich.box" target="rich._tools"/>
+<edge source="rich.box" target="rich"/>
+<edge source="rich.color" target="rich.table"/>
+<edge source="rich.color" target="rich.color_triplet"/>
+<edge source="rich.color" target="rich._palettes"/>
+<edge source="rich.color" target="rich.text"/>
+<edge source="rich.color" target="rich"/>
+<edge source="rich.color" target="rich.box"/>
+<edge source="rich.color" target="rich.console"/>
+<edge source="rich.console" target="rich.highlighter"/>
+<edge source="rich.console" target="rich.theme"/>
+<edge source="rich.console" target="rich.markup"/>
+<edge source="rich.console" target="rich.render_width"/>
+<edge source="rich.console" target="rich.segment"/>
+<edge source="rich.console" target="rich.errors"/>
+<edge source="rich.console" target="rich.text"/>
+<edge source="rich.console" target="rich.pretty"/>
+<edge source="rich.console" target="rich.themes"/>
+<edge source="rich.console" target="rich"/>
+<edge source="rich.console" target="rich.default_styles"/>
+<edge source="rich.console" target="rich.style"/>
+<edge source="rich.console" target="rich._emoji_replace"/>
+<edge source="rich.console" target="rich.tabulate"/>
+<edge source="rich.console" target="rich._log_render"/>
+<edge source="rich.console" target="rich.color"/>
+<edge source="rich.containers" target="rich.console"/>
+<edge source="rich.containers" target="rich.segment"/>
+<edge source="rich.containers" target="rich.render_width"/>
+<edge source="rich.containers" target="rich.text"/>
+<edge source="rich.default_styles" target="rich.style"/>
+<edge source="rich.emoji" target="rich.console"/>
+<edge source="rich.emoji" target="rich.segment"/>
+<edge source="rich.emoji" target="rich.panel"/>
+<edge source="rich.emoji" target="rich._emoji_codes"/>
+<edge source="rich.emoji" target="rich.style"/>
+<edge source="rich.emoji" target="rich._emoji_replace"/>
+<edge source="rich.highlighter" target="rich.console"/>
+<edge source="rich.highlighter" target="rich.text"/>
+<edge source="rich.highlighter" target="rich.default_styles"/>
+<edge source="rich.logging" target="rich.highlighter"/>
+<edge source="rich.logging" target="rich.markup"/>
+<edge source="rich.logging" target="rich.text"/>
+<edge source="rich.logging" target="rich._log_render"/>
+<edge source="rich.logging" target="rich.console"/>
+<edge source="rich.markdown" target="rich.containers"/>
+<edge source="rich.markdown" target="rich.console"/>
+<edge source="rich.markdown" target="rich.syntax"/>
+<edge source="rich.markdown" target="rich.text"/>
+<edge source="rich.markdown" target="rich.panel"/>
+<edge source="rich.markdown" target="rich._stack"/>
+<edge source="rich.markdown" target="rich.style"/>
+<edge source="rich.markdown" target="rich._tools"/>
+<edge source="rich.markdown" target="rich.box"/>
+<edge source="rich.markdown" target="rich"/>
+<edge source="rich.markup" target="rich.text"/>
+<edge source="rich.markup" target="rich.style"/>
+<edge source="rich.markup" target="rich.errors"/>
+<edge source="rich.markup" target="rich.console"/>
+<edge source="rich.padding" target="rich.render_width"/>
+<edge source="rich.padding" target="rich.segment"/>
+<edge source="rich.padding" target="rich.console"/>
+<edge source="rich.padding" target="rich.text"/>
+<edge source="rich.padding" target="rich.style"/>
+<edge source="rich.palette" target="rich.color_triplet"/>
+<edge source="rich.panel" target="rich.console"/>
+<edge source="rich.panel" target="rich.segment"/>
+<edge source="rich.panel" target="rich.text"/>
+<edge source="rich.panel" target="rich.padding"/>
+<edge source="rich.panel" target="rich.style"/>
+<edge source="rich.panel" target="rich.box"/>
+<edge source="rich.panel" target="rich"/>
+<edge source="rich.pretty" target="rich.highlighter"/>
+<edge source="rich.pretty" target="rich.render_width"/>
+<edge source="rich.pretty" target="rich.console"/>
+<edge source="rich.pretty" target="rich.text"/>
+<edge source="rich.render_width" target="rich.segment"/>
+<edge source="rich.render_width" target="rich"/>
+<edge source="rich.render_width" target="rich.console"/>
+<edge source="rich.render_width" target="rich.errors"/>
+<edge source="rich.segment" target="rich.style"/>
+<edge source="rich.style" target="rich.color"/>
+<edge source="rich.style" target="rich"/>
+<edge source="rich.style" target="rich.console"/>
+<edge source="rich.style" target="rich.errors"/>
+<edge source="rich.syntax" target="rich.console"/>
+<edge source="rich.syntax" target="rich.text"/>
+<edge source="rich.syntax" target="rich.color"/>
+<edge source="rich.syntax" target="rich._tools"/>
+<edge source="rich.syntax" target="rich.style"/>
+<edge source="rich.table" target="rich.console"/>
+<edge source="rich.table" target="rich.segment"/>
+<edge source="rich.table" target="rich.render_width"/>
+<edge source="rich.table" target="rich._tools"/>
+<edge source="rich.table" target="rich.errors"/>
+<edge source="rich.table" target="rich.text"/>
+<edge source="rich.table" target="rich.padding"/>
+<edge source="rich.table" target="rich.markdown"/>
+<edge source="rich.table" target="rich.style"/>
+<edge source="rich.table" target="rich.box"/>
+<edge source="rich.table" target="rich"/>
+<edge source="rich.tabulate" target="rich.highlighter"/>
+<edge source="rich.tabulate" target="rich.pretty"/>
+<edge source="rich.tabulate" target="rich.table"/>
+<edge source="rich.tabulate" target="rich.text"/>
+<edge source="rich.tabulate" target="rich"/>
+<edge source="rich.tabulate" target="rich.box"/>
+<edge source="rich.text" target="rich.console"/>
+<edge source="rich.text" target="rich.segment"/>
+<edge source="rich.text" target="rich.render_width"/>
+<edge source="rich.text" target="rich.markup"/>
+<edge source="rich.text" target="rich._tools"/>
+<edge source="rich.text" target="rich._wrap"/>
+<edge source="rich.text" target="rich.style"/>
+<edge source="rich.text" target="rich.containers"/>
+<edge source="rich.theme" target="rich.style"/>
+<edge source="rich.themes" target="rich.theme"/>
+<edge source="rich.themes" target="rich.default_styles"/>
+<edge source="rich._emoji_replace" target="rich._emoji_codes"/>
+<edge source="rich._log_render" target="rich.containers"/>
+<edge source="rich._log_render" target="rich.console"/>
+<edge source="rich._log_render" target="rich.text"/>
+<edge source="rich._log_render" target="rich.table"/>
+<edge source="rich._palettes" target="rich.palette"/>
+</graph></graphml>

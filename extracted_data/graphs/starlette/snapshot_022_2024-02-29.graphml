@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="starlette.applications">
+  <data key="d0">starlette/applications.py</data>
+  <data key="d1">266</data>
+</node>
+<node id="starlette.authentication">
+  <data key="d0">starlette/authentication.py</data>
+  <data key="d1">155</data>
+</node>
+<node id="starlette.background">
+  <data key="d0">starlette/background.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="starlette.concurrency">
+  <data key="d0">starlette/concurrency.py</data>
+  <data key="d1">67</data>
+</node>
+<node id="starlette.config">
+  <data key="d0">starlette/config.py</data>
+  <data key="d1">153</data>
+</node>
+<node id="starlette.convertors">
+  <data key="d0">starlette/convertors.py</data>
+  <data key="d1">89</data>
+</node>
+<node id="starlette.datastructures">
+  <data key="d0">starlette/datastructures.py</data>
+  <data key="d1">705</data>
+</node>
+<node id="starlette.endpoints">
+  <data key="d0">starlette/endpoints.py</data>
+  <data key="d1">132</data>
+</node>
+<node id="starlette.exceptions">
+  <data key="d0">starlette/exceptions.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="starlette.formparsers">
+  <data key="d0">starlette/formparsers.py</data>
+  <data key="d1">278</data>
+</node>
+<node id="starlette.requests">
+  <data key="d0">starlette/requests.py</data>
+  <data key="d1">320</data>
+</node>
+<node id="starlette.responses">
+  <data key="d0">starlette/responses.py</data>
+  <data key="d1">360</data>
+</node>
+<node id="starlette.routing">
+  <data key="d0">starlette/routing.py</data>
+  <data key="d1">922</data>
+</node>
+<node id="starlette.schemas">
+  <data key="d0">starlette/schemas.py</data>
+  <data key="d1">150</data>
+</node>
+<node id="starlette.staticfiles">
+  <data key="d0">starlette/staticfiles.py</data>
+  <data key="d1">239</data>
+</node>
+<node id="starlette.status">
+  <data key="d0">starlette/status.py</data>
+  <data key="d1">200</data>
+</node>
+<node id="starlette.templating">
+  <data key="d0">starlette/templating.py</data>
+  <data key="d1">237</data>
+</node>
+<node id="starlette.testclient">
+  <data key="d0">starlette/testclient.py</data>
+  <data key="d1">839</data>
+</node>
+<node id="starlette.types">
+  <data key="d0">starlette/types.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="starlette.websockets">
+  <data key="d0">starlette/websockets.py</data>
+  <data key="d1">224</data>
+</node>
+<node id="starlette._compat">
+  <data key="d0">starlette/_compat.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="starlette._exception_handler">
+  <data key="d0">starlette/_exception_handler.py</data>
+  <data key="d1">87</data>
+</node>
+<node id="starlette._utils">
+  <data key="d0">starlette/_utils.py</data>
+  <data key="d1">99</data>
+</node>
+<node id="starlette">
+  <data key="d0">starlette/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="starlette.middleware.authentication">
+  <data key="d0">starlette/middleware/authentication.py</data>
+  <data key="d1">53</data>
+</node>
+<node id="starlette.middleware.base">
+  <data key="d0">starlette/middleware/base.py</data>
+  <data key="d1">217</data>
+</node>
+<node id="starlette.middleware.cors">
+  <data key="d0">starlette/middleware/cors.py</data>
+  <data key="d1">178</data>
+</node>
+<node id="starlette.middleware.errors">
+  <data key="d0">starlette/middleware/errors.py</data>
+  <data key="d1">261</data>
+</node>
+<node id="starlette.middleware.exceptions">
+  <data key="d0">starlette/middleware/exceptions.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="starlette.middleware.gzip">
+  <data key="d0">starlette/middleware/gzip.py</data>
+  <data key="d1">113</data>
+</node>
+<node id="starlette.middleware.httpsredirect">
+  <data key="d0">starlette/middleware/httpsredirect.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="starlette.middleware.sessions">
+  <data key="d0">starlette/middleware/sessions.py</data>
+  <data key="d1">85</data>
+</node>
+<node id="starlette.middleware.trustedhost">
+  <data key="d0">starlette/middleware/trustedhost.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="starlette.middleware.wsgi">
+  <data key="d0">starlette/middleware/wsgi.py</data>
+  <data key="d1">156</data>
+</node>
+<node id="starlette.middleware">
+  <data key="d0">starlette/middleware/__init__.py</data>
+  <data key="d1">44</data>
+</node>
+<edge source="starlette.applications" target="starlette.middleware"/>
+<edge source="starlette.applications" target="starlette.routing"/>
+<edge source="starlette.applications" target="starlette.middleware.base"/>
+<edge source="starlette.applications" target="starlette.websockets"/>
+<edge source="starlette.applications" target="starlette.responses"/>
+<edge source="starlette.applications" target="starlette.types"/>
+<edge source="starlette.applications" target="starlette.middleware.errors"/>
+<edge source="starlette.applications" target="starlette.datastructures"/>
+<edge source="starlette.applications" target="starlette.middleware.exceptions"/>
+<edge source="starlette.applications" target="starlette.requests"/>
+<edge source="starlette.authentication" target="starlette._utils"/>
+<edge source="starlette.authentication" target="starlette.websockets"/>
+<edge source="starlette.authentication" target="starlette.responses"/>
+<edge source="starlette.authentication" target="starlette.requests"/>
+<edge source="starlette.authentication" target="starlette.exceptions"/>
+<edge source="starlette.background" target="starlette._utils"/>
+<edge source="starlette.background" target="starlette.concurrency"/>
+<edge source="starlette.datastructures" target="starlette.concurrency"/>
+<edge source="starlette.datastructures" target="starlette.types"/>
+<edge source="starlette.endpoints" target="starlette._utils"/>
+<edge source="starlette.endpoints" target="starlette.websockets"/>
+<edge source="starlette.endpoints" target="starlette.responses"/>
+<edge source="starlette.endpoints" target="starlette.concurrency"/>
+<edge source="starlette.endpoints" target="starlette.types"/>
+<edge source="starlette.endpoints" target="starlette.exceptions"/>
+<edge source="starlette.endpoints" target="starlette.status"/>
+<edge source="starlette.endpoints" target="starlette"/>
+<edge source="starlette.endpoints" target="starlette.requests"/>
+<edge source="starlette.exceptions" target="starlette.middleware.exceptions"/>
+<edge source="starlette.formparsers" target="starlette.datastructures"/>
+<edge source="starlette.requests" target="starlette.routing"/>
+<edge source="starlette.requests" target="starlette._utils"/>
+<edge source="starlette.requests" target="starlette.datastructures"/>
+<edge source="starlette.requests" target="starlette.formparsers"/>
+<edge source="starlette.requests" target="starlette.types"/>
+<edge source="starlette.requests" target="starlette.exceptions"/>
+<edge source="starlette.responses" target="starlette._compat"/>
+<edge source="starlette.responses" target="starlette.datastructures"/>
+<edge source="starlette.responses" target="starlette.background"/>
+<edge source="starlette.responses" target="starlette.concurrency"/>
+<edge source="starlette.responses" target="starlette.types"/>
+<edge source="starlette.routing" target="starlette.convertors"/>
+<edge source="starlette.routing" target="starlette.middleware"/>
+<edge source="starlette.routing" target="starlette._utils"/>
+<edge source="starlette.routing" target="starlette.datastructures"/>
+<edge source="starlette.routing" target="starlette.websockets"/>
+<edge source="starlette.routing" target="starlette.responses"/>
+<edge source="starlette.routing" target="starlette._exception_handler"/>
+<edge source="starlette.routing" target="starlette.concurrency"/>
+<edge source="starlette.routing" target="starlette.types"/>
+<edge source="starlette.routing" target="starlette.exceptions"/>
+<edge source="starlette.routing" target="starlette.requests"/>
+<edge source="starlette.schemas" target="starlette.routing"/>
+<edge source="starlette.schemas" target="starlette.responses"/>
+<edge source="starlette.schemas" target="starlette.requests"/>
+<edge source="starlette.staticfiles" target="starlette.datastructures"/>
+<edge source="starlette.staticfiles" target="starlette.responses"/>
+<edge source="starlette.staticfiles" target="starlette._utils"/>
+<edge source="starlette.staticfiles" target="starlette.types"/>
+<edge source="starlette.staticfiles" target="starlette.exceptions"/>
+<edge source="starlette.templating" target="starlette.background"/>
+<edge source="starlette.templating" target="starlette.datastructures"/>
+<edge source="starlette.templating" target="starlette.types"/>
+<edge source="starlette.templating" target="starlette.responses"/>
+<edge source="starlette.templating" target="starlette.requests"/>
+<edge source="starlette.testclient" target="starlette._utils"/>
+<edge source="starlette.testclient" target="starlette.types"/>
+<edge source="starlette.testclient" target="starlette.websockets"/>
+<edge source="starlette.types" target="starlette.websockets"/>
+<edge source="starlette.types" target="starlette.requests"/>
+<edge source="starlette.types" target="starlette.responses"/>
+<edge source="starlette.websockets" target="starlette.requests"/>
+<edge source="starlette.websockets" target="starlette.types"/>
+<edge source="starlette.websockets" target="starlette.responses"/>
+<edge source="starlette._exception_handler" target="starlette._utils"/>
+<edge source="starlette._exception_handler" target="starlette.websockets"/>
+<edge source="starlette._exception_handler" target="starlette.concurrency"/>
+<edge source="starlette._exception_handler" target="starlette.types"/>
+<edge source="starlette._exception_handler" target="starlette.exceptions"/>
+<edge source="starlette._exception_handler" target="starlette.requests"/>
+<edge source="starlette._utils" target="starlette.types"/>
+<edge source="starlette.middleware.authentication" target="starlette.types"/>
+<edge source="starlette.middleware.authentication" target="starlette.authentication"/>
+<edge source="starlette.middleware.authentication" target="starlette.requests"/>
+<edge source="starlette.middleware.authentication" target="starlette.responses"/>
+<edge source="starlette.middleware.base" target="starlette.requests"/>
+<edge source="starlette.middleware.base" target="starlette.responses"/>
+<edge source="starlette.middleware.base" target="starlette.background"/>
+<edge source="starlette.middleware.base" target="starlette.types"/>
+<edge source="starlette.middleware.base" target="starlette._utils"/>
+<edge source="starlette.middleware.cors" target="starlette.types"/>
+<edge source="starlette.middleware.cors" target="starlette.datastructures"/>
+<edge source="starlette.middleware.cors" target="starlette.responses"/>
+<edge source="starlette.middleware.errors" target="starlette._utils"/>
+<edge source="starlette.middleware.errors" target="starlette.responses"/>
+<edge source="starlette.middleware.errors" target="starlette.concurrency"/>
+<edge source="starlette.middleware.errors" target="starlette.types"/>
+<edge source="starlette.middleware.errors" target="starlette.requests"/>
+<edge source="starlette.middleware.exceptions" target="starlette._exception_handler"/>
+<edge source="starlette.middleware.exceptions" target="starlette.websockets"/>
+<edge source="starlette.middleware.exceptions" target="starlette.responses"/>
+<edge source="starlette.middleware.exceptions" target="starlette.types"/>
+<edge source="starlette.middleware.exceptions" target="starlette.exceptions"/>
+<edge source="starlette.middleware.exceptions" target="starlette.requests"/>
+<edge source="starlette.middleware.gzip" target="starlette.types"/>
+<edge source="starlette.middleware.gzip" target="starlette.datastructures"/>
+<edge source="starlette.middleware.httpsredirect" target="starlette.types"/>
+<edge source="starlette.middleware.httpsredirect" target="starlette.responses"/>
+<edge source="starlette.middleware.httpsredirect" target="starlette.datastructures"/>
+<edge source="starlette.middleware.sessions" target="starlette.datastructures"/>
+<edge source="starlette.middleware.sessions" target="starlette.requests"/>
+<edge source="starlette.middleware.sessions" target="starlette.types"/>
+<edge source="starlette.middleware.trustedhost" target="starlette.types"/>
+<edge source="starlette.middleware.trustedhost" target="starlette.responses"/>
+<edge source="starlette.middleware.trustedhost" target="starlette.datastructures"/>
+<edge source="starlette.middleware.wsgi" target="starlette.types"/>
+<edge source="starlette.middleware" target="starlette.types"/>
+</graph></graphml>

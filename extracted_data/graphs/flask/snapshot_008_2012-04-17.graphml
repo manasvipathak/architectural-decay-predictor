@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="run-tests">
+  <data key="d0">run-tests.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">111</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">269</data>
+</node>
+<node id="docs.flaskdocext">
+  <data key="d0">docs/flaskdocext.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.flaskext">
+  <data key="d0">docs/flaskext.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="examples.flaskr.flaskr">
+  <data key="d0">examples/flaskr/flaskr.py</data>
+  <data key="d1">98</data>
+</node>
+<node id="examples.flaskr.flaskr_tests">
+  <data key="d0">examples/flaskr/flaskr_tests.py</data>
+  <data key="d1">75</data>
+</node>
+<node id="examples.jqueryexample.jqueryexample">
+  <data key="d0">examples/jqueryexample/jqueryexample.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="examples.minitwit.minitwit">
+  <data key="d0">examples/minitwit/minitwit.py</data>
+  <data key="d1">248</data>
+</node>
+<node id="examples.minitwit.minitwit_tests">
+  <data key="d0">examples/minitwit/minitwit_tests.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="flask.app">
+  <data key="d0">flask/app.py</data>
+  <data key="d1">1660</data>
+</node>
+<node id="flask.blueprints">
+  <data key="d0">flask/blueprints.py</data>
+  <data key="d1">345</data>
+</node>
+<node id="flask.config">
+  <data key="d0">flask/config.py</data>
+  <data key="d1">168</data>
+</node>
+<node id="flask.ctx">
+  <data key="d0">flask/ctx.py</data>
+  <data key="d1">252</data>
+</node>
+<node id="flask.debughelpers">
+  <data key="d0">flask/debughelpers.py</data>
+  <data key="d1">79</data>
+</node>
+<node id="flask.exceptions">
+  <data key="d0">flask/exceptions.py</data>
+  <data key="d1">49</data>
+</node>
+<node id="flask.exthook">
+  <data key="d0">flask/exthook.py</data>
+  <data key="d1">119</data>
+</node>
+<node id="flask.globals">
+  <data key="d0">flask/globals.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="flask.helpers">
+  <data key="d0">flask/helpers.py</data>
+  <data key="d1">768</data>
+</node>
+<node id="flask.logging">
+  <data key="d0">flask/logging.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="flask.module">
+  <data key="d0">flask/module.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="flask.session">
+  <data key="d0">flask/session.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="flask.sessions">
+  <data key="d0">flask/sessions.py</data>
+  <data key="d1">205</data>
+</node>
+<node id="flask.signals">
+  <data key="d0">flask/signals.py</data>
+  <data key="d1">52</data>
+</node>
+<node id="flask.templating">
+  <data key="d0">flask/templating.py</data>
+  <data key="d1">140</data>
+</node>
+<node id="flask.testing">
+  <data key="d0">flask/testing.py</data>
+  <data key="d1">118</data>
+</node>
+<node id="flask.views">
+  <data key="d0">flask/views.py</data>
+  <data key="d1">150</data>
+</node>
+<node id="flask.wrappers">
+  <data key="d0">flask/wrappers.py</data>
+  <data key="d1">148</data>
+</node>
+<node id="flask">
+  <data key="d0">flask/__init__.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="flask.ext">
+  <data key="d0">flask/ext/__init__.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="flask.testsuite.appctx">
+  <data key="d0">flask/testsuite/appctx.py</data>
+  <data key="d1">72</data>
+</node>
+<node id="flask.testsuite.basic">
+  <data key="d0">flask/testsuite/basic.py</data>
+  <data key="d1">1146</data>
+</node>
+<node id="flask.testsuite.blueprints">
+  <data key="d0">flask/testsuite/blueprints.py</data>
+  <data key="d1">635</data>
+</node>
+<node id="flask.testsuite.config">
+  <data key="d0">flask/testsuite/config.py</data>
+  <data key="d1">300</data>
+</node>
+<node id="flask.testsuite.deprecations">
+  <data key="d0">flask/testsuite/deprecations.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="flask.testsuite.examples">
+  <data key="d0">flask/testsuite/examples.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="flask.testsuite.ext">
+  <data key="d0">flask/testsuite/ext.py</data>
+  <data key="d1">123</data>
+</node>
+<node id="flask.testsuite.helpers">
+  <data key="d0">flask/testsuite/helpers.py</data>
+  <data key="d1">412</data>
+</node>
+<node id="flask.testsuite.regression">
+  <data key="d0">flask/testsuite/regression.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="flask.testsuite.signals">
+  <data key="d0">flask/testsuite/signals.py</data>
+  <data key="d1">103</data>
+</node>
+<node id="flask.testsuite.subclassing">
+  <data key="d0">flask/testsuite/subclassing.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="flask.testsuite.templating">
+  <data key="d0">flask/testsuite/templating.py</data>
+  <data key="d1">203</data>
+</node>
+<node id="flask.testsuite.testing">
+  <data key="d0">flask/testsuite/testing.py</data>
+  <data key="d1">204</data>
+</node>
+<node id="flask.testsuite.views">
+  <data key="d0">flask/testsuite/views.py</data>
+  <data key="d1">152</data>
+</node>
+<node id="flask.testsuite">
+  <data key="d0">flask/testsuite/__init__.py</data>
+  <data key="d1">221</data>
+</node>
+<node id="flask.testsuite.test_apps.config_module_app">
+  <data key="d0">flask/testsuite/test_apps/config_module_app.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="flask.testsuite.test_apps.flask_newext_simple">
+  <data key="d0">flask/testsuite/test_apps/flask_newext_simple.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="flask.testsuite.test_apps.importerror">
+  <data key="d0">flask/testsuite/test_apps/importerror.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="flask.testsuite.test_apps.main_app">
+  <data key="d0">flask/testsuite/test_apps/main_app.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="flask.testsuite.test_apps.blueprintapp">
+  <data key="d0">flask/testsuite/test_apps/blueprintapp/__init__.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="flask.testsuite.test_apps.blueprintapp.apps">
+  <data key="d0">flask/testsuite/test_apps/blueprintapp/apps/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="flask.testsuite.test_apps.blueprintapp.apps.admin">
+  <data key="d0">flask/testsuite/test_apps/blueprintapp/apps/admin/__init__.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="flask.testsuite.test_apps.blueprintapp.apps.frontend">
+  <data key="d0">flask/testsuite/test_apps/blueprintapp/apps/frontend/__init__.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="flask.testsuite.test_apps.config_package_app">
+  <data key="d0">flask/testsuite/test_apps/config_package_app/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="flask.testsuite.test_apps.flaskext.oldext_simple">
+  <data key="d0">flask/testsuite/test_apps/flaskext/oldext_simple.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="flask.testsuite.test_apps.flaskext">
+  <data key="d0">flask/testsuite/test_apps/flaskext/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="flask.testsuite.test_apps.flaskext.oldext_package.submodule">
+  <data key="d0">flask/testsuite/test_apps/flaskext/oldext_package/submodule.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="flask.testsuite.test_apps.flaskext.oldext_package">
+  <data key="d0">flask/testsuite/test_apps/flaskext/oldext_package/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="flask.testsuite.test_apps.flask_broken.b">
+  <data key="d0">flask/testsuite/test_apps/flask_broken/b.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="flask.testsuite.test_apps.flask_broken">
+  <data key="d0">flask/testsuite/test_apps/flask_broken/__init__.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="flask.testsuite.test_apps.flask_newext_package.submodule">
+  <data key="d0">flask/testsuite/test_apps/flask_newext_package/submodule.py</data>
+  <data key="d1">2</data>
+</node>
+<node id="flask.testsuite.test_apps.flask_newext_package">
+  <data key="d0">flask/testsuite/test_apps/flask_newext_package/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<node id="flask.testsuite.test_apps.lib.python2.5.site-packages.site_app">
+  <data key="d0">flask/testsuite/test_apps/lib/python2.5/site-packages/site_app.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="flask.testsuite.test_apps.lib.python2.5.site-packages.site_package">
+  <data key="d0">flask/testsuite/test_apps/lib/python2.5/site-packages/site_package/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="flask.testsuite.test_apps.moduleapp">
+  <data key="d0">flask/testsuite/test_apps/moduleapp/__init__.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="flask.testsuite.test_apps.moduleapp.apps">
+  <data key="d0">flask/testsuite/test_apps/moduleapp/apps/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="flask.testsuite.test_apps.moduleapp.apps.admin">
+  <data key="d0">flask/testsuite/test_apps/moduleapp/apps/admin/__init__.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="flask.testsuite.test_apps.moduleapp.apps.frontend">
+  <data key="d0">flask/testsuite/test_apps/moduleapp/apps/frontend/__init__.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="flask.testsuite.test_apps.path.installed_package">
+  <data key="d0">flask/testsuite/test_apps/path/installed_package/__init__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="flask.testsuite.test_apps.subdomaintestmodule">
+  <data key="d0">flask/testsuite/test_apps/subdomaintestmodule/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="scripts.flask-07-upgrade">
+  <data key="d0">scripts/flask-07-upgrade.py</data>
+  <data key="d1">299</data>
+</node>
+<node id="scripts.flaskext_compat">
+  <data key="d0">scripts/flaskext_compat.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="scripts.flaskext_test">
+  <data key="d0">scripts/flaskext_test.py</data>
+  <data key="d1">311</data>
+</node>
+<node id="scripts.make-release">
+  <data key="d0">scripts/make-release.py</data>
+  <data key="d1">151</data>
+</node>
+<node id="scripts.testproj.test">
+  <data key="d0">scripts/testproj/test.py</data>
+  <data key="d1">46</data>
+</node>
+<edge source="run-tests" target="flask.testsuite"/>
+<edge source="examples.flaskr.flaskr" target="flask"/>
+<edge source="examples.flaskr.flaskr" target="flask.session"/>
+<edge source="examples.jqueryexample.jqueryexample" target="flask"/>
+<edge source="examples.minitwit.minitwit" target="flask"/>
+<edge source="examples.minitwit.minitwit" target="flask.session"/>
+<edge source="flask.blueprints" target="flask.helpers"/>
+<edge source="flask.exceptions" target="flask.helpers"/>
+<edge source="flask.helpers" target="flask.globals"/>
+<edge source="flask.module" target="flask.blueprints"/>
+<edge source="flask.session" target="flask.sessions"/>
+<edge source="flask.templating" target="flask.signals"/>
+<edge source="flask.templating" target="flask.globals"/>
+<edge source="flask.templating" target="flask.module"/>
+<edge source="flask.testing" target="flask"/>
+<edge source="flask.views" target="flask.globals"/>
+<edge source="flask.testsuite.appctx" target="flask"/>
+<edge source="flask.testsuite.appctx" target="flask.testsuite"/>
+<edge source="flask.testsuite.deprecations" target="flask.testsuite"/>
+<edge source="flask.testsuite.deprecations" target="flask"/>
+<edge source="flask.testsuite.examples" target="flask.testsuite"/>
+<edge source="flask.testsuite.ext" target="flask.testsuite"/>
+<edge source="flask.testsuite.ext" target="flask.ext"/>
+<edge source="flask.testsuite.ext" target="flask"/>
+<edge source="flask.testsuite.helpers" target="flask.testsuite"/>
+<edge source="flask.testsuite.helpers" target="flask"/>
+<edge source="flask.testsuite.helpers" target="flask.views"/>
+<edge source="flask.testsuite.regression" target="flask"/>
+<edge source="flask.testsuite.regression" target="flask.testsuite"/>
+<edge source="flask.testsuite.signals" target="flask"/>
+<edge source="flask.testsuite.signals" target="flask.testsuite"/>
+<edge source="flask.testsuite.subclassing" target="flask"/>
+<edge source="flask.testsuite.subclassing" target="flask.testsuite"/>
+<edge source="flask.testsuite.templating" target="flask"/>
+<edge source="flask.testsuite.templating" target="flask.testsuite"/>
+<edge source="flask.testsuite.views" target="flask.views"/>
+<edge source="flask.testsuite.views" target="flask"/>
+<edge source="flask.testsuite.views" target="flask.testsuite"/>
+<edge source="flask.testsuite.test_apps.config_module_app" target="flask"/>
+<edge source="flask.testsuite.test_apps.main_app" target="flask"/>
+<edge source="flask.testsuite.test_apps.blueprintapp" target="flask"/>
+<edge source="flask.testsuite.test_apps.blueprintapp.apps.admin" target="flask"/>
+<edge source="flask.testsuite.test_apps.blueprintapp.apps.frontend" target="flask"/>
+<edge source="flask.testsuite.test_apps.config_package_app" target="flask"/>
+<edge source="flask.testsuite.test_apps.lib.python2.5.site-packages.site_app" target="flask"/>
+<edge source="flask.testsuite.test_apps.lib.python2.5.site-packages.site_package" target="flask"/>
+<edge source="flask.testsuite.test_apps.moduleapp" target="flask"/>
+<edge source="flask.testsuite.test_apps.moduleapp.apps.admin" target="flask"/>
+<edge source="flask.testsuite.test_apps.moduleapp.apps.frontend" target="flask"/>
+<edge source="flask.testsuite.test_apps.path.installed_package" target="flask"/>
+<edge source="flask.testsuite.test_apps.subdomaintestmodule" target="flask"/>
+<edge source="scripts.testproj.test" target="flask"/>
+</graph></graphml>

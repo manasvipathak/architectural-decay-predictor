@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="ez_setup">
+  <data key="d0">ez_setup.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="jdebug">
+  <data key="d0">jdebug.py</data>
+  <data key="d1">52</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">90</data>
+</node>
+<node id="docs.generate">
+  <data key="d0">docs/generate.py</data>
+  <data key="d1">299</data>
+</node>
+<node id="jinja.constants">
+  <data key="d0">jinja/constants.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="jinja.datastructure">
+  <data key="d0">jinja/datastructure.py</data>
+  <data key="d1">604</data>
+</node>
+<node id="jinja.defaults">
+  <data key="d0">jinja/defaults.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="jinja.environment">
+  <data key="d0">jinja/environment.py</data>
+  <data key="d1">352</data>
+</node>
+<node id="jinja.exceptions">
+  <data key="d0">jinja/exceptions.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="jinja.filters">
+  <data key="d0">jinja/filters.py</data>
+  <data key="d1">882</data>
+</node>
+<node id="jinja.lexer">
+  <data key="d0">jinja/lexer.py</data>
+  <data key="d1">372</data>
+</node>
+<node id="jinja.loaders">
+  <data key="d0">jinja/loaders.py</data>
+  <data key="d1">518</data>
+</node>
+<node id="jinja.nodes">
+  <data key="d0">jinja/nodes.py</data>
+  <data key="d1">421</data>
+</node>
+<node id="jinja.parser">
+  <data key="d0">jinja/parser.py</data>
+  <data key="d1">829</data>
+</node>
+<node id="jinja.plugin">
+  <data key="d0">jinja/plugin.py</data>
+  <data key="d1">161</data>
+</node>
+<node id="jinja.tests">
+  <data key="d0">jinja/tests.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="jinja.utils">
+  <data key="d0">jinja/utils.py</data>
+  <data key="d1">675</data>
+</node>
+<node id="jinja._native">
+  <data key="d0">jinja/_native.py</data>
+  <data key="d1">106</data>
+</node>
+<node id="jinja">
+  <data key="d0">jinja/__init__.py</data>
+  <data key="d1">70</data>
+</node>
+<node id="jinja.translators.python">
+  <data key="d0">jinja/translators/python.py</data>
+  <data key="d1">1228</data>
+</node>
+<node id="jinja.translators">
+  <data key="d0">jinja/translators/__init__.py</data>
+  <data key="d1">29</data>
+</node>
+<edge source="jinja.datastructure" target="jinja.exceptions"/>
+<edge source="jinja.datastructure" target="jinja._native"/>
+<edge source="jinja.datastructure" target="jinja"/>
+<edge source="jinja.defaults" target="jinja.utils"/>
+<edge source="jinja.defaults" target="jinja.filters"/>
+<edge source="jinja.defaults" target="jinja.tests"/>
+<edge source="jinja.filters" target="jinja.datastructure"/>
+<edge source="jinja.filters" target="jinja.utils"/>
+<edge source="jinja.filters" target="jinja.exceptions"/>
+<edge source="jinja.plugin" target="jinja.exceptions"/>
+<edge source="jinja.plugin" target="jinja.loaders"/>
+<edge source="jinja.plugin" target="jinja.environment"/>
+<edge source="jinja._native" target="jinja.datastructure"/>
+<edge source="jinja" target="jinja.plugin"/>
+<edge source="jinja" target="jinja.utils"/>
+<edge source="jinja" target="jinja.datastructure"/>
+<edge source="jinja" target="jinja.loaders"/>
+<edge source="jinja" target="jinja.environment"/>
+</graph></graphml>

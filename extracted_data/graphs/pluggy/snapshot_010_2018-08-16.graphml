@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">74</data>
+</node>
+<node id="docs.examples.toy-example">
+  <data key="d0">docs/examples/toy-example.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="docs.examples.eggsample.setup">
+  <data key="d0">docs/examples/eggsample/setup.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.hookspecs">
+  <data key="d0">docs/examples/eggsample/eggsample/hookspecs.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.host">
+  <data key="d0">docs/examples/eggsample/eggsample/host.py</data>
+  <data key="d1">57</data>
+</node>
+<node id="docs.examples.eggsample.eggsample.lib">
+  <data key="d0">docs/examples/eggsample/eggsample/lib.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.eggsample.eggsample">
+  <data key="d0">docs/examples/eggsample/eggsample/__init__.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="docs.examples.eggsample-spam.eggsample_spam">
+  <data key="d0">docs/examples/eggsample-spam/eggsample_spam.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.eggsample-spam.setup">
+  <data key="d0">docs/examples/eggsample-spam/setup.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="pluggy.callers">
+  <data key="d0">pluggy/callers.py</data>
+  <data key="d1">208</data>
+</node>
+<node id="pluggy.hooks">
+  <data key="d0">pluggy/hooks.py</data>
+  <data key="d1">353</data>
+</node>
+<node id="pluggy.manager">
+  <data key="d0">pluggy/manager.py</data>
+  <data key="d1">355</data>
+</node>
+<node id="pluggy._tracing">
+  <data key="d0">pluggy/_tracing.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="pluggy">
+  <data key="d0">pluggy/__init__.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="scripts.release">
+  <data key="d0">scripts/release.py</data>
+  <data key="d1">69</data>
+</node>
+<node id="testing.benchmark">
+  <data key="d0">testing/benchmark.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="testing.conftest">
+  <data key="d0">testing/conftest.py</data>
+  <data key="d1">26</data>
+</node>
+<edge source="docs.examples.toy-example" target="pluggy"/>
+<edge source="docs.examples.eggsample.eggsample.hookspecs" target="pluggy"/>
+<edge source="docs.examples.eggsample.eggsample.host" target="pluggy"/>
+<edge source="docs.examples.eggsample.eggsample" target="pluggy"/>
+<edge source="pluggy.hooks" target="pluggy.callers"/>
+<edge source="pluggy.manager" target="pluggy.hooks"/>
+<edge source="pluggy.manager" target="pluggy._tracing"/>
+<edge source="pluggy.manager" target="pluggy"/>
+<edge source="pluggy._tracing" target="pluggy.callers"/>
+<edge source="testing.benchmark" target="pluggy.hooks"/>
+<edge source="testing.benchmark" target="pluggy"/>
+<edge source="testing.benchmark" target="pluggy.callers"/>
+<edge source="testing.conftest" target="pluggy"/>
+</graph></graphml>

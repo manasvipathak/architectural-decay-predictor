@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="noxfile">
+  <data key="d0">noxfile.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">76</data>
+</node>
+<node id="httpx.api">
+  <data key="d0">httpx/api.py</data>
+  <data key="d1">289</data>
+</node>
+<node id="httpx.client">
+  <data key="d0">httpx/client.py</data>
+  <data key="d1">1068</data>
+</node>
+<node id="httpx.config">
+  <data key="d0">httpx/config.py</data>
+  <data key="d1">353</data>
+</node>
+<node id="httpx.decoders">
+  <data key="d0">httpx/decoders.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="httpx.exceptions">
+  <data key="d0">httpx/exceptions.py</data>
+  <data key="d1">156</data>
+</node>
+<node id="httpx.models">
+  <data key="d0">httpx/models.py</data>
+  <data key="d1">1323</data>
+</node>
+<node id="httpx.multipart">
+  <data key="d0">httpx/multipart.py</data>
+  <data key="d1">122</data>
+</node>
+<node id="httpx.status_codes">
+  <data key="d0">httpx/status_codes.py</data>
+  <data key="d1">135</data>
+</node>
+<node id="httpx.utils">
+  <data key="d0">httpx/utils.py</data>
+  <data key="d1">370</data>
+</node>
+<node id="httpx">
+  <data key="d0">httpx/__init__.py</data>
+  <data key="d1">145</data>
+</node>
+<node id="httpx.__version__">
+  <data key="d0">httpx/__version__.py</data>
+  <data key="d1">3</data>
+</node>
+<node id="httpx.concurrency.asyncio">
+  <data key="d0">httpx/concurrency/asyncio.py</data>
+  <data key="d1">294</data>
+</node>
+<node id="httpx.concurrency.base">
+  <data key="d0">httpx/concurrency/base.py</data>
+  <data key="d1">196</data>
+</node>
+<node id="httpx.concurrency.trio">
+  <data key="d0">httpx/concurrency/trio.py</data>
+  <data key="d1">252</data>
+</node>
+<node id="httpx.concurrency">
+  <data key="d0">httpx/concurrency/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="httpx.dispatch.asgi">
+  <data key="d0">httpx/dispatch/asgi.py</data>
+  <data key="d1">198</data>
+</node>
+<node id="httpx.dispatch.base">
+  <data key="d0">httpx/dispatch/base.py</data>
+  <data key="d1">111</data>
+</node>
+<node id="httpx.dispatch.connection">
+  <data key="d0">httpx/dispatch/connection.py</data>
+  <data key="d1">139</data>
+</node>
+<node id="httpx.dispatch.connection_pool">
+  <data key="d0">httpx/dispatch/connection_pool.py</data>
+  <data key="d1">186</data>
+</node>
+<node id="httpx.dispatch.http11">
+  <data key="d0">httpx/dispatch/http11.py</data>
+  <data key="d1">208</data>
+</node>
+<node id="httpx.dispatch.http2">
+  <data key="d0">httpx/dispatch/http2.py</data>
+  <data key="d1">251</data>
+</node>
+<node id="httpx.dispatch.proxy_http">
+  <data key="d0">httpx/dispatch/proxy_http.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="httpx.dispatch.threaded">
+  <data key="d0">httpx/dispatch/threaded.py</data>
+  <data key="d1">97</data>
+</node>
+<node id="httpx.dispatch.wsgi">
+  <data key="d0">httpx/dispatch/wsgi.py</data>
+  <data key="d1">164</data>
+</node>
+<node id="httpx.dispatch">
+  <data key="d0">httpx/dispatch/__init__.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="httpx.middleware.base">
+  <data key="d0">httpx/middleware/base.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="httpx.middleware.basic_auth">
+  <data key="d0">httpx/middleware/basic_auth.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="httpx.middleware.custom_auth">
+  <data key="d0">httpx/middleware/custom_auth.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="httpx.middleware.digest_auth">
+  <data key="d0">httpx/middleware/digest_auth.py</data>
+  <data key="d1">181</data>
+</node>
+<node id="httpx.middleware.redirect">
+  <data key="d0">httpx/middleware/redirect.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="httpx.middleware">
+  <data key="d0">httpx/middleware/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="tools.httpxprof.setup">
+  <data key="d0">tools/httpxprof/setup.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="tools.httpxprof.httpxprof.config">
+  <data key="d0">tools/httpxprof/httpxprof/config.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="tools.httpxprof.httpxprof.main">
+  <data key="d0">tools/httpxprof/httpxprof/main.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="tools.httpxprof.httpxprof.utils">
+  <data key="d0">tools/httpxprof/httpxprof/utils.py</data>
+  <data key="d1">49</data>
+</node>
+<node id="tools.httpxprof.httpxprof">
+  <data key="d0">tools/httpxprof/httpxprof/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="tools.httpxprof.httpxprof.__main__">
+  <data key="d0">tools/httpxprof/httpxprof/__main__.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="tools.httpxprof.httpxprof.scripts.async">
+  <data key="d0">tools/httpxprof/httpxprof/scripts/async.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="tools.httpxprof.httpxprof.scripts.sync">
+  <data key="d0">tools/httpxprof/httpxprof/scripts/sync.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="tools.httpxprof.httpxprof.scripts">
+  <data key="d0">tools/httpxprof/httpxprof/scripts/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<edge source="httpx.api" target="httpx.models"/>
+<edge source="httpx.api" target="httpx.client"/>
+<edge source="httpx.api" target="httpx.config"/>
+<edge source="httpx.client" target="httpx.exceptions"/>
+<edge source="httpx.client" target="httpx.dispatch.asgi"/>
+<edge source="httpx.client" target="httpx.models"/>
+<edge source="httpx.client" target="httpx.utils"/>
+<edge source="httpx.client" target="httpx.config"/>
+<edge source="httpx.client" target="httpx.concurrency.asyncio"/>
+<edge source="httpx.client" target="httpx.dispatch.base"/>
+<edge source="httpx.client" target="httpx.concurrency.base"/>
+<edge source="httpx.client" target="httpx.middleware.base"/>
+<edge source="httpx.client" target="httpx.dispatch.proxy_http"/>
+<edge source="httpx.client" target="httpx.middleware.custom_auth"/>
+<edge source="httpx.client" target="httpx.dispatch.wsgi"/>
+<edge source="httpx.client" target="httpx.dispatch.connection_pool"/>
+<edge source="httpx.client" target="httpx.middleware.redirect"/>
+<edge source="httpx.client" target="httpx.middleware.basic_auth"/>
+<edge source="httpx.client" target="httpx.dispatch.threaded"/>
+<edge source="httpx.config" target="httpx.utils"/>
+<edge source="httpx.config" target="httpx.__version__"/>
+<edge source="httpx.decoders" target="httpx.exceptions"/>
+<edge source="httpx.exceptions" target="httpx.models"/>
+<edge source="httpx.models" target="httpx.exceptions"/>
+<edge source="httpx.models" target="httpx.utils"/>
+<edge source="httpx.models" target="httpx.config"/>
+<edge source="httpx.models" target="httpx.dispatch.base"/>
+<edge source="httpx.models" target="httpx.middleware.base"/>
+<edge source="httpx.models" target="httpx.status_codes"/>
+<edge source="httpx.models" target="httpx.multipart"/>
+<edge source="httpx.models" target="httpx.decoders"/>
+<edge source="httpx.utils" target="httpx.models"/>
+<edge source="httpx.concurrency.asyncio" target="httpx.exceptions"/>
+<edge source="httpx.concurrency.asyncio" target="httpx.config"/>
+<edge source="httpx.concurrency.asyncio" target="httpx.concurrency.base"/>
+<edge source="httpx.concurrency.base" target="httpx.config"/>
+<edge source="httpx.concurrency.trio" target="httpx.exceptions"/>
+<edge source="httpx.concurrency.trio" target="httpx.config"/>
+<edge source="httpx.concurrency.trio" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.asgi" target="httpx.models"/>
+<edge source="httpx.dispatch.asgi" target="httpx.utils"/>
+<edge source="httpx.dispatch.asgi" target="httpx.dispatch.base"/>
+<edge source="httpx.dispatch.asgi" target="httpx.concurrency.asyncio"/>
+<edge source="httpx.dispatch.asgi" target="httpx.config"/>
+<edge source="httpx.dispatch.asgi" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.base" target="httpx.models"/>
+<edge source="httpx.dispatch.base" target="httpx.config"/>
+<edge source="httpx.dispatch.connection" target="httpx.config"/>
+<edge source="httpx.dispatch.connection" target="httpx.models"/>
+<edge source="httpx.dispatch.connection" target="httpx.concurrency.asyncio"/>
+<edge source="httpx.dispatch.connection" target="httpx.dispatch.base"/>
+<edge source="httpx.dispatch.connection" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.connection" target="httpx.utils"/>
+<edge source="httpx.dispatch.connection" target="httpx.dispatch.http2"/>
+<edge source="httpx.dispatch.connection" target="httpx.dispatch.http11"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.models"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.config"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.concurrency.asyncio"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.dispatch.base"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.utils"/>
+<edge source="httpx.dispatch.connection_pool" target="httpx.dispatch.connection"/>
+<edge source="httpx.dispatch.http11" target="httpx.models"/>
+<edge source="httpx.dispatch.http11" target="httpx.utils"/>
+<edge source="httpx.dispatch.http11" target="httpx.config"/>
+<edge source="httpx.dispatch.http11" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.http2" target="httpx.exceptions"/>
+<edge source="httpx.dispatch.http2" target="httpx.models"/>
+<edge source="httpx.dispatch.http2" target="httpx.config"/>
+<edge source="httpx.dispatch.http2" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.http2" target="httpx.utils"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.config"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.exceptions"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.models"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.middleware.basic_auth"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.utils"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.dispatch.http2"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.dispatch.connection"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.dispatch.connection_pool"/>
+<edge source="httpx.dispatch.proxy_http" target="httpx.dispatch.http11"/>
+<edge source="httpx.dispatch.threaded" target="httpx.models"/>
+<edge source="httpx.dispatch.threaded" target="httpx.dispatch.base"/>
+<edge source="httpx.dispatch.threaded" target="httpx.config"/>
+<edge source="httpx.dispatch.threaded" target="httpx.concurrency.base"/>
+<edge source="httpx.dispatch.wsgi" target="httpx.dispatch.base"/>
+<edge source="httpx.dispatch.wsgi" target="httpx.config"/>
+<edge source="httpx.dispatch.wsgi" target="httpx.models"/>
+<edge source="httpx.dispatch" target="httpx"/>
+<edge source="httpx.middleware.base" target="httpx.models"/>
+<edge source="httpx.middleware.basic_auth" target="httpx.models"/>
+<edge source="httpx.middleware.basic_auth" target="httpx.utils"/>
+<edge source="httpx.middleware.basic_auth" target="httpx.middleware.base"/>
+<edge source="httpx.middleware.custom_auth" target="httpx.models"/>
+<edge source="httpx.middleware.custom_auth" target="httpx.middleware.base"/>
+<edge source="httpx.middleware.digest_auth" target="httpx.exceptions"/>
+<edge source="httpx.middleware.digest_auth" target="httpx.models"/>
+<edge source="httpx.middleware.digest_auth" target="httpx.utils"/>
+<edge source="httpx.middleware.digest_auth" target="httpx.middleware.base"/>
+<edge source="httpx.middleware.redirect" target="httpx.exceptions"/>
+<edge source="httpx.middleware.redirect" target="httpx.models"/>
+<edge source="httpx.middleware.redirect" target="httpx.status_codes"/>
+<edge source="httpx.middleware.redirect" target="httpx.config"/>
+<edge source="httpx.middleware.redirect" target="httpx.middleware.base"/>
+<edge source="tools.httpxprof.httpxprof.main" target="tools.httpxprof.httpxprof.config"/>
+<edge source="tools.httpxprof.httpxprof.main" target="tools.httpxprof.httpxprof.utils"/>
+<edge source="tools.httpxprof.httpxprof.__main__" target="tools.httpxprof.httpxprof"/>
+<edge source="tools.httpxprof.httpxprof.scripts.async" target="httpx"/>
+<edge source="tools.httpxprof.httpxprof.scripts.sync" target="httpx"/>
+</graph></graphml>

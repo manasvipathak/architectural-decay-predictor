@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">84</data>
+</node>
+<node id="docs.conf">
+  <data key="d0">docs/conf.py</data>
+  <data key="d1">271</data>
+</node>
+<node id="docs.flaskdocext">
+  <data key="d0">docs/flaskdocext.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.flaskext">
+  <data key="d0">docs/flaskext.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="examples.blueprintexample.blueprintexample">
+  <data key="d0">examples/blueprintexample/blueprintexample.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="examples.blueprintexample.simple_page.simple_page">
+  <data key="d0">examples/blueprintexample/simple_page/simple_page.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="examples.blueprintexample.simple_page">
+  <data key="d0">examples/blueprintexample/simple_page/__init__.py</data>
+  <data key="d1">0</data>
+</node>
+<node id="examples.flaskr.flaskr">
+  <data key="d0">examples/flaskr/flaskr.py</data>
+  <data key="d1">110</data>
+</node>
+<node id="examples.jqueryexample.jqueryexample">
+  <data key="d0">examples/jqueryexample/jqueryexample.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="examples.minitwit.minitwit">
+  <data key="d0">examples/minitwit/minitwit.py</data>
+  <data key="d1">256</data>
+</node>
+<node id="examples.persona.persona">
+  <data key="d0">examples/persona/persona.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="flask.app">
+  <data key="d0">flask/app.py</data>
+  <data key="d1">1907</data>
+</node>
+<node id="flask.blueprints">
+  <data key="d0">flask/blueprints.py</data>
+  <data key="d1">414</data>
+</node>
+<node id="flask.cli">
+  <data key="d0">flask/cli.py</data>
+  <data key="d1">492</data>
+</node>
+<node id="flask.config">
+  <data key="d0">flask/config.py</data>
+  <data key="d1">253</data>
+</node>
+<node id="flask.ctx">
+  <data key="d0">flask/ctx.py</data>
+  <data key="d1">395</data>
+</node>
+<node id="flask.debughelpers">
+  <data key="d0">flask/debughelpers.py</data>
+  <data key="d1">155</data>
+</node>
+<node id="flask.exthook">
+  <data key="d0">flask/exthook.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="flask.globals">
+  <data key="d0">flask/globals.py</data>
+  <data key="d1">61</data>
+</node>
+<node id="flask.helpers">
+  <data key="d0">flask/helpers.py</data>
+  <data key="d1">903</data>
+</node>
+<node id="flask.json">
+  <data key="d0">flask/json.py</data>
+  <data key="d1">250</data>
+</node>
+<node id="flask.logging">
+  <data key="d0">flask/logging.py</data>
+  <data key="d1">90</data>
+</node>
+<node id="flask.sessions">
+  <data key="d0">flask/sessions.py</data>
+  <data key="d1">365</data>
+</node>
+<node id="flask.signals">
+  <data key="d0">flask/signals.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="flask.templating">
+  <data key="d0">flask/templating.py</data>
+  <data key="d1">138</data>
+</node>
+<node id="flask.testing">
+  <data key="d0">flask/testing.py</data>
+  <data key="d1">128</data>
+</node>
+<node id="flask.views">
+  <data key="d0">flask/views.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="flask.wrappers">
+  <data key="d0">flask/wrappers.py</data>
+  <data key="d1">201</data>
+</node>
+<node id="flask._compat">
+  <data key="d0">flask/_compat.py</data>
+  <data key="d1">97</data>
+</node>
+<node id="flask">
+  <data key="d0">flask/__init__.py</data>
+  <data key="d1">49</data>
+</node>
+<node id="flask.__main__">
+  <data key="d0">flask/__main__.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="flask.ext">
+  <data key="d0">flask/ext/__init__.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="scripts.flask-07-upgrade">
+  <data key="d0">scripts/flask-07-upgrade.py</data>
+  <data key="d1">297</data>
+</node>
+<node id="scripts.flaskext_compat">
+  <data key="d0">scripts/flaskext_compat.py</data>
+  <data key="d1">125</data>
+</node>
+<node id="scripts.flaskext_tester">
+  <data key="d0">scripts/flaskext_tester.py</data>
+  <data key="d1">309</data>
+</node>
+<node id="scripts.make-release">
+  <data key="d0">scripts/make-release.py</data>
+  <data key="d1">152</data>
+</node>
+<edge source="examples.blueprintexample.blueprintexample" target="flask"/>
+<edge source="examples.blueprintexample.simple_page.simple_page" target="flask"/>
+<edge source="examples.flaskr.flaskr" target="flask"/>
+<edge source="examples.jqueryexample.jqueryexample" target="flask"/>
+<edge source="examples.minitwit.minitwit" target="flask"/>
+<edge source="examples.persona.persona" target="flask"/>
+<edge source="flask.app" target="flask.cli"/>
+<edge source="flask.app" target="flask.sessions"/>
+<edge source="flask.app" target="flask.ctx"/>
+<edge source="flask.app" target="flask.signals"/>
+<edge source="flask.app" target="flask._compat"/>
+<edge source="flask.app" target="flask.templating"/>
+<edge source="flask.app" target="flask.config"/>
+<edge source="flask.app" target="flask.globals"/>
+<edge source="flask.app" target="flask.helpers"/>
+<edge source="flask.app" target="flask"/>
+<edge source="flask.app" target="flask.testing"/>
+<edge source="flask.app" target="flask.json"/>
+<edge source="flask.app" target="flask.wrappers"/>
+<edge source="flask.app" target="flask.debughelpers"/>
+<edge source="flask.app" target="flask.logging"/>
+<edge source="flask.blueprints" target="flask.helpers"/>
+<edge source="flask.cli" target="flask._compat"/>
+<edge source="flask.cli" target="flask"/>
+<edge source="flask.cli" target="flask.globals"/>
+<edge source="flask.config" target="flask._compat"/>
+<edge source="flask.config" target="flask"/>
+<edge source="flask.config" target="flask.json"/>
+<edge source="flask.ctx" target="flask.signals"/>
+<edge source="flask.ctx" target="flask._compat"/>
+<edge source="flask.ctx" target="flask.globals"/>
+<edge source="flask.debughelpers" target="flask.app"/>
+<edge source="flask.debughelpers" target="flask._compat"/>
+<edge source="flask.debughelpers" target="flask.blueprints"/>
+<edge source="flask.debughelpers" target="flask.globals"/>
+<edge source="flask.exthook" target="flask._compat"/>
+<edge source="flask.helpers" target="flask._compat"/>
+<edge source="flask.helpers" target="flask.signals"/>
+<edge source="flask.helpers" target="flask.globals"/>
+<edge source="flask.json" target="flask._compat"/>
+<edge source="flask.json" target="flask.globals"/>
+<edge source="flask.logging" target="flask.globals"/>
+<edge source="flask.sessions" target="flask._compat"/>
+<edge source="flask.sessions" target="flask"/>
+<edge source="flask.sessions" target="flask.debughelpers"/>
+<edge source="flask.sessions" target="flask.json"/>
+<edge source="flask.templating" target="flask.signals"/>
+<edge source="flask.templating" target="flask.globals"/>
+<edge source="flask.templating" target="flask.debughelpers"/>
+<edge source="flask.testing" target="flask"/>
+<edge source="flask.views" target="flask._compat"/>
+<edge source="flask.views" target="flask.globals"/>
+<edge source="flask.wrappers" target="flask"/>
+<edge source="flask.wrappers" target="flask.debughelpers"/>
+<edge source="flask.wrappers" target="flask.json"/>
+<edge source="flask.wrappers" target="flask.globals"/>
+<edge source="flask.__main__" target="flask.cli"/>
+</graph></graphml>

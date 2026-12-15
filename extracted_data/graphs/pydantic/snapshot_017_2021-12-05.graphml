@@ -1,0 +1,961 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">142</data>
+</node>
+<node id="benchmarks.profile">
+  <data key="d0">benchmarks/profile.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="benchmarks.run">
+  <data key="d0">benchmarks/run.py</data>
+  <data key="d1">294</data>
+</node>
+<node id="changes.make_history">
+  <data key="d0">changes/make_history.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="docs.build.exec_examples">
+  <data key="d0">docs/build/exec_examples.py</data>
+  <data key="d1">255</data>
+</node>
+<node id="docs.build.main">
+  <data key="d0">docs/build/main.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs.build.schema_mapping">
+  <data key="d0">docs/build/schema_mapping.py</data>
+  <data key="d1">548</data>
+</node>
+<node id="docs.examples.annotated_types_named_tuple">
+  <data key="d0">docs/examples/annotated_types_named_tuple.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.annotated_types_typed_dict">
+  <data key="d0">docs/examples/annotated_types_typed_dict.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="docs.examples.dataclasses_arbitrary_types_allowed">
+  <data key="d0">docs/examples/dataclasses_arbitrary_types_allowed.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs.examples.dataclasses_default_schema">
+  <data key="d0">docs/examples/dataclasses_default_schema.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.dataclasses_initvars">
+  <data key="d0">docs/examples/dataclasses_initvars.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="docs.examples.dataclasses_json_dumps">
+  <data key="d0">docs/examples/dataclasses_json_dumps.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.dataclasses_main">
+  <data key="d0">docs/examples/dataclasses_main.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.examples.dataclasses_nested">
+  <data key="d0">docs/examples/dataclasses_nested.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.dataclasses_post_init_post_parse">
+  <data key="d0">docs/examples/dataclasses_post_init_post_parse.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.dataclasses_stdlib_inheritance">
+  <data key="d0">docs/examples/dataclasses_stdlib_inheritance.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs.examples.dataclasses_stdlib_to_pydantic">
+  <data key="d0">docs/examples/dataclasses_stdlib_to_pydantic.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="docs.examples.dataclasses_stdlib_with_basemodel">
+  <data key="d0">docs/examples/dataclasses_stdlib_with_basemodel.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs.examples.devtools_main">
+  <data key="d0">docs/examples/devtools_main.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs.examples.exporting_models_copy">
+  <data key="d0">docs/examples/exporting_models_copy.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.exporting_models_dict">
+  <data key="d0">docs/examples/exporting_models_dict.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.exporting_models_exclude1">
+  <data key="d0">docs/examples/exporting_models_exclude1.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs.examples.exporting_models_exclude2">
+  <data key="d0">docs/examples/exporting_models_exclude2.py</data>
+  <data key="d1">73</data>
+</node>
+<node id="docs.examples.exporting_models_exclude3">
+  <data key="d0">docs/examples/exporting_models_exclude3.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs.examples.exporting_models_exclude4">
+  <data key="d0">docs/examples/exporting_models_exclude4.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.exporting_models_exclude5">
+  <data key="d0">docs/examples/exporting_models_exclude5.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.exporting_models_iterate">
+  <data key="d0">docs/examples/exporting_models_iterate.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.exporting_models_json">
+  <data key="d0">docs/examples/exporting_models_json.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.exporting_models_json_encoders">
+  <data key="d0">docs/examples/exporting_models_json_encoders.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.exporting_models_json_encoders_merge">
+  <data key="d0">docs/examples/exporting_models_json_encoders_merge.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.examples.exporting_models_json_subclass">
+  <data key="d0">docs/examples/exporting_models_json_subclass.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs.examples.exporting_models_orjson">
+  <data key="d0">docs/examples/exporting_models_orjson.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.exporting_models_pickle">
+  <data key="d0">docs/examples/exporting_models_pickle.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.exporting_models_ujson">
+  <data key="d0">docs/examples/exporting_models_ujson.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.generate_models_person_model">
+  <data key="d0">docs/examples/generate_models_person_model.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.hypothesis_property_based_test">
+  <data key="d0">docs/examples/hypothesis_property_based_test.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.examples.index_error">
+  <data key="d0">docs/examples/index_error.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.index_main">
+  <data key="d0">docs/examples/index_main.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.models_abc">
+  <data key="d0">docs/examples/models_abc.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.examples.models_construct">
+  <data key="d0">docs/examples/models_construct.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs.examples.models_custom_root_access">
+  <data key="d0">docs/examples/models_custom_root_access.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.models_custom_root_field">
+  <data key="d0">docs/examples/models_custom_root_field.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.models_custom_root_field_parse_obj">
+  <data key="d0">docs/examples/models_custom_root_field_parse_obj.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.models_data_conversion">
+  <data key="d0">docs/examples/models_data_conversion.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.models_default_factory">
+  <data key="d0">docs/examples/models_default_factory.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.models_dynamic_creation">
+  <data key="d0">docs/examples/models_dynamic_creation.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.examples.models_dynamic_inheritance">
+  <data key="d0">docs/examples/models_dynamic_inheritance.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.models_dynamic_validators">
+  <data key="d0">docs/examples/models_dynamic_validators.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.models_errors1">
+  <data key="d0">docs/examples/models_errors1.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs.examples.models_errors2">
+  <data key="d0">docs/examples/models_errors2.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.models_errors3">
+  <data key="d0">docs/examples/models_errors3.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.models_field_order">
+  <data key="d0">docs/examples/models_field_order.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.models_from_typeddict">
+  <data key="d0">docs/examples/models_from_typeddict.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.models_generics">
+  <data key="d0">docs/examples/models_generics.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs.examples.models_generics_inheritance">
+  <data key="d0">docs/examples/models_generics_inheritance.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.models_generics_inheritance_extend">
+  <data key="d0">docs/examples/models_generics_inheritance_extend.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.models_generics_naming">
+  <data key="d0">docs/examples/models_generics_naming.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.models_generics_nested">
+  <data key="d0">docs/examples/models_generics_nested.py</data>
+  <data key="d1">24</data>
+</node>
+<node id="docs.examples.models_generics_typevars">
+  <data key="d0">docs/examples/models_generics_typevars.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.models_mutation">
+  <data key="d0">docs/examples/models_mutation.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.models_orm_mode">
+  <data key="d0">docs/examples/models_orm_mode.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs.examples.models_orm_mode_data_binding">
+  <data key="d0">docs/examples/models_orm_mode_data_binding.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="docs.examples.models_orm_mode_recursive">
+  <data key="d0">docs/examples/models_orm_mode_recursive.py</data>
+  <data key="d1">39</data>
+</node>
+<node id="docs.examples.models_orm_mode_reserved_name">
+  <data key="d0">docs/examples/models_orm_mode_reserved_name.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs.examples.models_parse">
+  <data key="d0">docs/examples/models_parse.py</data>
+  <data key="d1">42</data>
+</node>
+<node id="docs.examples.models_recursive">
+  <data key="d0">docs/examples/models_recursive.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.models_required_fields">
+  <data key="d0">docs/examples/models_required_fields.py</data>
+  <data key="d1">7</data>
+</node>
+<node id="docs.examples.models_required_field_optional">
+  <data key="d0">docs/examples/models_required_field_optional.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.models_signature">
+  <data key="d0">docs/examples/models_signature.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="docs.examples.models_signature_custom_init">
+  <data key="d0">docs/examples/models_signature_custom_init.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.model_config_alias_generator">
+  <data key="d0">docs/examples/model_config_alias_generator.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.model_config_alias_precedence">
+  <data key="d0">docs/examples/model_config_alias_precedence.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.model_config_change_globally_custom">
+  <data key="d0">docs/examples/model_config_change_globally_custom.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.model_config_class_kwargs">
+  <data key="d0">docs/examples/model_config_class_kwargs.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="docs.examples.model_config_dataclass">
+  <data key="d0">docs/examples/model_config_dataclass.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.model_config_main">
+  <data key="d0">docs/examples/model_config_main.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.mypy_main">
+  <data key="d0">docs/examples/mypy_main.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.parse_obj_as">
+  <data key="d0">docs/examples/parse_obj_as.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.postponed_annotations_broken">
+  <data key="d0">docs/examples/postponed_annotations_broken.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.examples.postponed_annotations_forward_ref">
+  <data key="d0">docs/examples/postponed_annotations_forward_ref.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.postponed_annotations_main">
+  <data key="d0">docs/examples/postponed_annotations_main.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.postponed_annotations_self_referencing_annotations">
+  <data key="d0">docs/examples/postponed_annotations_self_referencing_annotations.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.postponed_annotations_self_referencing_string">
+  <data key="d0">docs/examples/postponed_annotations_self_referencing_string.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.examples.postponed_annotations_works">
+  <data key="d0">docs/examples/postponed_annotations_works.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.private_attributes">
+  <data key="d0">docs/examples/private_attributes.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.private_attributes_underscore_attrs_are_private">
+  <data key="d0">docs/examples/private_attributes_underscore_attrs_are_private.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.schema_annotated">
+  <data key="d0">docs/examples/schema_annotated.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="docs.examples.schema_custom">
+  <data key="d0">docs/examples/schema_custom.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.schema_extra_callable">
+  <data key="d0">docs/examples/schema_extra_callable.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.schema_main">
+  <data key="d0">docs/examples/schema_main.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="docs.examples.schema_top_level">
+  <data key="d0">docs/examples/schema_top_level.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.schema_unenforced_constraints">
+  <data key="d0">docs/examples/schema_unenforced_constraints.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs.examples.schema_with_example">
+  <data key="d0">docs/examples/schema_with_example.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.settings_add_custom_source">
+  <data key="d0">docs/examples/settings_add_custom_source.py</data>
+  <data key="d1">41</data>
+</node>
+<node id="docs.examples.settings_case_sensitive">
+  <data key="d0">docs/examples/settings_case_sensitive.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.examples.settings_disable_source">
+  <data key="d0">docs/examples/settings_disable_source.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.settings_env_priority">
+  <data key="d0">docs/examples/settings_env_priority.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="docs.examples.settings_main">
+  <data key="d0">docs/examples/settings_main.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="docs.examples.types_arbitrary_allowed">
+  <data key="d0">docs/examples/types_arbitrary_allowed.py</data>
+  <data key="d1">37</data>
+</node>
+<node id="docs.examples.types_bare_type">
+  <data key="d0">docs/examples/types_bare_type.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.types_boolean">
+  <data key="d0">docs/examples/types_boolean.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="docs.examples.types_bytesize">
+  <data key="d0">docs/examples/types_bytesize.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.types_callable">
+  <data key="d0">docs/examples/types_callable.py</data>
+  <data key="d1">10</data>
+</node>
+<node id="docs.examples.types_choices">
+  <data key="d0">docs/examples/types_choices.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.types_color">
+  <data key="d0">docs/examples/types_color.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.types_constrained">
+  <data key="d0">docs/examples/types_constrained.py</data>
+  <data key="d1">57</data>
+</node>
+<node id="docs.examples.types_custom_type">
+  <data key="d0">docs/examples/types_custom_type.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="docs.examples.types_dt">
+  <data key="d0">docs/examples/types_dt.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.types_generics">
+  <data key="d0">docs/examples/types_generics.py</data>
+  <data key="d1">83</data>
+</node>
+<node id="docs.examples.types_infinite_generator">
+  <data key="d0">docs/examples/types_infinite_generator.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.types_infinite_generator_validate_first">
+  <data key="d0">docs/examples/types_infinite_generator_validate_first.py</data>
+  <data key="d1">47</data>
+</node>
+<node id="docs.examples.types_iterables">
+  <data key="d0">docs/examples/types_iterables.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="docs.examples.types_json_type">
+  <data key="d0">docs/examples/types_json_type.py</data>
+  <data key="d1">29</data>
+</node>
+<node id="docs.examples.types_literal1">
+  <data key="d0">docs/examples/types_literal1.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.types_literal2">
+  <data key="d0">docs/examples/types_literal2.py</data>
+  <data key="d1">27</data>
+</node>
+<node id="docs.examples.types_literal3">
+  <data key="d0">docs/examples/types_literal3.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="docs.examples.types_payment_card_number">
+  <data key="d0">docs/examples/types_payment_card_number.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="docs.examples.types_secret_types">
+  <data key="d0">docs/examples/types_secret_types.py</data>
+  <data key="d1">50</data>
+</node>
+<node id="docs.examples.types_strict">
+  <data key="d0">docs/examples/types_strict.py</data>
+  <data key="d1">53</data>
+</node>
+<node id="docs.examples.types_type">
+  <data key="d0">docs/examples/types_type.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="docs.examples.types_typevar">
+  <data key="d0">docs/examples/types_typevar.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="docs.examples.types_union_correct">
+  <data key="d0">docs/examples/types_union_correct.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.types_union_incorrect">
+  <data key="d0">docs/examples/types_union_incorrect.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="docs.examples.types_urls">
+  <data key="d0">docs/examples/types_urls.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.types_url_properties">
+  <data key="d0">docs/examples/types_url_properties.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="docs.examples.types_url_punycode">
+  <data key="d0">docs/examples/types_url_punycode.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="docs.examples.validation_decorator_async">
+  <data key="d0">docs/examples/validation_decorator_async.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="docs.examples.validation_decorator_config">
+  <data key="d0">docs/examples/validation_decorator_config.py</data>
+  <data key="d1">26</data>
+</node>
+<node id="docs.examples.validation_decorator_field">
+  <data key="d0">docs/examples/validation_decorator_field.py</data>
+  <data key="d1">22</data>
+</node>
+<node id="docs.examples.validation_decorator_main">
+  <data key="d0">docs/examples/validation_decorator_main.py</data>
+  <data key="d1">19</data>
+</node>
+<node id="docs.examples.validation_decorator_parameter_types">
+  <data key="d0">docs/examples/validation_decorator_parameter_types.py</data>
+  <data key="d1">68</data>
+</node>
+<node id="docs.examples.validation_decorator_raw_function">
+  <data key="d0">docs/examples/validation_decorator_raw_function.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="docs.examples.validation_decorator_types">
+  <data key="d0">docs/examples/validation_decorator_types.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.validation_decorator_validate">
+  <data key="d0">docs/examples/validation_decorator_validate.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.validators_allow_reuse">
+  <data key="d0">docs/examples/validators_allow_reuse.py</data>
+  <data key="d1">25</data>
+</node>
+<node id="docs.examples.validators_always">
+  <data key="d0">docs/examples/validators_always.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="docs.examples.validators_dataclass">
+  <data key="d0">docs/examples/validators_dataclass.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="docs.examples.validators_pre_item">
+  <data key="d0">docs/examples/validators_pre_item.py</data>
+  <data key="d1">46</data>
+</node>
+<node id="docs.examples.validators_root">
+  <data key="d0">docs/examples/validators_root.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="docs.examples.validators_simple">
+  <data key="d0">docs/examples/validators_simple.py</data>
+  <data key="d1">44</data>
+</node>
+<node id="docs.examples.validators_subclass_each_item">
+  <data key="d0">docs/examples/validators_subclass_each_item.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="pydantic.annotated_types">
+  <data key="d0">pydantic/annotated_types.py</data>
+  <data key="d1">52</data>
+</node>
+<node id="pydantic.class_validators">
+  <data key="d0">pydantic/class_validators.py</data>
+  <data key="d1">334</data>
+</node>
+<node id="pydantic.color">
+  <data key="d0">pydantic/color.py</data>
+  <data key="d1">488</data>
+</node>
+<node id="pydantic.config">
+  <data key="d0">pydantic/config.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="pydantic.dataclasses">
+  <data key="d0">pydantic/dataclasses.py</data>
+  <data key="d1">268</data>
+</node>
+<node id="pydantic.datetime_parse">
+  <data key="d0">pydantic/datetime_parse.py</data>
+  <data key="d1">248</data>
+</node>
+<node id="pydantic.decorator">
+  <data key="d0">pydantic/decorator.py</data>
+  <data key="d1">259</data>
+</node>
+<node id="pydantic.env_settings">
+  <data key="d0">pydantic/env_settings.py</data>
+  <data key="d1">246</data>
+</node>
+<node id="pydantic.errors">
+  <data key="d0">pydantic/errors.py</data>
+  <data key="d1">595</data>
+</node>
+<node id="pydantic.error_wrappers">
+  <data key="d0">pydantic/error_wrappers.py</data>
+  <data key="d1">162</data>
+</node>
+<node id="pydantic.fields">
+  <data key="d0">pydantic/fields.py</data>
+  <data key="d1">1049</data>
+</node>
+<node id="pydantic.generics">
+  <data key="d0">pydantic/generics.py</data>
+  <data key="d1">283</data>
+</node>
+<node id="pydantic.json">
+  <data key="d0">pydantic/json.py</data>
+  <data key="d1">118</data>
+</node>
+<node id="pydantic.main">
+  <data key="d0">pydantic/main.py</data>
+  <data key="d1">1028</data>
+</node>
+<node id="pydantic.mypy">
+  <data key="d0">pydantic/mypy.py</data>
+  <data key="d1">711</data>
+</node>
+<node id="pydantic.networks">
+  <data key="d0">pydantic/networks.py</data>
+  <data key="d1">558</data>
+</node>
+<node id="pydantic.parse">
+  <data key="d0">pydantic/parse.py</data>
+  <data key="d1">66</data>
+</node>
+<node id="pydantic.schema">
+  <data key="d0">pydantic/schema.py</data>
+  <data key="d1">1067</data>
+</node>
+<node id="pydantic.tools">
+  <data key="d0">pydantic/tools.py</data>
+  <data key="d1">79</data>
+</node>
+<node id="pydantic.types">
+  <data key="d0">pydantic/types.py</data>
+  <data key="d1">1057</data>
+</node>
+<node id="pydantic.typing">
+  <data key="d0">pydantic/typing.py</data>
+  <data key="d1">459</data>
+</node>
+<node id="pydantic.utils">
+  <data key="d0">pydantic/utils.py</data>
+  <data key="d1">667</data>
+</node>
+<node id="pydantic.validators">
+  <data key="d0">pydantic/validators.py</data>
+  <data key="d1">723</data>
+</node>
+<node id="pydantic.version">
+  <data key="d0">pydantic/version.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="pydantic._hypothesis_plugin">
+  <data key="d0">pydantic/_hypothesis_plugin.py</data>
+  <data key="d1">364</data>
+</node>
+<node id="pydantic">
+  <data key="d0">pydantic/__init__.py</data>
+  <data key="d1">119</data>
+</node>
+<edge source="benchmarks.profile" target="pydantic"/>
+<edge source="benchmarks.profile" target="pydantic.validators"/>
+<edge source="benchmarks.profile" target="pydantic.fields"/>
+<edge source="benchmarks.profile" target="pydantic.datetime_parse"/>
+<edge source="docs.examples.annotated_types_named_tuple" target="pydantic"/>
+<edge source="docs.examples.annotated_types_typed_dict" target="pydantic"/>
+<edge source="docs.examples.dataclasses_arbitrary_types_allowed" target="pydantic"/>
+<edge source="docs.examples.dataclasses_default_schema" target="pydantic"/>
+<edge source="docs.examples.dataclasses_default_schema" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_initvars" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_json_dumps" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_json_dumps" target="pydantic.json"/>
+<edge source="docs.examples.dataclasses_main" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_nested" target="pydantic"/>
+<edge source="docs.examples.dataclasses_nested" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_post_init_post_parse" target="pydantic.dataclasses"/>
+<edge source="docs.examples.dataclasses_stdlib_inheritance" target="pydantic"/>
+<edge source="docs.examples.dataclasses_stdlib_to_pydantic" target="pydantic"/>
+<edge source="docs.examples.dataclasses_stdlib_with_basemodel" target="pydantic"/>
+<edge source="docs.examples.devtools_main" target="pydantic"/>
+<edge source="docs.examples.exporting_models_copy" target="pydantic"/>
+<edge source="docs.examples.exporting_models_dict" target="pydantic"/>
+<edge source="docs.examples.exporting_models_exclude1" target="pydantic"/>
+<edge source="docs.examples.exporting_models_exclude2" target="pydantic"/>
+<edge source="docs.examples.exporting_models_exclude3" target="pydantic"/>
+<edge source="docs.examples.exporting_models_exclude4" target="pydantic"/>
+<edge source="docs.examples.exporting_models_exclude5" target="pydantic"/>
+<edge source="docs.examples.exporting_models_iterate" target="pydantic"/>
+<edge source="docs.examples.exporting_models_json" target="pydantic"/>
+<edge source="docs.examples.exporting_models_json_encoders" target="pydantic"/>
+<edge source="docs.examples.exporting_models_json_encoders" target="pydantic.json"/>
+<edge source="docs.examples.exporting_models_json_encoders_merge" target="pydantic"/>
+<edge source="docs.examples.exporting_models_json_encoders_merge" target="pydantic.json"/>
+<edge source="docs.examples.exporting_models_json_subclass" target="pydantic"/>
+<edge source="docs.examples.exporting_models_json_subclass" target="pydantic.validators"/>
+<edge source="docs.examples.exporting_models_orjson" target="pydantic"/>
+<edge source="docs.examples.exporting_models_pickle" target="pydantic"/>
+<edge source="docs.examples.exporting_models_ujson" target="pydantic"/>
+<edge source="docs.examples.generate_models_person_model" target="pydantic"/>
+<edge source="docs.examples.hypothesis_property_based_test" target="pydantic"/>
+<edge source="docs.examples.index_error" target="pydantic"/>
+<edge source="docs.examples.index_main" target="pydantic"/>
+<edge source="docs.examples.models_abc" target="pydantic"/>
+<edge source="docs.examples.models_construct" target="pydantic"/>
+<edge source="docs.examples.models_custom_root_access" target="pydantic"/>
+<edge source="docs.examples.models_custom_root_field" target="pydantic"/>
+<edge source="docs.examples.models_custom_root_field" target="pydantic.schema"/>
+<edge source="docs.examples.models_custom_root_field_parse_obj" target="pydantic"/>
+<edge source="docs.examples.models_data_conversion" target="pydantic"/>
+<edge source="docs.examples.models_default_factory" target="pydantic"/>
+<edge source="docs.examples.models_dynamic_creation" target="pydantic"/>
+<edge source="docs.examples.models_dynamic_inheritance" target="pydantic"/>
+<edge source="docs.examples.models_dynamic_validators" target="pydantic"/>
+<edge source="docs.examples.models_errors1" target="pydantic"/>
+<edge source="docs.examples.models_errors2" target="pydantic"/>
+<edge source="docs.examples.models_errors3" target="pydantic"/>
+<edge source="docs.examples.models_field_order" target="pydantic"/>
+<edge source="docs.examples.models_from_typeddict" target="pydantic"/>
+<edge source="docs.examples.models_generics" target="pydantic"/>
+<edge source="docs.examples.models_generics" target="pydantic.generics"/>
+<edge source="docs.examples.models_generics_inheritance" target="pydantic.generics"/>
+<edge source="docs.examples.models_generics_inheritance_extend" target="pydantic.generics"/>
+<edge source="docs.examples.models_generics_naming" target="pydantic.generics"/>
+<edge source="docs.examples.models_generics_nested" target="pydantic"/>
+<edge source="docs.examples.models_generics_nested" target="pydantic.generics"/>
+<edge source="docs.examples.models_generics_typevars" target="pydantic"/>
+<edge source="docs.examples.models_generics_typevars" target="pydantic.generics"/>
+<edge source="docs.examples.models_mutation" target="pydantic"/>
+<edge source="docs.examples.models_orm_mode" target="pydantic"/>
+<edge source="docs.examples.models_orm_mode_data_binding" target="pydantic"/>
+<edge source="docs.examples.models_orm_mode_data_binding" target="pydantic.utils"/>
+<edge source="docs.examples.models_orm_mode_recursive" target="pydantic"/>
+<edge source="docs.examples.models_orm_mode_reserved_name" target="pydantic"/>
+<edge source="docs.examples.models_parse" target="pydantic"/>
+<edge source="docs.examples.models_recursive" target="pydantic"/>
+<edge source="docs.examples.models_required_fields" target="pydantic"/>
+<edge source="docs.examples.models_required_field_optional" target="pydantic"/>
+<edge source="docs.examples.models_signature" target="pydantic"/>
+<edge source="docs.examples.models_signature_custom_init" target="pydantic"/>
+<edge source="docs.examples.model_config_alias_generator" target="pydantic"/>
+<edge source="docs.examples.model_config_alias_precedence" target="pydantic"/>
+<edge source="docs.examples.model_config_change_globally_custom" target="pydantic"/>
+<edge source="docs.examples.model_config_class_kwargs" target="pydantic"/>
+<edge source="docs.examples.model_config_dataclass" target="pydantic"/>
+<edge source="docs.examples.model_config_dataclass" target="pydantic.dataclasses"/>
+<edge source="docs.examples.model_config_main" target="pydantic"/>
+<edge source="docs.examples.mypy_main" target="pydantic"/>
+<edge source="docs.examples.parse_obj_as" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_broken" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_forward_ref" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_main" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_self_referencing_annotations" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_self_referencing_string" target="pydantic"/>
+<edge source="docs.examples.postponed_annotations_works" target="pydantic"/>
+<edge source="docs.examples.private_attributes" target="pydantic"/>
+<edge source="docs.examples.private_attributes_underscore_attrs_are_private" target="pydantic"/>
+<edge source="docs.examples.schema_annotated" target="pydantic"/>
+<edge source="docs.examples.schema_custom" target="pydantic"/>
+<edge source="docs.examples.schema_custom" target="pydantic.schema"/>
+<edge source="docs.examples.schema_extra_callable" target="pydantic"/>
+<edge source="docs.examples.schema_main" target="pydantic"/>
+<edge source="docs.examples.schema_top_level" target="pydantic"/>
+<edge source="docs.examples.schema_top_level" target="pydantic.schema"/>
+<edge source="docs.examples.schema_unenforced_constraints" target="pydantic"/>
+<edge source="docs.examples.schema_with_example" target="pydantic"/>
+<edge source="docs.examples.settings_add_custom_source" target="pydantic"/>
+<edge source="docs.examples.settings_case_sensitive" target="pydantic"/>
+<edge source="docs.examples.settings_disable_source" target="pydantic"/>
+<edge source="docs.examples.settings_disable_source" target="pydantic.env_settings"/>
+<edge source="docs.examples.settings_env_priority" target="pydantic"/>
+<edge source="docs.examples.settings_env_priority" target="pydantic.env_settings"/>
+<edge source="docs.examples.settings_main" target="pydantic"/>
+<edge source="docs.examples.types_arbitrary_allowed" target="pydantic"/>
+<edge source="docs.examples.types_bare_type" target="pydantic"/>
+<edge source="docs.examples.types_boolean" target="pydantic"/>
+<edge source="docs.examples.types_bytesize" target="pydantic"/>
+<edge source="docs.examples.types_callable" target="pydantic"/>
+<edge source="docs.examples.types_choices" target="pydantic"/>
+<edge source="docs.examples.types_color" target="pydantic"/>
+<edge source="docs.examples.types_color" target="pydantic.color"/>
+<edge source="docs.examples.types_constrained" target="pydantic"/>
+<edge source="docs.examples.types_custom_type" target="pydantic"/>
+<edge source="docs.examples.types_dt" target="pydantic"/>
+<edge source="docs.examples.types_generics" target="pydantic"/>
+<edge source="docs.examples.types_generics" target="pydantic.fields"/>
+<edge source="docs.examples.types_infinite_generator" target="pydantic"/>
+<edge source="docs.examples.types_infinite_generator_validate_first" target="pydantic"/>
+<edge source="docs.examples.types_infinite_generator_validate_first" target="pydantic.fields"/>
+<edge source="docs.examples.types_iterables" target="pydantic"/>
+<edge source="docs.examples.types_json_type" target="pydantic"/>
+<edge source="docs.examples.types_literal1" target="pydantic"/>
+<edge source="docs.examples.types_literal2" target="pydantic"/>
+<edge source="docs.examples.types_literal3" target="pydantic"/>
+<edge source="docs.examples.types_payment_card_number" target="pydantic"/>
+<edge source="docs.examples.types_payment_card_number" target="pydantic.types"/>
+<edge source="docs.examples.types_secret_types" target="pydantic"/>
+<edge source="docs.examples.types_strict" target="pydantic"/>
+<edge source="docs.examples.types_type" target="pydantic"/>
+<edge source="docs.examples.types_typevar" target="pydantic"/>
+<edge source="docs.examples.types_union_correct" target="pydantic"/>
+<edge source="docs.examples.types_union_incorrect" target="pydantic"/>
+<edge source="docs.examples.types_urls" target="pydantic"/>
+<edge source="docs.examples.types_url_properties" target="pydantic"/>
+<edge source="docs.examples.types_url_punycode" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_async" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_config" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_field" target="pydantic.typing"/>
+<edge source="docs.examples.validation_decorator_field" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_main" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_parameter_types" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_raw_function" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_types" target="pydantic"/>
+<edge source="docs.examples.validation_decorator_validate" target="pydantic"/>
+<edge source="docs.examples.validators_allow_reuse" target="pydantic"/>
+<edge source="docs.examples.validators_always" target="pydantic"/>
+<edge source="docs.examples.validators_dataclass" target="pydantic"/>
+<edge source="docs.examples.validators_dataclass" target="pydantic.dataclasses"/>
+<edge source="docs.examples.validators_pre_item" target="pydantic"/>
+<edge source="docs.examples.validators_root" target="pydantic"/>
+<edge source="docs.examples.validators_simple" target="pydantic"/>
+<edge source="docs.examples.validators_subclass_each_item" target="pydantic"/>
+<edge source="pydantic.annotated_types" target="pydantic.main"/>
+<edge source="pydantic.annotated_types" target="pydantic.fields"/>
+<edge source="pydantic.class_validators" target="pydantic.typing"/>
+<edge source="pydantic.class_validators" target="pydantic.errors"/>
+<edge source="pydantic.class_validators" target="pydantic.utils"/>
+<edge source="pydantic.class_validators" target="pydantic.types"/>
+<edge source="pydantic.class_validators" target="pydantic.config"/>
+<edge source="pydantic.class_validators" target="pydantic.fields"/>
+<edge source="pydantic.color" target="pydantic.errors"/>
+<edge source="pydantic.color" target="pydantic.utils"/>
+<edge source="pydantic.color" target="pydantic.typing"/>
+<edge source="pydantic.config" target="pydantic.typing"/>
+<edge source="pydantic.config" target="pydantic.main"/>
+<edge source="pydantic.config" target="pydantic.utils"/>
+<edge source="pydantic.config" target="pydantic.fields"/>
+<edge source="pydantic.dataclasses" target="pydantic.errors"/>
+<edge source="pydantic.dataclasses" target="pydantic.fields"/>
+<edge source="pydantic.dataclasses" target="pydantic.utils"/>
+<edge source="pydantic.dataclasses" target="pydantic.main"/>
+<edge source="pydantic.dataclasses" target="pydantic.typing"/>
+<edge source="pydantic.dataclasses" target="pydantic.error_wrappers"/>
+<edge source="pydantic.dataclasses" target="pydantic.class_validators"/>
+<edge source="pydantic.dataclasses" target="pydantic.config"/>
+<edge source="pydantic.datetime_parse" target="pydantic"/>
+<edge source="pydantic.datetime_parse" target="pydantic.errors"/>
+<edge source="pydantic.decorator" target="pydantic"/>
+<edge source="pydantic.decorator" target="pydantic.config"/>
+<edge source="pydantic.decorator" target="pydantic.typing"/>
+<edge source="pydantic.decorator" target="pydantic.errors"/>
+<edge source="pydantic.decorator" target="pydantic.main"/>
+<edge source="pydantic.decorator" target="pydantic.utils"/>
+<edge source="pydantic.env_settings" target="pydantic.config"/>
+<edge source="pydantic.env_settings" target="pydantic.typing"/>
+<edge source="pydantic.env_settings" target="pydantic.utils"/>
+<edge source="pydantic.env_settings" target="pydantic.main"/>
+<edge source="pydantic.env_settings" target="pydantic.fields"/>
+<edge source="pydantic.errors" target="pydantic.typing"/>
+<edge source="pydantic.error_wrappers" target="pydantic.utils"/>
+<edge source="pydantic.error_wrappers" target="pydantic.types"/>
+<edge source="pydantic.error_wrappers" target="pydantic.typing"/>
+<edge source="pydantic.error_wrappers" target="pydantic.config"/>
+<edge source="pydantic.error_wrappers" target="pydantic.json"/>
+<edge source="pydantic.fields" target="pydantic"/>
+<edge source="pydantic.fields" target="pydantic.typing"/>
+<edge source="pydantic.fields" target="pydantic.main"/>
+<edge source="pydantic.fields" target="pydantic.utils"/>
+<edge source="pydantic.fields" target="pydantic.types"/>
+<edge source="pydantic.fields" target="pydantic.class_validators"/>
+<edge source="pydantic.fields" target="pydantic.errors"/>
+<edge source="pydantic.fields" target="pydantic.validators"/>
+<edge source="pydantic.fields" target="pydantic.error_wrappers"/>
+<edge source="pydantic.fields" target="pydantic.schema"/>
+<edge source="pydantic.fields" target="pydantic.config"/>
+<edge source="pydantic.generics" target="pydantic.typing"/>
+<edge source="pydantic.generics" target="pydantic.types"/>
+<edge source="pydantic.generics" target="pydantic.utils"/>
+<edge source="pydantic.generics" target="pydantic.fields"/>
+<edge source="pydantic.generics" target="pydantic.main"/>
+<edge source="pydantic.generics" target="pydantic.class_validators"/>
+<edge source="pydantic.json" target="pydantic.types"/>
+<edge source="pydantic.json" target="pydantic.networks"/>
+<edge source="pydantic.json" target="pydantic.main"/>
+<edge source="pydantic.json" target="pydantic.color"/>
+<edge source="pydantic.main" target="pydantic.config"/>
+<edge source="pydantic.main" target="pydantic.class_validators"/>
+<edge source="pydantic.main" target="pydantic.fields"/>
+<edge source="pydantic.main" target="pydantic.utils"/>
+<edge source="pydantic.main" target="pydantic.parse"/>
+<edge source="pydantic.main" target="pydantic.types"/>
+<edge source="pydantic.main" target="pydantic.errors"/>
+<edge source="pydantic.main" target="pydantic.typing"/>
+<edge source="pydantic.main" target="pydantic.schema"/>
+<edge source="pydantic.main" target="pydantic.error_wrappers"/>
+<edge source="pydantic.main" target="pydantic.json"/>
+<edge source="pydantic.networks" target="pydantic"/>
+<edge source="pydantic.networks" target="pydantic.typing"/>
+<edge source="pydantic.networks" target="pydantic.errors"/>
+<edge source="pydantic.networks" target="pydantic.validators"/>
+<edge source="pydantic.networks" target="pydantic.utils"/>
+<edge source="pydantic.networks" target="pydantic.config"/>
+<edge source="pydantic.networks" target="pydantic.fields"/>
+<edge source="pydantic.parse" target="pydantic.types"/>
+<edge source="pydantic.schema" target="pydantic.types"/>
+<edge source="pydantic.schema" target="pydantic.utils"/>
+<edge source="pydantic.schema" target="pydantic.dataclasses"/>
+<edge source="pydantic.schema" target="pydantic.main"/>
+<edge source="pydantic.schema" target="pydantic.fields"/>
+<edge source="pydantic.schema" target="pydantic.typing"/>
+<edge source="pydantic.schema" target="pydantic.networks"/>
+<edge source="pydantic.schema" target="pydantic.json"/>
+<edge source="pydantic.tools" target="pydantic.parse"/>
+<edge source="pydantic.tools" target="pydantic.typing"/>
+<edge source="pydantic.tools" target="pydantic.main"/>
+<edge source="pydantic.tools" target="pydantic.types"/>
+<edge source="pydantic.types" target="pydantic.validators"/>
+<edge source="pydantic.types" target="pydantic"/>
+<edge source="pydantic.types" target="pydantic.utils"/>
+<edge source="pydantic.types" target="pydantic.errors"/>
+<edge source="pydantic.types" target="pydantic.dataclasses"/>
+<edge source="pydantic.types" target="pydantic.main"/>
+<edge source="pydantic.types" target="pydantic.datetime_parse"/>
+<edge source="pydantic.types" target="pydantic.typing"/>
+<edge source="pydantic.typing" target="pydantic.fields"/>
+<edge source="pydantic.typing" target="pydantic.utils"/>
+<edge source="pydantic.utils" target="pydantic.config"/>
+<edge source="pydantic.utils" target="pydantic.typing"/>
+<edge source="pydantic.utils" target="pydantic.dataclasses"/>
+<edge source="pydantic.utils" target="pydantic.main"/>
+<edge source="pydantic.utils" target="pydantic.version"/>
+<edge source="pydantic.utils" target="pydantic.fields"/>
+<edge source="pydantic.validators" target="pydantic.datetime_parse"/>
+<edge source="pydantic.validators" target="pydantic"/>
+<edge source="pydantic.validators" target="pydantic.typing"/>
+<edge source="pydantic.validators" target="pydantic.utils"/>
+<edge source="pydantic.validators" target="pydantic.types"/>
+<edge source="pydantic.validators" target="pydantic.annotated_types"/>
+<edge source="pydantic.validators" target="pydantic.dataclasses"/>
+<edge source="pydantic.validators" target="pydantic.errors"/>
+<edge source="pydantic.validators" target="pydantic.config"/>
+<edge source="pydantic.validators" target="pydantic.fields"/>
+<edge source="pydantic.version" target="pydantic.main"/>
+<edge source="pydantic._hypothesis_plugin" target="pydantic"/>
+<edge source="pydantic._hypothesis_plugin" target="pydantic.types"/>
+<edge source="pydantic._hypothesis_plugin" target="pydantic.color"/>
+</graph></graphml>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">64</data>
+</node>
+<node id="starlette.applications">
+  <data key="d0">starlette/applications.py</data>
+  <data key="d1">107</data>
+</node>
+<node id="starlette.datastructures">
+  <data key="d0">starlette/datastructures.py</data>
+  <data key="d1">243</data>
+</node>
+<node id="starlette.debug">
+  <data key="d0">starlette/debug.py</data>
+  <data key="d1">51</data>
+</node>
+<node id="starlette.endpoints">
+  <data key="d0">starlette/endpoints.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="starlette.exceptions">
+  <data key="d0">starlette/exceptions.py</data>
+  <data key="d1">101</data>
+</node>
+<node id="starlette.requests">
+  <data key="d0">starlette/requests.py</data>
+  <data key="d1">97</data>
+</node>
+<node id="starlette.responses">
+  <data key="d0">starlette/responses.py</data>
+  <data key="d1">206</data>
+</node>
+<node id="starlette.routing">
+  <data key="d0">starlette/routing.py</data>
+  <data key="d1">113</data>
+</node>
+<node id="starlette.staticfiles">
+  <data key="d0">starlette/staticfiles.py</data>
+  <data key="d1">91</data>
+</node>
+<node id="starlette.testclient">
+  <data key="d0">starlette/testclient.py</data>
+  <data key="d1">292</data>
+</node>
+<node id="starlette.types">
+  <data key="d0">starlette/types.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="starlette.websockets">
+  <data key="d0">starlette/websockets.py</data>
+  <data key="d1">161</data>
+</node>
+<node id="starlette">
+  <data key="d0">starlette/__init__.py</data>
+  <data key="d1">1</data>
+</node>
+<edge source="starlette.applications" target="starlette.types"/>
+<edge source="starlette.applications" target="starlette.routing"/>
+<edge source="starlette.applications" target="starlette.websockets"/>
+<edge source="starlette.applications" target="starlette.exceptions"/>
+<edge source="starlette.applications" target="starlette.requests"/>
+<edge source="starlette.debug" target="starlette.requests"/>
+<edge source="starlette.debug" target="starlette.responses"/>
+<edge source="starlette.endpoints" target="starlette.exceptions"/>
+<edge source="starlette.endpoints" target="starlette.types"/>
+<edge source="starlette.endpoints" target="starlette.requests"/>
+<edge source="starlette.endpoints" target="starlette.responses"/>
+<edge source="starlette.exceptions" target="starlette.debug"/>
+<edge source="starlette.exceptions" target="starlette.requests"/>
+<edge source="starlette.exceptions" target="starlette.responses"/>
+<edge source="starlette.requests" target="starlette.datastructures"/>
+<edge source="starlette.responses" target="starlette.datastructures"/>
+<edge source="starlette.responses" target="starlette.types"/>
+<edge source="starlette.routing" target="starlette.types"/>
+<edge source="starlette.routing" target="starlette.exceptions"/>
+<edge source="starlette.routing" target="starlette.responses"/>
+<edge source="starlette.routing" target="starlette.websockets"/>
+<edge source="starlette.staticfiles" target="starlette.responses"/>
+<edge source="starlette.testclient" target="starlette.websockets"/>
+<edge source="starlette.websockets" target="starlette.datastructures"/>
+</graph></graphml>

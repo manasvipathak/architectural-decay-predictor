@@ -1,0 +1,847 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="loc" attr.type="long"/>
+<key id="d0" for="node" attr.name="file_path" attr.type="string"/>
+<graph edgedefault="directed"><node id="setup">
+  <data key="d0">setup.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="docs.source.conf">
+  <data key="d0">docs/source/conf.py</data>
+  <data key="d1">70</data>
+</node>
+<node id="examples.bars">
+  <data key="d0">examples/bars.py</data>
+  <data key="d1">21</data>
+</node>
+<node id="examples.columns">
+  <data key="d0">examples/columns.py</data>
+  <data key="d1">28</data>
+</node>
+<node id="examples.downloader">
+  <data key="d0">examples/downloader.py</data>
+  <data key="d1">64</data>
+</node>
+<node id="examples.exception">
+  <data key="d0">examples/exception.py</data>
+  <data key="d1">36</data>
+</node>
+<node id="examples.group">
+  <data key="d0">examples/group.py</data>
+  <data key="d1">9</data>
+</node>
+<node id="examples.group2">
+  <data key="d0">examples/group2.py</data>
+  <data key="d1">12</data>
+</node>
+<node id="examples.highlighter">
+  <data key="d0">examples/highlighter.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="examples.jobs">
+  <data key="d0">examples/jobs.py</data>
+  <data key="d1">31</data>
+</node>
+<node id="examples.justify">
+  <data key="d0">examples/justify.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="examples.justify2">
+  <data key="d0">examples/justify2.py</data>
+  <data key="d1">15</data>
+</node>
+<node id="examples.link">
+  <data key="d0">examples/link.py</data>
+  <data key="d1">4</data>
+</node>
+<node id="examples.listdir">
+  <data key="d0">examples/listdir.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="examples.live_progress">
+  <data key="d0">examples/live_progress.py</data>
+  <data key="d1">45</data>
+</node>
+<node id="examples.log">
+  <data key="d0">examples/log.py</data>
+  <data key="d1">77</data>
+</node>
+<node id="examples.overflow">
+  <data key="d0">examples/overflow.py</data>
+  <data key="d1">11</data>
+</node>
+<node id="examples.padding">
+  <data key="d0">examples/padding.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="examples.rainbow">
+  <data key="d0">examples/rainbow.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="examples.screen">
+  <data key="d0">examples/screen.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="examples.spinners">
+  <data key="d0">examples/spinners.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="examples.status">
+  <data key="d0">examples/status.py</data>
+  <data key="d1">13</data>
+</node>
+<node id="examples.table">
+  <data key="d0">examples/table.py</data>
+  <data key="d1">20</data>
+</node>
+<node id="examples.table_movie">
+  <data key="d0">examples/table_movie.py</data>
+  <data key="d1">197</data>
+</node>
+<node id="examples.top_lite_simulator">
+  <data key="d0">examples/top_lite_simulator.py</data>
+  <data key="d1">81</data>
+</node>
+<node id="examples.tree">
+  <data key="d0">examples/tree.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="rich.abc">
+  <data key="d0">rich/abc.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="rich.align">
+  <data key="d0">rich/align.py</data>
+  <data key="d1">303</data>
+</node>
+<node id="rich.ansi">
+  <data key="d0">rich/ansi.py</data>
+  <data key="d1">228</data>
+</node>
+<node id="rich.bar">
+  <data key="d0">rich/bar.py</data>
+  <data key="d1">89</data>
+</node>
+<node id="rich.box">
+  <data key="d0">rich/box.py</data>
+  <data key="d1">478</data>
+</node>
+<node id="rich.cells">
+  <data key="d0">rich/cells.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="rich.color">
+  <data key="d0">rich/color.py</data>
+  <data key="d1">575</data>
+</node>
+<node id="rich.color_triplet">
+  <data key="d0">rich/color_triplet.py</data>
+  <data key="d1">38</data>
+</node>
+<node id="rich.columns">
+  <data key="d0">rich/columns.py</data>
+  <data key="d1">189</data>
+</node>
+<node id="rich.console">
+  <data key="d0">rich/console.py</data>
+  <data key="d1">1792</data>
+</node>
+<node id="rich.constrain">
+  <data key="d0">rich/constrain.py</data>
+  <data key="d1">35</data>
+</node>
+<node id="rich.containers">
+  <data key="d0">rich/containers.py</data>
+  <data key="d1">161</data>
+</node>
+<node id="rich.control">
+  <data key="d0">rich/control.py</data>
+  <data key="d1">56</data>
+</node>
+<node id="rich.default_styles">
+  <data key="d0">rich/default_styles.py</data>
+  <data key="d1">154</data>
+</node>
+<node id="rich.diagnose">
+  <data key="d0">rich/diagnose.py</data>
+  <data key="d1">6</data>
+</node>
+<node id="rich.emoji">
+  <data key="d0">rich/emoji.py</data>
+  <data key="d1">74</data>
+</node>
+<node id="rich.errors">
+  <data key="d0">rich/errors.py</data>
+  <data key="d1">30</data>
+</node>
+<node id="rich.filesize">
+  <data key="d0">rich/filesize.py</data>
+  <data key="d1">62</data>
+</node>
+<node id="rich.file_proxy">
+  <data key="d0">rich/file_proxy.py</data>
+  <data key="d1">54</data>
+</node>
+<node id="rich.highlighter">
+  <data key="d0">rich/highlighter.py</data>
+  <data key="d1">131</data>
+</node>
+<node id="rich.jupyter">
+  <data key="d0">rich/jupyter.py</data>
+  <data key="d1">79</data>
+</node>
+<node id="rich.layout">
+  <data key="d0">rich/layout.py</data>
+  <data key="d1">194</data>
+</node>
+<node id="rich.live">
+  <data key="d0">rich/live.py</data>
+  <data key="d1">365</data>
+</node>
+<node id="rich.live_render">
+  <data key="d0">rich/live_render.py</data>
+  <data key="d1">91</data>
+</node>
+<node id="rich.logging">
+  <data key="d0">rich/logging.py</data>
+  <data key="d1">253</data>
+</node>
+<node id="rich.markdown">
+  <data key="d0">rich/markdown.py</data>
+  <data key="d1">620</data>
+</node>
+<node id="rich.markup">
+  <data key="d0">rich/markup.py</data>
+  <data key="d1">179</data>
+</node>
+<node id="rich.measure">
+  <data key="d0">rich/measure.py</data>
+  <data key="d1">149</data>
+</node>
+<node id="rich.padding">
+  <data key="d0">rich/padding.py</data>
+  <data key="d1">124</data>
+</node>
+<node id="rich.pager">
+  <data key="d0">rich/pager.py</data>
+  <data key="d1">33</data>
+</node>
+<node id="rich.palette">
+  <data key="d0">rich/palette.py</data>
+  <data key="d1">100</data>
+</node>
+<node id="rich.panel">
+  <data key="d0">rich/panel.py</data>
+  <data key="d1">206</data>
+</node>
+<node id="rich.pretty">
+  <data key="d0">rich/pretty.py</data>
+  <data key="d1">585</data>
+</node>
+<node id="rich.progress">
+  <data key="d0">rich/progress.py</data>
+  <data key="d1">1018</data>
+</node>
+<node id="rich.progress_bar">
+  <data key="d0">rich/progress_bar.py</data>
+  <data key="d1">214</data>
+</node>
+<node id="rich.prompt">
+  <data key="d0">rich/prompt.py</data>
+  <data key="d1">378</data>
+</node>
+<node id="rich.protocol">
+  <data key="d0">rich/protocol.py</data>
+  <data key="d1">8</data>
+</node>
+<node id="rich.rule">
+  <data key="d0">rich/rule.py</data>
+  <data key="d1">115</data>
+</node>
+<node id="rich.scope">
+  <data key="d0">rich/scope.py</data>
+  <data key="d1">86</data>
+</node>
+<node id="rich.screen">
+  <data key="d0">rich/screen.py</data>
+  <data key="d1">32</data>
+</node>
+<node id="rich.segment">
+  <data key="d0">rich/segment.py</data>
+  <data key="d1">392</data>
+</node>
+<node id="rich.spinner">
+  <data key="d0">rich/spinner.py</data>
+  <data key="d1">88</data>
+</node>
+<node id="rich.status">
+  <data key="d0">rich/status.py</data>
+  <data key="d1">131</data>
+</node>
+<node id="rich.style">
+  <data key="d0">rich/style.py</data>
+  <data key="d1">694</data>
+</node>
+<node id="rich.styled">
+  <data key="d0">rich/styled.py</data>
+  <data key="d1">40</data>
+</node>
+<node id="rich.syntax">
+  <data key="d0">rich/syntax.py</data>
+  <data key="d1">669</data>
+</node>
+<node id="rich.table">
+  <data key="d0">rich/table.py</data>
+  <data key="d1">881</data>
+</node>
+<node id="rich.tabulate">
+  <data key="d0">rich/tabulate.py</data>
+  <data key="d1">75</data>
+</node>
+<node id="rich.terminal_theme">
+  <data key="d0">rich/terminal_theme.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="rich.text">
+  <data key="d0">rich/text.py</data>
+  <data key="d1">1133</data>
+</node>
+<node id="rich.theme">
+  <data key="d0">rich/theme.py</data>
+  <data key="d1">110</data>
+</node>
+<node id="rich.themes">
+  <data key="d0">rich/themes.py</data>
+  <data key="d1">5</data>
+</node>
+<node id="rich.traceback">
+  <data key="d0">rich/traceback.py</data>
+  <data key="d1">575</data>
+</node>
+<node id="rich.tree">
+  <data key="d0">rich/tree.py</data>
+  <data key="d1">239</data>
+</node>
+<node id="rich._cell_widths">
+  <data key="d0">rich/_cell_widths.py</data>
+  <data key="d1">451</data>
+</node>
+<node id="rich._emoji_codes">
+  <data key="d0">rich/_emoji_codes.py</data>
+  <data key="d1">3610</data>
+</node>
+<node id="rich._emoji_replace">
+  <data key="d0">rich/_emoji_replace.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="rich._inspect">
+  <data key="d0">rich/_inspect.py</data>
+  <data key="d1">251</data>
+</node>
+<node id="rich._log_render">
+  <data key="d0">rich/_log_render.py</data>
+  <data key="d1">82</data>
+</node>
+<node id="rich._loop">
+  <data key="d0">rich/_loop.py</data>
+  <data key="d1">43</data>
+</node>
+<node id="rich._lru_cache">
+  <data key="d0">rich/_lru_cache.py</data>
+  <data key="d1">34</data>
+</node>
+<node id="rich._palettes">
+  <data key="d0">rich/_palettes.py</data>
+  <data key="d1">309</data>
+</node>
+<node id="rich._pick">
+  <data key="d0">rich/_pick.py</data>
+  <data key="d1">17</data>
+</node>
+<node id="rich._ratio">
+  <data key="d0">rich/_ratio.py</data>
+  <data key="d1">127</data>
+</node>
+<node id="rich._spinners">
+  <data key="d0">rich/_spinners.py</data>
+  <data key="d1">848</data>
+</node>
+<node id="rich._stack">
+  <data key="d0">rich/_stack.py</data>
+  <data key="d1">16</data>
+</node>
+<node id="rich._timer">
+  <data key="d0">rich/_timer.py</data>
+  <data key="d1">18</data>
+</node>
+<node id="rich._windows">
+  <data key="d0">rich/_windows.py</data>
+  <data key="d1">71</data>
+</node>
+<node id="rich._wrap">
+  <data key="d0">rich/_wrap.py</data>
+  <data key="d1">55</data>
+</node>
+<node id="rich">
+  <data key="d0">rich/__init__.py</data>
+  <data key="d1">120</data>
+</node>
+<node id="rich.__main__">
+  <data key="d0">rich/__main__.py</data>
+  <data key="d1">277</data>
+</node>
+<node id="tools.make_emoji">
+  <data key="d0">tools/make_emoji.py</data>
+  <data key="d1">14</data>
+</node>
+<node id="tools.make_terminal_widths">
+  <data key="d0">tools/make_terminal_widths.py</data>
+  <data key="d1">90</data>
+</node>
+<node id="tools.profile_pretty">
+  <data key="d0">tools/profile_pretty.py</data>
+  <data key="d1">23</data>
+</node>
+<node id="tools.stress_test_pretty">
+  <data key="d0">tools/stress_test_pretty.py</data>
+  <data key="d1">19</data>
+</node>
+<edge source="examples.bars" target="rich"/>
+<edge source="examples.bars" target="rich.color"/>
+<edge source="examples.bars" target="rich.align"/>
+<edge source="examples.bars" target="rich.bar"/>
+<edge source="examples.columns" target="rich.panel"/>
+<edge source="examples.columns" target="rich.columns"/>
+<edge source="examples.columns" target="rich.console"/>
+<edge source="examples.downloader" target="rich.progress"/>
+<edge source="examples.exception" target="rich.console"/>
+<edge source="examples.group" target="rich"/>
+<edge source="examples.group" target="rich.panel"/>
+<edge source="examples.group" target="rich.console"/>
+<edge source="examples.group2" target="rich"/>
+<edge source="examples.group2" target="rich.panel"/>
+<edge source="examples.group2" target="rich.console"/>
+<edge source="examples.highlighter" target="rich.theme"/>
+<edge source="examples.highlighter" target="rich.highlighter"/>
+<edge source="examples.highlighter" target="rich.console"/>
+<edge source="examples.jobs" target="rich.panel"/>
+<edge source="examples.jobs" target="rich.progress"/>
+<edge source="examples.justify" target="rich.console"/>
+<edge source="examples.justify2" target="rich.panel"/>
+<edge source="examples.justify2" target="rich.console"/>
+<edge source="examples.link" target="rich"/>
+<edge source="examples.listdir" target="rich"/>
+<edge source="examples.listdir" target="rich.columns"/>
+<edge source="examples.listdir" target="rich.text"/>
+<edge source="examples.live_progress" target="rich.panel"/>
+<edge source="examples.live_progress" target="rich.progress"/>
+<edge source="examples.live_progress" target="rich.table"/>
+<edge source="examples.live_progress" target="rich.live"/>
+<edge source="examples.log" target="rich.theme"/>
+<edge source="examples.log" target="rich.highlighter"/>
+<edge source="examples.log" target="rich.style"/>
+<edge source="examples.log" target="rich.console"/>
+<edge source="examples.overflow" target="rich.console"/>
+<edge source="examples.padding" target="rich"/>
+<edge source="examples.padding" target="rich.padding"/>
+<edge source="examples.rainbow" target="rich"/>
+<edge source="examples.rainbow" target="rich.highlighter"/>
+<edge source="examples.screen" target="rich.panel"/>
+<edge source="examples.screen" target="rich.align"/>
+<edge source="examples.screen" target="rich.screen"/>
+<edge source="examples.screen" target="rich.console"/>
+<edge source="examples.spinners" target="rich.panel"/>
+<edge source="examples.spinners" target="rich.spinner"/>
+<edge source="examples.spinners" target="rich.columns"/>
+<edge source="examples.spinners" target="rich.text"/>
+<edge source="examples.spinners" target="rich.live"/>
+<edge source="examples.status" target="rich.console"/>
+<edge source="examples.table" target="rich.table"/>
+<edge source="examples.table" target="rich.console"/>
+<edge source="examples.table_movie" target="rich.measure"/>
+<edge source="examples.table_movie" target="rich.table"/>
+<edge source="examples.table_movie" target="rich.align"/>
+<edge source="examples.table_movie" target="rich.text"/>
+<edge source="examples.table_movie" target="rich.live"/>
+<edge source="examples.table_movie" target="rich"/>
+<edge source="examples.table_movie" target="rich.box"/>
+<edge source="examples.table_movie" target="rich.console"/>
+<edge source="examples.top_lite_simulator" target="rich.table"/>
+<edge source="examples.top_lite_simulator" target="rich.live"/>
+<edge source="examples.top_lite_simulator" target="rich"/>
+<edge source="examples.top_lite_simulator" target="rich.box"/>
+<edge source="examples.top_lite_simulator" target="rich.console"/>
+<edge source="examples.tree" target="rich"/>
+<edge source="examples.tree" target="rich.filesize"/>
+<edge source="examples.tree" target="rich.markup"/>
+<edge source="examples.tree" target="rich.text"/>
+<edge source="examples.tree" target="rich.tree"/>
+<edge source="rich.abc" target="rich.text"/>
+<edge source="rich.align" target="rich.highlighter"/>
+<edge source="rich.align" target="rich.console"/>
+<edge source="rich.align" target="rich.segment"/>
+<edge source="rich.align" target="rich.measure"/>
+<edge source="rich.align" target="rich.panel"/>
+<edge source="rich.align" target="rich.jupyter"/>
+<edge source="rich.align" target="rich.style"/>
+<edge source="rich.align" target="rich.constrain"/>
+<edge source="rich.ansi" target="rich.text"/>
+<edge source="rich.ansi" target="rich.style"/>
+<edge source="rich.ansi" target="rich.color"/>
+<edge source="rich.ansi" target="rich.console"/>
+<edge source="rich.bar" target="rich.measure"/>
+<edge source="rich.bar" target="rich.console"/>
+<edge source="rich.bar" target="rich.segment"/>
+<edge source="rich.bar" target="rich.style"/>
+<edge source="rich.bar" target="rich.color"/>
+<edge source="rich.bar" target="rich.jupyter"/>
+<edge source="rich.box" target="rich.console"/>
+<edge source="rich.box" target="rich.text"/>
+<edge source="rich.box" target="rich.panel"/>
+<edge source="rich.box" target="rich.table"/>
+<edge source="rich.box" target="rich.columns"/>
+<edge source="rich.box" target="rich._loop"/>
+<edge source="rich.box" target="rich"/>
+<edge source="rich.cells" target="rich._lru_cache"/>
+<edge source="rich.cells" target="rich._cell_widths"/>
+<edge source="rich.color" target="rich.color_triplet"/>
+<edge source="rich.color" target="rich._palettes"/>
+<edge source="rich.color" target="rich.text"/>
+<edge source="rich.color" target="rich.table"/>
+<edge source="rich.color" target="rich.terminal_theme"/>
+<edge source="rich.color" target="rich.style"/>
+<edge source="rich.color" target="rich.box"/>
+<edge source="rich.color" target="rich.console"/>
+<edge source="rich.color" target="rich"/>
+<edge source="rich.columns" target="rich.console"/>
+<edge source="rich.columns" target="rich.measure"/>
+<edge source="rich.columns" target="rich.text"/>
+<edge source="rich.columns" target="rich.padding"/>
+<edge source="rich.columns" target="rich.panel"/>
+<edge source="rich.columns" target="rich.table"/>
+<edge source="rich.columns" target="rich.jupyter"/>
+<edge source="rich.columns" target="rich.align"/>
+<edge source="rich.columns" target="rich.constrain"/>
+<edge source="rich.console" target="rich.highlighter"/>
+<edge source="rich.console" target="rich.measure"/>
+<edge source="rich.console" target="rich.text"/>
+<edge source="rich.console" target="rich.terminal_theme"/>
+<edge source="rich.console" target="rich.segment"/>
+<edge source="rich.console" target="rich.scope"/>
+<edge source="rich.console" target="rich.traceback"/>
+<edge source="rich.console" target="rich._emoji_replace"/>
+<edge source="rich.console" target="rich.pager"/>
+<edge source="rich.console" target="rich.errors"/>
+<edge source="rich.console" target="rich.status"/>
+<edge source="rich.console" target="rich.theme"/>
+<edge source="rich.console" target="rich.jupyter"/>
+<edge source="rich.console" target="rich.themes"/>
+<edge source="rich.console" target="rich.pretty"/>
+<edge source="rich.console" target="rich.style"/>
+<edge source="rich.console" target="rich.styled"/>
+<edge source="rich.console" target="rich._windows"/>
+<edge source="rich.console" target="rich"/>
+<edge source="rich.console" target="rich.rule"/>
+<edge source="rich.console" target="rich.align"/>
+<edge source="rich.console" target="rich.control"/>
+<edge source="rich.console" target="rich.markup"/>
+<edge source="rich.console" target="rich.live"/>
+<edge source="rich.console" target="rich._log_render"/>
+<edge source="rich.console" target="rich.color"/>
+<edge source="rich.constrain" target="rich.measure"/>
+<edge source="rich.constrain" target="rich.console"/>
+<edge source="rich.constrain" target="rich.jupyter"/>
+<edge source="rich.containers" target="rich.console"/>
+<edge source="rich.containers" target="rich.measure"/>
+<edge source="rich.containers" target="rich.text"/>
+<edge source="rich.containers" target="rich.cells"/>
+<edge source="rich.control" target="rich.console"/>
+<edge source="rich.control" target="rich.segment"/>
+<edge source="rich.default_styles" target="rich.style"/>
+<edge source="rich.diagnose" target="rich"/>
+<edge source="rich.diagnose" target="rich.console"/>
+<edge source="rich.emoji" target="rich.console"/>
+<edge source="rich.emoji" target="rich.segment"/>
+<edge source="rich.emoji" target="rich.jupyter"/>
+<edge source="rich.emoji" target="rich._emoji_codes"/>
+<edge source="rich.emoji" target="rich.style"/>
+<edge source="rich.emoji" target="rich.columns"/>
+<edge source="rich.emoji" target="rich._emoji_replace"/>
+<edge source="rich.file_proxy" target="rich.ansi"/>
+<edge source="rich.file_proxy" target="rich.console"/>
+<edge source="rich.file_proxy" target="rich.text"/>
+<edge source="rich.highlighter" target="rich.console"/>
+<edge source="rich.highlighter" target="rich.text"/>
+<edge source="rich.jupyter" target="rich"/>
+<edge source="rich.jupyter" target="rich.segment"/>
+<edge source="rich.jupyter" target="rich.console"/>
+<edge source="rich.jupyter" target="rich.terminal_theme"/>
+<edge source="rich.layout" target="rich.highlighter"/>
+<edge source="rich.layout" target="rich.console"/>
+<edge source="rich.layout" target="rich.segment"/>
+<edge source="rich.layout" target="rich.panel"/>
+<edge source="rich.layout" target="rich._ratio"/>
+<edge source="rich.layout" target="rich.pretty"/>
+<edge source="rich.layout" target="rich.live"/>
+<edge source="rich.layout" target="rich.style"/>
+<edge source="rich.layout" target="rich.align"/>
+<edge source="rich.live" target="rich.console"/>
+<edge source="rich.live" target="rich.control"/>
+<edge source="rich.live" target="rich.syntax"/>
+<edge source="rich.live" target="rich.screen"/>
+<edge source="rich.live" target="rich.live_render"/>
+<edge source="rich.live" target="rich.text"/>
+<edge source="rich.live" target="rich.file_proxy"/>
+<edge source="rich.live" target="rich.panel"/>
+<edge source="rich.live" target="rich.jupyter"/>
+<edge source="rich.live" target="rich.rule"/>
+<edge source="rich.live" target="rich.table"/>
+<edge source="rich.live" target="rich"/>
+<edge source="rich.live" target="rich.align"/>
+<edge source="rich.live_render" target="rich.console"/>
+<edge source="rich.live_render" target="rich.control"/>
+<edge source="rich.live_render" target="rich.segment"/>
+<edge source="rich.live_render" target="rich.text"/>
+<edge source="rich.live_render" target="rich.style"/>
+<edge source="rich.live_render" target="rich._loop"/>
+<edge source="rich.logging" target="rich.highlighter"/>
+<edge source="rich.logging" target="rich.console"/>
+<edge source="rich.logging" target="rich.text"/>
+<edge source="rich.logging" target="rich.traceback"/>
+<edge source="rich.logging" target="rich._log_render"/>
+<edge source="rich.logging" target="rich"/>
+<edge source="rich.markdown" target="rich.containers"/>
+<edge source="rich.markdown" target="rich.console"/>
+<edge source="rich.markdown" target="rich.syntax"/>
+<edge source="rich.markdown" target="rich.text"/>
+<edge source="rich.markdown" target="rich.panel"/>
+<edge source="rich.markdown" target="rich.rule"/>
+<edge source="rich.markdown" target="rich._stack"/>
+<edge source="rich.markdown" target="rich.jupyter"/>
+<edge source="rich.markdown" target="rich.style"/>
+<edge source="rich.markdown" target="rich._loop"/>
+<edge source="rich.markdown" target="rich.box"/>
+<edge source="rich.markdown" target="rich"/>
+<edge source="rich.markup" target="rich.text"/>
+<edge source="rich.markup" target="rich.style"/>
+<edge source="rich.markup" target="rich._emoji_replace"/>
+<edge source="rich.markup" target="rich.errors"/>
+<edge source="rich.markup" target="rich.console"/>
+<edge source="rich.markup" target="rich"/>
+<edge source="rich.measure" target="rich.protocol"/>
+<edge source="rich.measure" target="rich.console"/>
+<edge source="rich.measure" target="rich"/>
+<edge source="rich.measure" target="rich.errors"/>
+<edge source="rich.padding" target="rich.measure"/>
+<edge source="rich.padding" target="rich.segment"/>
+<edge source="rich.padding" target="rich.console"/>
+<edge source="rich.padding" target="rich.style"/>
+<edge source="rich.padding" target="rich.jupyter"/>
+<edge source="rich.pager" target="rich.console"/>
+<edge source="rich.pager" target="rich.__main__"/>
+<edge source="rich.palette" target="rich.console"/>
+<edge source="rich.palette" target="rich.segment"/>
+<edge source="rich.palette" target="rich.color_triplet"/>
+<edge source="rich.palette" target="rich.text"/>
+<edge source="rich.palette" target="rich.table"/>
+<edge source="rich.palette" target="rich.style"/>
+<edge source="rich.palette" target="rich.color"/>
+<edge source="rich.panel" target="rich.console"/>
+<edge source="rich.panel" target="rich.segment"/>
+<edge source="rich.panel" target="rich.measure"/>
+<edge source="rich.panel" target="rich.text"/>
+<edge source="rich.panel" target="rich.padding"/>
+<edge source="rich.panel" target="rich.jupyter"/>
+<edge source="rich.panel" target="rich.box"/>
+<edge source="rich.panel" target="rich.style"/>
+<edge source="rich.panel" target="rich.align"/>
+<edge source="rich.pretty" target="rich.highlighter"/>
+<edge source="rich.pretty" target="rich.console"/>
+<edge source="rich.pretty" target="rich.measure"/>
+<edge source="rich.pretty" target="rich._pick"/>
+<edge source="rich.pretty" target="rich.abc"/>
+<edge source="rich.pretty" target="rich.text"/>
+<edge source="rich.pretty" target="rich.cells"/>
+<edge source="rich.pretty" target="rich.jupyter"/>
+<edge source="rich.pretty" target="rich"/>
+<edge source="rich.progress" target="rich.syntax"/>
+<edge source="rich.progress" target="rich.highlighter"/>
+<edge source="rich.progress" target="rich.table"/>
+<edge source="rich.progress" target="rich.text"/>
+<edge source="rich.progress" target="rich.console"/>
+<edge source="rich.progress" target="rich.panel"/>
+<edge source="rich.progress" target="rich.jupyter"/>
+<edge source="rich.progress" target="rich.filesize"/>
+<edge source="rich.progress" target="rich.spinner"/>
+<edge source="rich.progress" target="rich.rule"/>
+<edge source="rich.progress" target="rich.progress_bar"/>
+<edge source="rich.progress" target="rich.live"/>
+<edge source="rich.progress" target="rich.style"/>
+<edge source="rich.progress" target="rich"/>
+<edge source="rich.progress_bar" target="rich.console"/>
+<edge source="rich.progress_bar" target="rich.segment"/>
+<edge source="rich.progress_bar" target="rich.color_triplet"/>
+<edge source="rich.progress_bar" target="rich.measure"/>
+<edge source="rich.progress_bar" target="rich.jupyter"/>
+<edge source="rich.progress_bar" target="rich.color"/>
+<edge source="rich.progress_bar" target="rich.style"/>
+<edge source="rich.prompt" target="rich"/>
+<edge source="rich.prompt" target="rich.console"/>
+<edge source="rich.prompt" target="rich.text"/>
+<edge source="rich.protocol" target="rich.abc"/>
+<edge source="rich.rule" target="rich.cells"/>
+<edge source="rich.rule" target="rich.align"/>
+<edge source="rich.rule" target="rich.console"/>
+<edge source="rich.rule" target="rich.text"/>
+<edge source="rich.rule" target="rich.style"/>
+<edge source="rich.rule" target="rich.jupyter"/>
+<edge source="rich.scope" target="rich.highlighter"/>
+<edge source="rich.scope" target="rich.console"/>
+<edge source="rich.scope" target="rich.text"/>
+<edge source="rich.scope" target="rich.panel"/>
+<edge source="rich.scope" target="rich.table"/>
+<edge source="rich.scope" target="rich.pretty"/>
+<edge source="rich.scope" target="rich"/>
+<edge source="rich.screen" target="rich.console"/>
+<edge source="rich.screen" target="rich.segment"/>
+<edge source="rich.screen" target="rich.style"/>
+<edge source="rich.screen" target="rich._loop"/>
+<edge source="rich.segment" target="rich.cells"/>
+<edge source="rich.segment" target="rich.style"/>
+<edge source="rich.spinner" target="rich._spinners"/>
+<edge source="rich.spinner" target="rich.console"/>
+<edge source="rich.spinner" target="rich.measure"/>
+<edge source="rich.spinner" target="rich.text"/>
+<edge source="rich.spinner" target="rich.panel"/>
+<edge source="rich.spinner" target="rich.live"/>
+<edge source="rich.spinner" target="rich.style"/>
+<edge source="rich.spinner" target="rich.columns"/>
+<edge source="rich.status" target="rich.spinner"/>
+<edge source="rich.status" target="rich.table"/>
+<edge source="rich.status" target="rich.style"/>
+<edge source="rich.status" target="rich.live"/>
+<edge source="rich.status" target="rich.console"/>
+<edge source="rich.status" target="rich.jupyter"/>
+<edge source="rich.style" target="rich.color"/>
+<edge source="rich.style" target="rich.terminal_theme"/>
+<edge source="rich.style" target="rich"/>
+<edge source="rich.style" target="rich.errors"/>
+<edge source="rich.styled" target="rich"/>
+<edge source="rich.styled" target="rich.measure"/>
+<edge source="rich.styled" target="rich.panel"/>
+<edge source="rich.styled" target="rich.console"/>
+<edge source="rich.styled" target="rich.segment"/>
+<edge source="rich.styled" target="rich.style"/>
+<edge source="rich.syntax" target="rich.console"/>
+<edge source="rich.syntax" target="rich.measure"/>
+<edge source="rich.syntax" target="rich.text"/>
+<edge source="rich.syntax" target="rich.color"/>
+<edge source="rich.syntax" target="rich.jupyter"/>
+<edge source="rich.syntax" target="rich.style"/>
+<edge source="rich.syntax" target="rich._loop"/>
+<edge source="rich.table" target="rich.highlighter"/>
+<edge source="rich.table" target="rich.console"/>
+<edge source="rich.table" target="rich.segment"/>
+<edge source="rich.table" target="rich.measure"/>
+<edge source="rich.table" target="rich._pick"/>
+<edge source="rich.table" target="rich.errors"/>
+<edge source="rich.table" target="rich._ratio"/>
+<edge source="rich.table" target="rich.text"/>
+<edge source="rich.table" target="rich.padding"/>
+<edge source="rich.table" target="rich.jupyter"/>
+<edge source="rich.table" target="rich.protocol"/>
+<edge source="rich.table" target="rich.style"/>
+<edge source="rich.table" target="rich._loop"/>
+<edge source="rich.table" target="rich.box"/>
+<edge source="rich.table" target="rich"/>
+<edge source="rich.tabulate" target="rich.highlighter"/>
+<edge source="rich.tabulate" target="rich"/>
+<edge source="rich.tabulate" target="rich.pretty"/>
+<edge source="rich.tabulate" target="rich.table"/>
+<edge source="rich.tabulate" target="rich.box"/>
+<edge source="rich.tabulate" target="rich.console"/>
+<edge source="rich.terminal_theme" target="rich.palette"/>
+<edge source="rich.terminal_theme" target="rich.color_triplet"/>
+<edge source="rich.text" target="rich.console"/>
+<edge source="rich.text" target="rich.segment"/>
+<edge source="rich.text" target="rich.markup"/>
+<edge source="rich.text" target="rich.measure"/>
+<edge source="rich.text" target="rich._pick"/>
+<edge source="rich.text" target="rich._wrap"/>
+<edge source="rich.text" target="rich.cells"/>
+<edge source="rich.text" target="rich.jupyter"/>
+<edge source="rich.text" target="rich.control"/>
+<edge source="rich.text" target="rich.style"/>
+<edge source="rich.text" target="rich._loop"/>
+<edge source="rich.text" target="rich.align"/>
+<edge source="rich.text" target="rich"/>
+<edge source="rich.text" target="rich.containers"/>
+<edge source="rich.theme" target="rich.style"/>
+<edge source="rich.theme" target="rich.default_styles"/>
+<edge source="rich.themes" target="rich.theme"/>
+<edge source="rich.themes" target="rich.default_styles"/>
+<edge source="rich.traceback" target="rich.highlighter"/>
+<edge source="rich.traceback" target="rich.theme"/>
+<edge source="rich.traceback" target="rich.console"/>
+<edge source="rich.traceback" target="rich.syntax"/>
+<edge source="rich.traceback" target="rich.text"/>
+<edge source="rich.traceback" target="rich.panel"/>
+<edge source="rich.traceback" target="rich.scope"/>
+<edge source="rich.traceback" target="rich.style"/>
+<edge source="rich.traceback" target="rich._loop"/>
+<edge source="rich.traceback" target="rich.columns"/>
+<edge source="rich.traceback" target="rich.pretty"/>
+<edge source="rich.traceback" target="rich"/>
+<edge source="rich.traceback" target="rich.constrain"/>
+<edge source="rich.tree" target="rich.console"/>
+<edge source="rich.tree" target="rich.segment"/>
+<edge source="rich.tree" target="rich.syntax"/>
+<edge source="rich.tree" target="rich.measure"/>
+<edge source="rich.tree" target="rich.panel"/>
+<edge source="rich.tree" target="rich.jupyter"/>
+<edge source="rich.tree" target="rich.table"/>
+<edge source="rich.tree" target="rich.style"/>
+<edge source="rich.tree" target="rich.markdown"/>
+<edge source="rich.tree" target="rich.styled"/>
+<edge source="rich.tree" target="rich._loop"/>
+<edge source="rich._emoji_replace" target="rich._emoji_codes"/>
+<edge source="rich._inspect" target="rich.highlighter"/>
+<edge source="rich._inspect" target="rich.text"/>
+<edge source="rich._inspect" target="rich.console"/>
+<edge source="rich._inspect" target="rich.panel"/>
+<edge source="rich._inspect" target="rich.jupyter"/>
+<edge source="rich._inspect" target="rich.table"/>
+<edge source="rich._inspect" target="rich.pretty"/>
+<edge source="rich._inspect" target="rich.style"/>
+<edge source="rich._inspect" target="rich.color"/>
+<edge source="rich._inspect" target="rich"/>
+<edge source="rich._log_render" target="rich.console"/>
+<edge source="rich._log_render" target="rich.table"/>
+<edge source="rich._log_render" target="rich.containers"/>
+<edge source="rich._log_render" target="rich.text"/>
+<edge source="rich._palettes" target="rich.palette"/>
+<edge source="rich._windows" target="rich"/>
+<edge source="rich._wrap" target="rich.console"/>
+<edge source="rich._wrap" target="rich._loop"/>
+<edge source="rich._wrap" target="rich.cells"/>
+<edge source="rich" target="rich._inspect"/>
+<edge source="rich" target="rich.console"/>
+<edge source="rich.__main__" target="rich.console"/>
+<edge source="rich.__main__" target="rich.segment"/>
+<edge source="rich.__main__" target="rich.syntax"/>
+<edge source="rich.__main__" target="rich.measure"/>
+<edge source="rich.__main__" target="rich.text"/>
+<edge source="rich.__main__" target="rich.panel"/>
+<edge source="rich.__main__" target="rich.table"/>
+<edge source="rich.__main__" target="rich.pretty"/>
+<edge source="rich.__main__" target="rich.markdown"/>
+<edge source="rich.__main__" target="rich.style"/>
+<edge source="rich.__main__" target="rich.box"/>
+<edge source="rich.__main__" target="rich.color"/>
+<edge source="rich.__main__" target="rich"/>
+<edge source="tools.make_terminal_widths" target="rich.progress"/>
+<edge source="tools.profile_pretty" target="rich.pretty"/>
+<edge source="tools.profile_pretty" target="rich.console"/>
+<edge source="tools.stress_test_pretty" target="rich.panel"/>
+<edge source="tools.stress_test_pretty" target="rich.pretty"/>
+<edge source="tools.stress_test_pretty" target="rich.console"/>
+</graph></graphml>
